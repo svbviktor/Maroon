@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageManager>
+  <Translations>
+    <Translation Key="Polarization">
+      <English>Polarization of light</English>
+      <German>Polarisation des Lichts</German>
+      <Ukrainian>Поляризація світла</Ukrainian>
+    </Translation>
+    <Translation Key="EnterPolarizationExperiment">
+      <English>Start the polarization experiment</English>
+      <German>Polarisationsversuch starten</German>
+      <Ukrainian>Розпочати дослід із поляризації світла</Ukrainian>
+    </Translation>
+    <Translation Key="Description Polarization">
+      <English>Rotate two polarizing filters. Measure how the angle between their axes affects illuminance and compare your results with Malus’s law.</English>
+      <German>Drehe zwei Polarisationsfilter. Miss, wie sich der Winkel zwischen ihren Achsen auf die Beleuchtungsstärke auswirkt, und vergleiche die Messwerte mit dem Gesetz von Malus.</German>
+      <Ukrainian>Поверніть два поляроїди. Виміряйте, як освітленість залежить від кута між їхніми осями, і порівняйте результати із законом Малюса.</Ukrainian>
+    </Translation>
+  </Translations>
+</LanguageManager>

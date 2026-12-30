@@ -1,0 +1,5 @@
+{
+    "name": "Maroon.Experiments.Polarization.VR",
+    "references": ["Maroon.Experiments.Polarization", "SteamVR", "GameLabGraz.QuestManager"],
+    "excludePlatforms": ["WebGL", "Android"]
+}

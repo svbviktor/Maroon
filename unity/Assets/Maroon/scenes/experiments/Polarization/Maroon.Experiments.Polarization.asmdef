@@ -1,0 +1,4 @@
+{
+    "name": "Maroon.Experiments.Polarization",
+    "references": ["Maroon.GlobalEntities.Management", "GEAR.LanguageManager"]
+}
