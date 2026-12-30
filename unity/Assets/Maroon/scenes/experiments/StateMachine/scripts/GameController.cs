@@ -90,9 +90,17 @@ namespace Maroon.CSE.StateMachine
             {
                 dropdown.options.Add(new TMP_Dropdown.OptionData
                 {
-                    text = scenario.name
+                    text = LanguageManager.Instance.GetString(scenario.name)
                 });
             }
+
+            LanguageManager.Instance.OnLanguageChanged.AddListener(language =>
+            {
+                if (!dropdown) return;
+                for (int i = 0; i < _scenarios.Count && i < dropdown.options.Count; i++)
+                    dropdown.options[i].text = LanguageManager.Instance.GetString(_scenarios[i].name, language);
+                dropdown.RefreshShownValue();
+            });
 
             dropdown.value = 0;
             dropdown.RefreshShownValue();
@@ -120,6 +128,8 @@ namespace Maroon.CSE.StateMachine
 
             LanguageManager.Instance.OnLanguageChanged.AddListener(language =>
             {
+                if (!dropdown) return;
+                var selected = dropdown.value;
                 dropdown.ClearOptions();
                 foreach (Direction item in _directions)
                 {
@@ -132,6 +142,7 @@ namespace Maroon.CSE.StateMachine
                     }
                 }
 
+                dropdown.SetValueWithoutNotify(selected);
                 dropdown.RefreshShownValue();
             });
 
@@ -163,6 +174,8 @@ namespace Maroon.CSE.StateMachine
 
             LanguageManager.Instance.OnLanguageChanged.AddListener(language =>
             {
+                if (!dropdown) return;
+                var selected = dropdown.value;
                 dropdown.ClearOptions();
                 foreach (Mode item in _modes)
                 {
@@ -175,6 +188,7 @@ namespace Maroon.CSE.StateMachine
                     }
                 }
 
+                dropdown.SetValueWithoutNotify(selected);
                 dropdown.RefreshShownValue();
             });
 

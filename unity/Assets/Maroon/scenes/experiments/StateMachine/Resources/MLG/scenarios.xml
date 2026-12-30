@@ -4,18 +4,22 @@
         <Translation Key="S1Description">
             <English>Capture all pieces <!-- and reach the target a1 --></English>
             <German>Schlage alle Figuren <!-- und erreiche das Zielfeld a1 --></German>
+            <Ukrainian>Візьми всі фігури</Ukrainian>
         </Translation>
 		<Translation Key="S2Description">
             <English>Capture all pieces <!-- and reach the target h8 --></English>
             <German>Schlage alle Figuren <!-- und erreiche das Zielfeld h8 --></German>
+            <Ukrainian>Візьми всі фігури</Ukrainian>
         </Translation>
 		<Translation Key="S3Description">
             <English>Capture all pieces <!-- and reach the target h2 --></English>
             <German>Schlage alle Figuren <!-- und erreiche das Zielfeld h2 --></German>
+            <Ukrainian>Візьми всі фігури</Ukrainian>
         </Translation>
 				<Translation Key="S4Description">
             <English>Capture all pieces <!-- and reach the target a6 --></English>
             <German>Schlage alle Figuren <!-- und erreiche das Zielfeld a6 --></German>
+            <Ukrainian>Візьми всі фігури</Ukrainian>
         </Translation>
     </Translations>
 </LanguageManager>

@@ -4,67 +4,83 @@
         <Translation Key="Customization_Floor">
             <English>Floor</English>
             <German>Boden</German>
+            <Ukrainian>Підлога</Ukrainian>
         </Translation>
         <Translation Key="Customization_Wall">
             <English>Walls</English>
             <German>Wände</German>
+            <Ukrainian>Стіни</Ukrainian>
         </Translation>
         <Translation Key="Customization_Plants">
             <English>Add Plants</English>
             <German>Pflanzen hinzufügen</German>
+            <Ukrainian>Додати рослини</Ukrainian>
         </Translation>
         <Translation Key="Customization_Deco">
             <English>Add Deco</English>
             <German>Deko hinzufügen</German>
+            <Ukrainian>Додати декор</Ukrainian>
         </Translation>
         <Translation Key="Customization_Hand">
             <English>Hand Model</English>
             <German>Handmodell</German>
+            <Ukrainian>Модель руки</Ukrainian>
         </Translation>
         <Translation Key="Customization_Hand_gamelab">
             <English>Game Lab</English>
             <German>Game Lab</German>
+            <Ukrainian>Game Lab</Ukrainian>
         </Translation>
         <Translation Key="Customization_Hand_schwarz">
             <English>Slim</English>
             <German>Slim</German>
+            <Ukrainian>Тонка</Ukrainian>
         </Translation>
         <Translation Key="Customization_Hand_alien">
             <English>Alien</English>
             <German>Alien</German>
+            <Ukrainian>Інопланетянин</Ukrainian>
         </Translation>
         <Translation Key="Customization_Hand_floppyalien">
             <English>Floppy Alien</English>
             <German>Labbriges Alien</German>
+            <Ukrainian>М'який інопланетянин</Ukrainian>
         </Translation>
         <Translation Key="Customization_Hand_showController">
             <English>Show Controller</English>
             <German>Controller anzeigen</German>
+            <Ukrainian>Показати контролер</Ukrainian>
         </Translation>
         <Translation Key="Customization_Hand_animateWithController">
             <English>Animate with Controller</English>
             <German>Mit Controller animieren</German>
+            <Ukrainian>Анімація за допомогою контролера</Ukrainian>
         </Translation>
 
         <Translation Key="Customization_Pic">
             <English>Pictures</English>
             <German>Gemälde</German>
+            <Ukrainian>Картини</Ukrainian>
         </Translation>
         <Translation Key="Customization_Pic_Classic">
             <English>Classic</English>
             <German>Klassisch</German>
+            <Ukrainian>Класика</Ukrainian>
         </Translation>
         <Translation Key="Customization_Pic_Nature">
             <English>Nature</English>
             <German>Natur</German>
+            <Ukrainian>Природа</Ukrainian>
         </Translation>
         <Translation Key="Customization_Pic_Modern">
             <English>Modern</English>
             <German>Modern</German>
+            <Ukrainian>Сучасне</Ukrainian>
         </Translation>
         <Translation Key="Customization_Pic_Small">
             <English>Small</English>
             <German>Klein</German>
+            <Ukrainian>Маленькі</Ukrainian>
         </Translation>
     </Translations>
 </LanguageManager>

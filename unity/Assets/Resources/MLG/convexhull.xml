@@ -4,116 +4,139 @@
         <Translation Key="CH_Options">
             <English>Options</English>
             <German>Optionen</German>
+            <Ukrainian>Параметри</Ukrainian>
         </Translation>
 
         <Translation Key="CH_Controls">
             <English>Controls</English>
             <German>Steuerung</German>
+            <Ukrainian>Керування</Ukrainian>
         </Translation>
 
         <Translation Key="CH_Pseudocode">
             <English>Pseudocode</English>
             <German>Pseudocode</German>
+            <Ukrainian>Псевдокод</Ukrainian>
         </Translation>
         
         <Translation Key="CH_FacesAndSteps">
             <English>Faces and Steps Counter</English>
             <German>Flächen and Schrittezähler</German>
+            <Ukrainian>Лічильник граней і кроків</Ukrainian>
         </Translation>
 
         <Translation Key="CH_Descriptions">
             <English>Description</English>
             <German>Beschreibung</German>
+            <Ukrainian>Опис</Ukrainian>
         </Translation>
 
         <Translation Key="CH_Algorithm">
             <English>Convexhull Algorithm</English>
             <German>Convexhull Algorithmus</German>
+            <Ukrainian>Алгоритм побудови оболонки</Ukrainian>
         </Translation>
 
         <Translation Key="CH_LeftConvexhullAlgo">
             <English>Left Convexhull Algorithm:</English>
             <German>Linker ConvexHull Algorithmus:</German>
+            <Ukrainian>Алгоритм ліворуч</Ukrainian>
         </Translation>
 
         <Translation Key="CH_RightConvexhullAlgo">
             <English>Right Convexhull Algorithm:</English>
             <German>Rechter ConvexHull Algorithmus:</German>
+            <Ukrainian>Алгоритм праворуч</Ukrainian>
         </Translation>
 
         <Translation Key="CH_NumberOfPoints">
             <English>Number of Points</English>
             <German>Anzahl der Punkte</German>
+            <Ukrainian>Кількість точок</Ukrainian>
         </Translation>
 
         <Translation Key="CH_AnimationSpeed">
             <English>Animation Speed</English>
             <German>Animationsgeschwindigkeit</German>
+            <Ukrainian>Швидкість анімації</Ukrainian>
         </Translation>
 
         <Translation Key="CH_ShowSearchLines">
             <English>Show Search Lines</English>
             <German>Suchlinien anzeigen</German>
+            <Ukrainian>Лінії пошуку</Ukrainian>
         </Translation>
 
         <Translation Key="CH_ShowFaces">
             <English>Show Faces</English>
             <German>Flächen anzeigen</German>
+            <Ukrainian>Показати грані</Ukrainian>
         </Translation>
 
         <Translation Key="CH_Play">
             <English>Play</English>
             <German>Abspielen</German>
+            <Ukrainian>Запустити</Ukrainian>
         </Translation>
 
         <Translation Key="CH_Pause">
             <English>Pause</English>
             <German>Pause</German>
+            <Ukrainian>Пауза</Ukrainian>
         </Translation>
 
         <Translation Key="CH_Resume">
             <English>Resume</English>
             <German>Fortsetzen</German>
+            <Ukrainian>Продовжити</Ukrainian>
         </Translation>
 
         <Translation Key="CH_Reset">
             <English>Reset</English>
             <German>Zurücksetzen</German>
+            <Ukrainian>Скинути</Ukrainian>
         </Translation>
 
         <Translation Key="CH_NextStep">
             <English>Next Step</English>
             <German>Nächster Schritt</German>
+            <Ukrainian>Наступний крок</Ukrainian>
         </Translation>
 
         <Translation Key="CH_PreviousStep">
             <English>Previous Step</English>
             <German>Vorheriger Schritt</German>
+            <Ukrainian>Попередній крок</Ukrainian>
         </Translation>
 
         <Translation Key="CH_FacesPrefix">
             <English>&lt;b>Faces:&lt;/b> &lt;pos=50%></English>
             <German>&lt;b>Flächen:&lt;/b> &lt;pos=50%></German>
+            <Ukrainian>&lt;b>Грані:&lt;/b> &lt;pos=50%></Ukrainian>
         </Translation>
 
         <Translation Key="CH_StepsPrefix">
             <English>&lt;b>Steps:&lt;/b> &lt;pos=50%></English>
             <German>&lt;b>Schritte:&lt;/b> &lt;pos=50%></German>
+            <Ukrainian>&lt;b>Кроки:&lt;/b> &lt;pos=50%></Ukrainian>
         </Translation>
 
         <Translation Key="CH_EnterBattleMode">
             <English>Enter Battle Mode</English>
             <German>Gehe in den Battle Modus</German>
+            <Ukrainian>Режим змагання</Ukrainian>
         </Translation>
 
         <Translation Key="CH_EnterDetailMode">
             <English>Enter Detail Mode</English>
             <German>Gehe in den Detail Modus</German>
+            <Ukrainian>Детальний режим</Ukrainian>
         </Translation>
 
         <Translation Key="CH_GeneratePoints">
             <English>Generate Points</English>
             <German>Generiere Punkte</German>
+            <Ukrainian>Створити точки</Ukrainian>
         </Translation>
 
         <Translation Key="Gift Wrapping Description">
@@ -143,6 +166,19 @@ dequeue - entnimmt die nächste unverarbeitete Kante aus der Warteschlange.
 &lt;color=#FFFC00>■&lt;/color> Aktueller Punkt
 &lt;color=#00F3FF>■&lt;/color> Aktive Kante
 &lt;color=#FF8700>■&lt;/color> Neue Fläche</German>
+            <Ukrainian>Алгоритм «Загортання подарунка» починає з крайньої лівої точки й послідовно обертає площину навколо ребер оболонки, щоб знайти сусідні грані.
+
+&lt;b>Основні дії&lt;/b>
+pivot(a,b) — обертає площину навколо ребра (a,b) і повертає точку, до якої кут повороту найменший.
+add triangle(a,b,c) — будує грань і додає три її ребра до черги.
+dequeue — бере з черги наступне необроблене ребро.
+
+&lt;b>Позначення&lt;/b>
+&lt;color=#0000FF>■&lt;/color> Звичайна точка
+&lt;color=#54FF00>■&lt;/color> Точка оболонки
+&lt;color=#FFFC00>■&lt;/color> Поточна точка
+&lt;color=#00F3FF>■&lt;/color> Активне ребро
+&lt;color=#FF8700>■&lt;/color> Нова грань</Ukrainian>
         </Translation>
 
         <Translation Key="Incremental Description">
@@ -174,6 +210,20 @@ Horizontkanten - Kanten, die genau eine sichtbare und eine nicht-sichtbare Fläc
 &lt;color=#3D11AB>■&lt;/color> Sichtbare Fläche
 &lt;color=#00FF8C>■&lt;/color> Horizontkante
 &lt;color=#FF8700>■&lt;/color> Neue Fläche</German>
+            <Ukrainian>Інкрементний алгоритм будує тетраедр із чотирьох точок, які не лежать в одній площині. Потім додає по одній точці, видаляє видимі з неї грані та закриває отвір новими гранями.
+
+&lt;b>Основні поняття&lt;/b>
+tetrahedron — початкова оболонка з чотирьох граней, утворена віддаленими одна від одної точками.
+visible faces — із точки p видно грані, для яких dot(p − face.a, face.normal) > 0.
+horizon edges — ребра між видимою та невидимою гранями. Вони утворюють край отвору.
+
+&lt;b>Позначення&lt;/b>
+&lt;color=#0000FF>■&lt;/color> Звичайна точка
+&lt;color=#54FF00>■&lt;/color> Точка оболонки
+&lt;color=#FFFC00>■&lt;/color> Поточна точка
+&lt;color=#3D11AB>■&lt;/color> Видима грань
+&lt;color=#00FF8C>■&lt;/color> Ребро горизонту
+&lt;color=#FF8700>■&lt;/color> Нова грань</Ukrainian>
         </Translation>
 
         <Translation Key="QuickHull Description">
@@ -205,17 +255,43 @@ reassign - nach dem Entfernen sichtbarer Flächen werden verwaiste Punkte gegen 
 &lt;color=#FFE500>■&lt;/color> Zugewiesener Punkt
 &lt;color=#AA00FF>■&lt;/color> Sichtbare Fläche
 &lt;color=#00FF8C>■&lt;/color> Horizontkante</German>
+            <Ukrainian>QuickHull будує тетраедр і пов’язує кожну зовнішню точку з гранню, над якою вона розташована найвище. Алгоритм розширює оболонку в напрямку найдальшої точки, доки зовні не залишиться точок.
+
+&lt;b>Основні поняття&lt;/b>
+eye point — найвіддаленіша від своєї грані точка. Вона стає наступною вершиною оболонки.
+visible faces — грані, видимі з цієї точки.
+reassign — точки видалених граней перевіряють знову. Їх пов’язують із новими гранями або відкидають.
+
+&lt;b>Позначення&lt;/b>
+&lt;color=#0000FF>■&lt;/color> Звичайна точка
+&lt;color=#54FF00>■&lt;/color> Точка оболонки
+&lt;color=#FFFC00>■&lt;/color> Поточна точка
+&lt;color=#FFE500>■&lt;/color> Призначена точка
+&lt;color=#AA00FF>■&lt;/color> Видима грань
+&lt;color=#00FF8C>■&lt;/color> Ребро горизонту</Ukrainian>
         </Translation>
 
         <Translation Key="EnterConvexHullExperiment">
             <English>Welcome! Here you can explore different algorithms for computing the 3D convex hull of a point cloud. Generate points, choose an algorithm, and press Play to watch it build the hull step by step.</English>
             <German>Willkommen! Hier kannst du verschiedene Algorithmen zur Berechnung der konvexen Hülle einer 3D-Punktwolke erkunden. Generiere Punkte, wähle einen Algorithmus und drücke Abspielen, um die schrittweise Konstruktion zu beobachten.</German>
+            <Ukrainian>Дослідіть алгоритми побудови тривимірної опуклої оболонки хмари точок. Створіть точки, виберіть алгоритм і натисніть «Запустити», щоб побачити кожен крок побудови.</Ukrainian>
         </Translation>
 
-        <Translation Key="EnterBattleMode">
+        <Translation Key="CH_BattleModeHelp">
             <English>Battle Mode: Two algorithms race on the same point cloud at the same time. Press Play to start and see which one finishes building the convex hull first!</English>
             <German>Battlemode: Zwei Algorithmen treten gleichzeitig auf derselben Punktwolke an. Drücke Abspielen und schau, welcher die konvexe Hülle zuerst fertigstellt!</German>
+            <Ukrainian>Два алгоритми одночасно працюють з тією самою хмарою точок. Натисніть «Запустити» й порівняйте, який із них швидше побудує опуклу оболонку.</Ukrainian>
         </Translation>
 
-    </Translations>
+      <Translation Key="ConvexHull3D">
+      <English>3D convex hull</English>
+      <German>Konvexe Hülle in 3D</German>
+      <Ukrainian>Опукла оболонка в 3D</Ukrainian>
+    </Translation>
+    <Translation Key="Description ConvexHull3D">
+      <English>Compare three algorithms for constructing the convex hull of a point cloud.</English>
+      <German>Vergleiche drei Algorithmen zur Berechnung der konvexen Hülle einer Punktwolke.</German>
+      <Ukrainian>Порівняйте три алгоритми побудови опуклої оболонки хмари точок.</Ukrainian>
+    </Translation>
+  </Translations>
 </LanguageManager>

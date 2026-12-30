@@ -4,8 +4,10 @@
         <Translation Key="Description FallingCoil">
             <English>&lt;align="center"&gt;&lt;size=120%&gt;&lt;b&gt;Falling Coil&lt;/b&gt;&lt;/size&gt;&lt;/align&gt;
 This experiment demonstrates the elecromagnetic phenomena that happen when a magnet falls through a coil and also how different parameters affect the electromagnetic field.</English>
-            <German>&lt;align="center"&gt;&lt;size=120%&gt;&lt;b&gt;Falling Coil&lt;/b&gt;&lt;/size&gt;&lt;/align&gt;
+            <German>&lt;align="center"&gt;&lt;size=120%&gt;&lt;b&gt;Fallende Spule&lt;/b&gt;&lt;/size&gt;&lt;/align&gt;
 Dieses Experiment demonstriert die elektromagnetischen Phänomene, die auftreten, wenn ein Magnet durch eine Spule fällt, und zeigt außerdem, wie verschiedene Parameter das elektromagnetische Feld beeinflussen können.</German>
+            <Ukrainian>&lt;align="center"&gt;&lt;size=120%&gt;&lt;b&gt;Падаюча котушка&lt;/b&gt;&lt;/size&gt;&lt;/align&gt;
+Цей експеримент демонструє електромагнітні явища, які виникають, коли магніт падає крізь котушку, а також те, як різні параметри впливають на електромагнітне поле.</Ukrainian>
         </Translation>
 
         <Translation Key="Description FaradaysLaw">
@@ -13,13 +15,17 @@ Dieses Experiment demonstriert die elektromagnetischen Phänomene, die auftreten
 This experiment shows the interaction between a coil and a magnet, both constrained on a horizontal axis. With moving the magnet, the user can experiment with the magnetic field.</English>
             <German>&lt;align="center"&gt;&lt;size=120%&gt;&lt;b&gt;Faradays Gesetz&lt;/b&gt;&lt;/size&gt;&lt;/align&gt;
 Dieses Experiment zeigt die Wechselwirkung zwischen einer Spule und einem Magneten, die beide auf einer horizontalen Achse eingespannt sind. Durch die Bewegung des Magneten kann der Benutzer mit dem Magnetfeld experimentieren.</German>
+            <Ukrainian>&lt;align="center"&gt;&lt;size=120%&gt;&lt;b&gt;Закон Фарадея&lt;/b&gt;&lt;/size&gt;&lt;/align&gt;
+Цей експеримент показує взаємодію між котушкою та магнітом, які закріплені на горизонтальній осі. Переміщуючи магніт, користувач може експериментувати з магнітним полем.</Ukrainian>
         </Translation>
 
         <Translation Key="Description HuygensPrinciple">
-            <English>&lt;align="center"&gt;&lt;size=120%&gt;&lt;b&gt;Huygen's Priciple&lt;/b&gt;&lt;/size&gt;&lt;/align&gt;
-The Huygen's Principle experiment shows the physical model of diffraction, which states that every point of a wavefront can be seen as a starting point of a new wave. With adapting parameters you can see how these parameters affect the interference patterns.</English>
-            <German>&lt;align="center"&gt;&lt;size=120%&gt;&lt;b&gt;Huygens Prinzip&lt;/b&gt;&lt;/size&gt;&lt;/align&gt;
-Das Huygens Prinzip-Experiment zeigt das physikalische Modell der Wellenbrechung, das besagt, dass jeder Punkt einer Wellenfront als Ausgangspunkt einer neuen Welle betrachtet werden kann. Durch Anpassung der Parameter kann man sehen, wie diese Parameter die Interferenzmuster beeinflussen.</German>
+            <English>&lt;align="center"&gt;&lt;size=120%&gt;&lt;b&gt;Huygens’ Principle&lt;/b&gt;&lt;/size&gt;&lt;/align&gt;
+The Huygens’ Principle experiment shows the physical model of diffraction, which states that every point of a wavefront can be seen as a starting point of a new wave. With adapting parameters you can see how these parameters affect the interference patterns.</English>
+            <German>&lt;align="center"&gt;&lt;size=120%&gt;&lt;b&gt;Huygenssches Prinzip&lt;/b&gt;&lt;/size&gt;&lt;/align&gt;
+Das Experiment zur Beugung zeigt das huygenssche Prinzip, das besagt, dass jeder Punkt einer Wellenfront als Ausgangspunkt einer neuen Welle betrachtet werden kann. Durch Anpassung der Parameter kann man sehen, wie diese Parameter die Interferenzmuster beeinflussen.</German>
+            <Ukrainian>&lt;align="center"&gt;&lt;size=120%&gt;&lt;b&gt;Принцип Гюйгенса&lt;/b&gt;&lt;/size&gt;&lt;/align&gt;
+Експеримент «Принцип Гюйгенса» демонструє фізичну модель дифракції: кожну точку хвильового фронту можна вважати джерелом нової хвилі. Змінюючи параметри, можна побачити, як вони впливають на інтерференційну картину.</Ukrainian>
         </Translation>
 
         <Translation Key="Description VandeGraaffBalloon">
@@ -27,6 +33,8 @@ Das Huygens Prinzip-Experiment zeigt das physikalische Modell der Wellenbrechung
 The Van de Graaff Generator is an electrostatic generator and converts mechanical into electrical energy. This experiment demonstrates a balloon's behaviour if it is exposed to the electrical field between the Van de Graaff generator and a grounding sphere.</English>
             <German>&lt;align="center"&gt;&lt;size=120%&gt;&lt;b&gt;Van de Graaff Ballon Experiment&lt;/b&gt;&lt;/size&gt;&lt;/align&gt;
 Der Van de Graaff Generator ist ein elektrostatischer Generator und wandelt mechanische in elektrische Energie um. Dieses Experiment zeigt, wie sich ein Ballon verhält, wenn er dem elektrischen Feld zwischen dem Van-de-Graaff-Generator und einer Erdungskugel ausgesetzt wird.</German>
+            <Ukrainian>&lt;align="center"&gt;&lt;size=120%&gt;&lt;b&gt;Кулька та генератор Ван де Граафа&lt;/b&gt;&lt;/size&gt;&lt;/align&gt;
+Генератор Ван де Граафа — це електростатичний генератор, який перетворює механічну енергію на електричну. Цей експеримент демонструє поведінку кульки в електричному полі між генератором Ван де Граафа та заземленою сферою.</Ukrainian>
         </Translation>
 
         <Translation Key="Description VandeGraaffGenerator">
@@ -34,6 +42,8 @@ Der Van de Graaff Generator ist ein elektrostatischer Generator und wandelt mech
 The Van de Graaff Generator is an electrostatic generator and converts mechanical into electrical energy. This experiment demonstrates the electric field between the generator and a grounding sphere. If the generator stores enough energy, it even produces visible sparks.</English>
             <German>&lt;align="center"&gt;&lt;size=120%&gt;&lt;b&gt;Van de Graaff Generator&lt;/b&gt;&lt;/size&gt;&lt;/align&gt;
 Der Van de Graaff Generator ist ein elektrostatischer Generator und wandelt mechanische in elektrische Energie um. Dieses Experiment demonstriert das elektrische Feld zwischen dem Generator und einer Erdungskugel. Wenn der Generator genügend Energie speichert, erzeugt er sogar sichtbare Funken.</German>
+            <Ukrainian>&lt;align="center"&gt;&lt;size=120%&gt;&lt;b&gt;Генератор Ван де Граафа&lt;/b&gt;&lt;/size&gt;&lt;/align&gt;
+Генератор Ван де Граафа — це електростатичний генератор, який перетворює механічну енергію на електричну. Цей експеримент демонструє електричне поле між генератором і заземленою сферою. Якщо генератор накопичить достатньо енергії, він навіть створює видимі іскри.</Ukrainian>
         </Translation>
 
         <Translation Key="Description Whiteboard">
@@ -41,22 +51,35 @@ Der Van de Graaff Generator ist ein elektrostatischer Generator und wandelt mech
 A test room where the user can experiment with the whiteboard.</English>
             <German>&lt;align="center"&gt;&lt;size=120%&gt;&lt;b&gt;Whiteboard&lt;/b&gt;&lt;/size&gt;&lt;/align&gt;
 Ein Testraum in welchem mit dem Whiteboard experimentiet werden kann.</German>
+            <Ukrainian>&lt;align="center"&gt;&lt;size=120%&gt;&lt;b&gt;Дошка&lt;/b&gt;&lt;/size&gt;&lt;/align&gt;
+Тестова кімната, де користувач може експериментувати з дошкою.</Ukrainian>
         </Translation>
 
         <Translation Key="Description Physics VR">
-            <English>&lt;align="center"&gt;&lt;size=120%&gt;&lt;b&gt;Physics Laboratory;/b&gt;&lt;/size&gt;&lt;/align&gt;
+            <English>&lt;align="center"&gt;&lt;size=120%&gt;&lt;b&gt;Physics Laboratory&lt;/b&gt;&lt;/size&gt;&lt;/align&gt;
 The physics laboratory includes the following experiments:
 &#8226;&lt;indent=7%&gt;Falling Coil&lt;/indent&gt;
 &#8226;&lt;indent=7%&gt;Faraday's Law&lt;/indent&gt;
-&#8226;&lt;indent=7%&gt;Huygen's Principle&lt;/indent&gt;
+&#8226;&lt;indent=7%&gt;Huygens’ Principle&lt;/indent&gt;
 &#8226;&lt;indent=7%&gt;Van de Graaff Generator and Balloon&lt;/indent&gt;</English>
-            <German>&lt;align="center"&gt;&lt;size=120%&gt;&lt;b&gt;Physik Labor&lt;/b&gt;&lt;/size&gt;&lt;/align&gt;
-Das Physik Labor beinhaltet die folgenden Experimente
-&#8226;&lt;indent=7%&gt;Falling Coil&lt;/indent&gt;
+            <German>&lt;align="center"&gt;&lt;size=120%&gt;&lt;b&gt;Physiklabor&lt;/b&gt;&lt;/size&gt;&lt;/align&gt;
+Das Physiklabor beinhaltet die folgenden Experimente
+&#8226;&lt;indent=7%&gt;Fallende Spule&lt;/indent&gt;
 &#8226;&lt;indent=7%&gt;Faradays Gesetz&lt;/indent&gt;
-&#8226;&lt;indent=7%&gt;Huygens Prinzip&lt;/indent&gt;
+&#8226;&lt;indent=7%&gt;Huygenssches Prinzip&lt;/indent&gt;
 &#8226;&lt;indent=7%&gt;Van de Graaff Generator and Ballon&lt;/indent&gt;</German>
+            <Ukrainian>&lt;align="center"&gt;&lt;size=120%&gt;&lt;b&gt;Лабораторія фізики&lt;/b&gt;&lt;/size&gt;&lt;/align&gt;
+Лабораторія фізики включає такі експерименти:
+&#8226;&lt;indent=7%&gt;Падаюча котушка&lt;/indent&gt;
+&#8226;&lt;indent=7%&gt;Закон Фарадея&lt;/indent&gt;
+&#8226;&lt;indent=7%&gt;Принцип Гюйгенса&lt;/indent&gt;
+&#8226;&lt;indent=7%&gt;Генератор Ван де Граафа та кулька&lt;/indent&gt;</Ukrainian>
         </Translation>
         
+        <Translation Key="Description Catalyst">
+            <English>Explore how a catalyst affects the reaction rate in a reactor.</English>
+            <German>Untersuche, wie ein Katalysator die Reaktionsgeschwindigkeit im Reaktor beeinflusst.</German>
+            <Ukrainian>Досліди, як каталізатор впливає на швидкість реакції в реакторі.</Ukrainian>
+        </Translation>
     </Translations>
 </LanguageManager>

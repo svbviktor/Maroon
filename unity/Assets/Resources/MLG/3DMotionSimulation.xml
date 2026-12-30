@@ -4,130 +4,162 @@
 		<Translation Key="Visualization">
 			<English>Visualization</English>
 			<German>Visualisierung</German>
+			<Ukrainian>Візуалізація</Ukrainian>
 		</Translation>
 		<Translation Key="ShowLabels">
 			<English>Show Labels</English>
 			<German>Beschriftungen anzeigen</German>
+			<Ukrainian>Показати підписи</Ukrainian>
 		</Translation>
 		<Translation Key="ShowOrigin">
 			<English>Show Coordinate Origin</English>
 			<German>Koordinatenursprung anzeigen</German>
+			<Ukrainian>Показати початок координат</Ukrainian>
 		</Translation>
 		<Translation Key="ShowInputField">
 			<English>Show Input Field</English>
 			<German>Eingabefeld anzeigen</German>
+			<Ukrainian>Показати поле введення</Ukrainian>
 		</Translation>
 		<Translation Key="HideInputField">
 			<English>Hide Input Field</English>
 			<German>Eingabefeld ausblenden</German>
+			<Ukrainian>Сховати поле введення</Ukrainian>
 		</Translation>
 		<Translation Key="ShowDataVisualization">
 			<English>Show Data Visualization</English>
 			<German>Daten Visualisierung anzeigen</German>
+			<Ukrainian>Показати візуалізацію даних</Ukrainian>
 		</Translation>
 		<Translation Key="HideDataVisualization">
 			<English>Hide Data Visualization</English>
 			<German>Daten Visualisierung ausblenden</German>
+			<Ukrainian>Сховати візуалізацію даних</Ukrainian>
 		</Translation>
 		<Translation Key="Parameters">
 			<English>Parameters</English>
 			<German>Parameter</German>
+			<Ukrainian>Параметри</Ukrainian>
 		</Translation>
 		<Translation Key="LoadParams">
 			<English>Load Parameters</English>
 			<German>Lade Parameter</German>
+			<Ukrainian>Завантажити параметри</Ukrainian>
 		</Translation>
 		<Translation Key="InitialCond">
 			<English>Initial Conditions</English>
 			<German>Anfangsbedingungen</German>
+			<Ukrainian>Початкові умови</Ukrainian>
 		</Translation>
 		<Translation Key="steps">
 			<English>to [s]             delta t [s]          steps</English>
 			<German>to [s]             delta t [s]          Schritte</German>
+			<Ukrainian>до [с]             delta t [с]          кроки</Ukrainian>
 		</Translation>
 		<Translation Key="DataVisualization">
 			<English>Data Visualization</English>
 			<German>Daten Visualisierung</German>
+			<Ukrainian>Візуалізація даних</Ukrainian>
 		</Translation>
 		<Translation Key="DataVsTime">
 			<English>Data vs Time</English>
 			<German>Datentyp vs Zeit</German>
+			<Ukrainian>Дані в часі</Ukrainian>
 		</Translation>
 		<Translation Key="Choose Data">
 			<English>Choose Data</English>
 			<German>Wähle Datentyp</German>
+			<Ukrainian>Вибрати дані</Ukrainian>
 		</Translation>
 		<Translation Key="P">
 			<English>Power</English>
 			<German>Leistung</German>
+			<Ukrainian>Потужність</Ukrainian>
 		</Translation>
 		<Translation Key="Ekin">
 			<English>Kinetic Energy</English>
 			<German>Kinetische Energie</German>
+			<Ukrainian>Кінетична енергія</Ukrainian>
 		</Translation>
 		<Translation Key="W">
 			<English>Work</English>
 			<German>Arbeit</German>
+			<Ukrainian>Робота</Ukrainian>
 		</Translation>
 		<Translation Key="Default">
 			<English>Default</English>
 			<German>Standard</German>
+			<Ukrainian>Стандартно</Ukrainian>
 		</Translation>
 		<Translation Key="Satellite">
 			<English>Satellite</English>
 			<German>Satellit</German>
+			<Ukrainian>Супутник</Ukrainian>
 		</Translation>
 		<Translation Key="BallInTheWind">
 			<English>Ball in the Wind</English>
 			<German>Ball im Wind</German>
+			<Ukrainian>Кулька у вітрі</Ukrainian>
 		</Translation>
 		<Translation Key="ChargedParticle">
 			<English>Charged Particle</English>
 			<German>Geladenes Teilchen</German>
+			<Ukrainian>Заряджена частинка</Ukrainian>
 		</Translation>
 		<Translation Key="Resonance">
 			<English>Resonance</English>
 			<German>Resonanz</German>
+			<Ukrainian>Резонанс</Ukrainian>
 		</Translation>
 		<Translation Key="ParametricOscillator">
 			<English>Parametric Oscillator</English>
 			<German>Parametrischer Oszillator</German>
+			<Ukrainian>Параметричний осцилятор</Ukrainian>
 		</Translation>
 		<Translation Key="RelaxationOscillator">
 			<English>Relaxation Oscillator</English>
 			<German>Relaxationsoszillator</German>
+			<Ukrainian>Релаксаційний осцилятор</Ukrainian>
 		</Translation>
 		<Translation Key="RocketLaunch">
 			<English>Rocket Launch</English>
 			<German>Raketenstart</German>
+			<Ukrainian>Запуск ракети</Ukrainian>
 		</Translation>
 		<Translation Key="CoupledOscillators">
 			<English>Coupled Oscillators</English>
 			<German>Gekoppelte Oszillatoren</German>
+			<Ukrainian>Зв'язані осцилятори</Ukrainian>
 		</Translation>
 		<Translation Key="Welcome">
 			<English>Welcome to the 3D Motion Simulation experiment. You can use the control buttons at the bottom to start, reset or step through the calculation. Please press the reset button if you change any parameters beforehand.</English>
 			<German>Willkommen bei dem 3D Motion Simulation Experiment. Du kannst die Tasten im unteren Bereich drücken, um die Simulation zu starten, pausieren oder Schritt für Schritt durch die Simulation zu gehen. Bitte betätige bevor du Änderungen an den Parametern vornimmst die Taste "Zurücksetzen".</German>
+			<Ukrainian>Ласкаво просимо до експерименту «3D-рух». Кнопками внизу можна запустити, скинути або покроково виконати розрахунок. Будь ласка, натискай кнопку скидання, перш ніж змінювати будь-які параметри.</Ukrainian>
 		</Translation>
 		<Translation Key="CalculationError">
 			<English>Sadly something went wrong with the calculation. Please check the formula.</English>
 			<German>Leider ist bei der Berechnung ein Fehler aufgetreten. Bitte überprüfe die eingegebenen Formeln.</German>
+			<Ukrainian>На жаль, під час обчислення щось пішло не так. Перевір формулу.</Ukrainian>
 		</Translation>
 		<Translation Key="MassError">
 			<English>Mass can not be negative or equal to 0. Mass is set to 1kg.</English>
 			<German>Die Masse kann nicht negativ oder gleich 0 sein. Setze die Masse auf 1kg.</German>
+			<Ukrainian>Маса не може бути від'ємною або дорівнювати 0. Масу встановлено на 1 кг.</Ukrainian>
 		</Translation>
 		<Translation Key="T0Error">
 			<English>Parameter t0 can not be a negative value. t0 is set to 0.</English>
 			<German>Der Parameter t0 kann nicht negativ sein. Setze t0 auf 0.</German>
+			<Ukrainian>Параметр t0 не може бути від'ємним. t0 встановлено на 0.</Ukrainian>
 		</Translation>
 		<Translation Key="DeltaTError">
 			<English>Delta t can not be negative or equal to 0. Delta t is set to 1.</English>
 			<German>Delta t kann nicht negativ oder gleich 0 sein. Setze Delta t auf 1.</German>
+			<Ukrainian>Delta t не може бути від'ємним або дорівнювати 0. Delta t встановлено на 1.</Ukrainian>
 		</Translation>
 		<Translation Key="StepSizeError">
 			<English>Step size can not be negative or equal to 0. Step size is set to 1.</English>
 			<German>Die Schrittweite können nicht negativ oder gleich 0 sein. Setze Schritte auf 1.</German>
+			<Ukrainian>Крок не може бути від'ємним або дорівнювати 0. Крок встановлено на 1.</Ukrainian>
 		</Translation>		
 	</Translations>
 </LanguageManager>

@@ -23,8 +23,25 @@ namespace Maroon.ScoreView
             }
         }
 
+        public string TitleKey { get; set; }
+        private GEAR.Localization.LanguageManager manager;
+
+        private void UpdateTitle(SystemLanguage _ = SystemLanguage.English)
+        {
+            if (!experimenNameText || !ExperimentScore) return;
+            var title = manager && !string.IsNullOrEmpty(TitleKey) ? manager.GetString(TitleKey) : null;
+            experimenNameText.text = string.IsNullOrEmpty(title) || title == TitleKey ? ExperimentScore.ExperimentName : title;
+        }
+
+        private void OnDestroy()
+        {
+            if (manager) manager.OnLanguageChanged.RemoveListener(UpdateTitle);
+        }
+
         private void Start()
         {
+            manager = GEAR.Localization.LanguageManager.Instance;
+            if (manager) manager.OnLanguageChanged.AddListener(UpdateTitle);
             ExperimentScore?.OnScoreChange.AddListener(UpdateScoreView);
             UpdateScoreView();
         }
@@ -45,7 +62,7 @@ namespace Maroon.ScoreView
                 if (starRenderer) starRenderer.material.SetColor("_Color", starColor);
             }
 
-            if (experimenNameText) experimenNameText.text = ExperimentScore.ExperimentName;
+            UpdateTitle();
             if (scoreText) scoreText.text = $"{_experimentScore.Score}/{_experimentScore.MaxScore}";
         }
     }

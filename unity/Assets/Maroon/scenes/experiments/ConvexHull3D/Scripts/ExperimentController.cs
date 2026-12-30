@@ -112,7 +112,7 @@ namespace Maroon.ComputerScience.ConvexHull3D
             cameraController.target = battleController.LeftHullTransform;
             cameraController.secondaryTarget = battleController.RightHullTransform;
             
-            ShowHelp("EnterBattleMode");
+            ShowHelp("CH_BattleModeHelp");
 
             battleController.Enter();
         }

@@ -5,76 +5,91 @@
         <Translation Key="Voltage">
             <English>Voltage</English>
             <German>Spannung</German>
+            <Ukrainian>Напруга</Ukrainian>
         </Translation>
         
         <Translation Key="Charge">
             <English>Charge</English>
             <German>Ladung</German>
+            <Ukrainian>Заряд</Ukrainian>
         </Translation>
                    
         <Translation Key="ShowFieldLines">
             <English>Show Field Lines</English>
             <German>Feldlinien anzeigen</German>
+            <Ukrainian>Показати силові лінії</Ukrainian>
         </Translation>
         
         <Translation Key="ShowCharge">
             <English>Show Charge</English>
             <German>Ladungen anzeigen</German>
+            <Ukrainian>Показати заряди</Ukrainian>
         </Translation>
 
         <Translation Key="ShowVectorFieldGrid">
             <English>Show Vector Field Grid</English>
             <German>Vektorfeldraster anzeigen</German>
+            <Ukrainian>Показати сітку векторного поля</Ukrainian>
         </Translation>
         
         <Translation Key="Display">
             <English>Display</English>
             <German>Anzeige</German>
+            <Ukrainian>Відображення</Ukrainian>
         </Translation>       
         
-        <Translation Key="Visualization">
+        <Translation Key="FieldVisualization">
             <English>Field Visualization</English>
             <German>Feldvisualisierung</German>
+            <Ukrainian>Візуалізація поля</Ukrainian>
         </Translation>
 
         <Translation Key="EFieldFilling">
             <English>Toggle EField Filling</English>
             <German>EField-Visualisierung</German>
+            <Ukrainian>Заливання E-поля</Ukrainian>
         </Translation>
 
         <Translation Key="VectorfieldResolution">
             <English>Vectorfield Resolution</English>
             <German>Vektorfeld Auflösung</German>
+            <Ukrainian>Роздільна здатність векторного поля</Ukrainian>
         </Translation>
         
         <Translation Key="VanDeGraaffGeneratorIntro">
             <English>This is the Van de Graaff generator experiment. Click on a component to get more information about the single components.</English>
             <German>Das hier ist das Van-de-Graaff-Generator-Experiment. Klicke auf eine Komponente, um mehr Informationen über sie zu erhalten.</German>
+            <Ukrainian>Це експеримент «Генератор Ван де Граафа». Клацни на компонент, щоб дізнатися більше про окремі компоненти.</Ukrainian>
         </Translation>
         
         <Translation Key="VanDeGraaffBallonIntro">
             <English>This is the Van de Graaff balloon experiment. Click on a component to get more information about the single components.</English>
             <German>Das hier ist das Van-de-Graaff-Ballon-Experiment. Klicke auf eine Komponente, um mehr Informationen über sie zu erhalten.</German>
+            <Ukrainian>Це експеримент «Кулька Ван де Граафа». Клацни на компонент, щоб дізнатися більше про окремі компоненти.</Ukrainian>
         </Translation>
             
         <Translation Key="Generator">
             <English>Turn the generator on or off by clicking on the buttons.</English>
             <German>Schalte den Generator ein oder aus, indem du auf die Schaltflächen klickst.</German>
+            <Ukrainian>Умикай і вимикай генератор, натискаючи на кнопки.</Ukrainian>
         </Translation>
         
         <Translation Key="Grounder">
             <English>Move the grounding device by pressing A or D.</English>
             <German>Bewege das Gerät, indem du A oder D drückst.</German>
+            <Ukrainian>Переміщуй заземлювач, натискаючи A або D.</Ukrainian>
         </Translation>
 
         <Translation Key="ChargeGenerator">
             <English>Charge Generator</English>
             <German>Generator Aufladen</German>
+            <Ukrainian>Зарядити генератор</Ukrainian>
         </Translation>
 
         <Translation Key="DischargeGenerator">
             <English>Discharge Generator</English>
             <German>Generator Entladen</German>
+            <Ukrainian>Розрядити генератор</Ukrainian>
         </Translation>
     </Translations>
 </LanguageManager>

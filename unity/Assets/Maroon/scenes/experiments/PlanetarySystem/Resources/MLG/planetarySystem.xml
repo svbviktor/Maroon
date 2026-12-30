@@ -1,12 +1,11 @@
-<?xml version="1.0" encoding="utf-8"?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <LanguageManager>
     <Translations>
-        
         <Translation Key="GravitationalConstante">
             <English>Gravitational Constant G</English>
             <German>Gravitationskonstante G</German>
+            <Ukrainian>Гравітаційна стала G</Ukrainian>
         </Translation>
-
         <Translation Key="ChangeGravitationalConstante">
             <English>
                 <p>change gravitational constant G \n</p>
@@ -16,240 +15,215 @@
                 <p>ändere die Gravitationskonstante G \n</p>
                 <expression>(approximiert 6.674 * 10^-11 m³*kg^-1*s^-2) </expression>
             </German>
+            <Ukrainian>
+                <p>зміна гравітаційної сталої G \n</p>
+                <expression>(приблизно 6.674 * 10^-11 м³*кг^-1*с^-2) </expression>
+            </Ukrainian>
         </Translation>
-
         <Translation Key="TimeSpeed">
             <English>Time / Universe Speed</English>
             <German>Zeit/Universumsgeschwindigkeit</German>
+            <Ukrainian>Швидкість часу / Всесвіту</Ukrainian>
         </Translation>
-
         <Translation Key="ChangeTimeSpeed">
             <English>change or stop  time / universe speed</English>
             <German>ändere oder stoppe die Zeit / Universumsgeschwindigkeit</German>
+            <Ukrainian>змінити або зупинити швидкість часу / Всесвіту</Ukrainian>
         </Translation>
-
         <Translation Key="Cam">
             <English>Camera</English>
             <German>Kamera</German>
+            <Ukrainian>Камера</Ukrainian>
         </Translation>
-
         <Translation Key="ToggleFlyCam">
             <English>
-                <p>toggle FlyCamera: </p> 
-                <p>&lt;color=#810000>[TAB]&lt;/color&gt; </p>
+                <p>toggle FlyCamera: </p>
+                <p>&lt;color=#810000&gt;[TAB]&lt;/color&gt; </p>
             </English>
             <German>
-                <p>umschalten der Flugkamera: </p> 
-                <p>&lt;color=#810000>[TAB]&lt;/color&gt; </p>
+                <p>umschalten der Flugkamera: </p>
+                <p>&lt;color=#810000&gt;[TAB]&lt;/color&gt; </p>
             </German>
+            <Ukrainian>
+                <p>увімкнути вільну камеру: </p>
+                <p>&lt;color=#810000&gt;[TAB]&lt;/color&gt; </p>
+            </Ukrainian>
         </Translation>
-
         <Translation Key="MoveFlyCam">
             <English>
                 <p>move FlyCamera: \n</p>
-                <p>&lt;color=#810000>[W]&lt;/color&gt;, </p>
-                <p>&lt;color=#810000>[A]&lt;/color&gt;, </p>
-                <p>&lt;color=#810000>[S]&lt;/color&gt;, </p>
-                <p>&lt;color=#810000>[D]&lt;/color&gt;, \n</p>
-                <p>&lt;color=#810000>[Q]&lt;/color&gt; / </p>
-                <p>&lt;color=#810000>[SHIFT]&lt;/color&gt;, </p>
-                <p>&lt;color=#810000>[E]&lt;/color&gt; / </p>
-                <p>&lt;color=#810000>[SPACE]\&lt;/color&gt;</p>
+                <p>&lt;color=#810000&gt;[W]&lt;/color&gt;, </p>
+                <p>&lt;color=#810000&gt;[A]&lt;/color&gt;, </p>
+                <p>&lt;color=#810000&gt;[S]&lt;/color&gt;, </p>
+                <p>&lt;color=#810000&gt;[D]&lt;/color&gt;, \n</p>
+                <p>&lt;color=#810000&gt;[Q]&lt;/color&gt; / </p>
+                <p>&lt;color=#810000&gt;[SHIFT]&lt;/color&gt;, </p>
+                <p>&lt;color=#810000&gt;[E]&lt;/color&gt; / </p>
+                <p>&lt;color=#810000&gt;[SPACE]\&lt;/color&gt;</p>
             </English>
             <German>
                 <p>bewege die Flugkamera: \n</p>
-                <p>&lt;color=#810000>[W]&lt;/color&gt;, </p>
-                <p>&lt;color=#810000>[A]&lt;/color&gt;, </p>
-                <p>&lt;color=#810000>[S]&lt;/color&gt;, </p>
-                <p>&lt;color=#810000>[D]&lt;/color&gt;, \n</p>
-                <p>&lt;color=#810000>[Q]&lt;/color&gt; / </p>
-                <p>&lt;color=#810000>[Umschalttaste]&lt;/color&gt;, </p>
-                <p>&lt;color=#810000>[E]&lt;/color&gt; / </p>
-                <p>&lt;color=#810000>[Leertaste]\&lt;/color&gt;</p>
+                <p>&lt;color=#810000&gt;[W]&lt;/color&gt;, </p>
+                <p>&lt;color=#810000&gt;[A]&lt;/color&gt;, </p>
+                <p>&lt;color=#810000&gt;[S]&lt;/color&gt;, </p>
+                <p>&lt;color=#810000&gt;[D]&lt;/color&gt;, \n</p>
+                <p>&lt;color=#810000&gt;[Q]&lt;/color&gt; / </p>
+                <p>&lt;color=#810000&gt;[Umschalttaste]&lt;/color&gt;, </p>
+                <p>&lt;color=#810000&gt;[E]&lt;/color&gt; / </p>
+                <p>&lt;color=#810000&gt;[Leertaste]\&lt;/color&gt;</p>
             </German>
+            <Ukrainian>
+                <p>рух вільної камери: \n</p>
+                <p>&lt;color=#810000&gt;[W]&lt;/color&gt;, </p>
+                <p>&lt;color=#810000&gt;[A]&lt;/color&gt;, </p>
+                <p>&lt;color=#810000&gt;[S]&lt;/color&gt;, </p>
+                <p>&lt;color=#810000&gt;[D]&lt;/color&gt;, \n</p>
+                <p>&lt;color=#810000&gt;[Q]&lt;/color&gt; / </p>
+                <p>&lt;color=#810000&gt;[SHIFT]&lt;/color&gt;, </p>
+                <p>&lt;color=#810000&gt;[E]&lt;/color&gt; / </p>
+                <p>&lt;color=#810000&gt;[SPACE]\&lt;/color&gt;</p>
+            </Ukrainian>
         </Translation>
-
         <Translation Key="ResetCam">
             <English>reset camera</English>
             <German>Kamera zurücksetzen</German>
+            <Ukrainian>скинути камеру</Ukrainian>
         </Translation>
-
         <Translation Key="ChangeFOV">
             <English>change camera fied of view</English>
             <German>ändere das Kamera-Sichtfeld</German>
+            <Ukrainian>змінити поле зору камери</Ukrainian>
         </Translation>
-
         <Translation Key="FollowCam">
             <English>camera follow:</English>
             <German>Kamera folgt:</German>
+            <Ukrainian>слідувати камерою за:</Ukrainian>
         </Translation>
-
         <Translation Key="ClearTrajectories">
             <English>clear trajectories:</English>
             <German>lösche Flugbahnen:</German>
+            <Ukrainian>очистити траєкторії:</Ukrainian>
         </Translation>
-
         <Translation Key="LookAtCam">
             <English>camera look at:</English>
             <German>Kamerablick auf:</German>
+            <Ukrainian>дивитися камерою на:</Ukrainian>
         </Translation>
-
         <Translation Key="PlanetarySystem">
             <English>Planetary System</English>
             <German>Planetensystem</German>
+            <Ukrainian>Планетарна система</Ukrainian>
         </Translation>
-
         <Translation Key="HidePlanets">
             <English>hide planets</English>
             <German>Planeten ausblenden</German>
+            <Ukrainian>приховати планети</Ukrainian>
         </Translation>
-
         <Translation Key="sun_0">
             <English>Sun</English>
             <German>Sonne</German>
+            <Ukrainian>Сонце</Ukrainian>
         </Translation>
-
         <Translation Key="mercury_1">
             <English>Mercury</English>
             <German>Merkur</German>
+            <Ukrainian>Меркурій</Ukrainian>
         </Translation>
-
         <Translation Key="venus_2">
             <English>Venus</English>
             <German>Venus</German>
+            <Ukrainian>Венера</Ukrainian>
         </Translation>
-
         <Translation Key="earth_3">
             <English>Earth</English>
             <German>Erde</German>
+            <Ukrainian>Земля</Ukrainian>
         </Translation>
-
         <Translation Key="mars_4">
             <English>Mars</English>
             <German>Mars</German>
+            <Ukrainian>Марс</Ukrainian>
         </Translation>
-
         <Translation Key="jupiter_5">
             <English>Jupiter</English>
             <German>Jupiter</German>
+            <Ukrainian>Юпітер</Ukrainian>
         </Translation>
-
         <Translation Key="saturn_6">
             <English>Saturn</English>
             <German>Saturn</German>
+            <Ukrainian>Сатурн</Ukrainian>
         </Translation>
-
         <Translation Key="uranus_7">
             <English>Uranus</English>
             <German>Uranus</German>
+            <Ukrainian>Уран</Ukrainian>
         </Translation>
-
         <Translation Key="neptune_8">
             <English>Neptune</English>
             <German>Neptun</German>
+            <Ukrainian>Нептун</Ukrainian>
         </Translation>
-
         <Translation Key="moon_9">
             <English>Moon</English>
             <German>Mond</German>
+            <Ukrainian>Місяць</Ukrainian>
         </Translation>
-
         <Translation Key="pluto_10">
             <English>Pluto</English>
             <German>Pluto</German>
+            <Ukrainian>Плутон</Ukrainian>
         </Translation>
-      
-              <Translation Key="sun_0">
-            <English>Sun</English>
-            <German>Sonne</German>
-        </Translation>
-
-        <Translation Key="mercury_1">
-            <English>Mercury</English>
-            <German>Merkur</German>
-        </Translation>
-
-        <Translation Key="venus_2">
-            <English>Venus</English>
-            <German>Venus</German>
-        </Translation>
-
-        <Translation Key="earth_3">
-            <English>Earth</English>
-            <German>Erde</German>
-        </Translation>
-
-        <Translation Key="mars_4">
-            <English>Mars</English>
-            <German>Mars</German>
-        </Translation>
-
-        <Translation Key="jupiter_5">
-            <English>Jupiter</English>
-            <German>Jupiter</German>
-        </Translation>
-
-        <Translation Key="saturn_6">
-            <English>Saturn</English>
-            <German>Saturn</German>
-        </Translation>
-
-        <Translation Key="uranus_7">
-            <English>Uranus</English>
-            <German>Uranus</German>
-        </Translation>
-
-        <Translation Key="neptune_8">
-            <English>Neptune</English>
-            <German>Neptun</German>
-        </Translation>
-
-        <Translation Key="moon_9">
-            <English>Moon</English>
-            <German>Mond</German>
-        </Translation>
-
-        <Translation Key="pluto_10">
-            <English>Pluto</English>
-            <German>Pluto</German>
-        </Translation>
-
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
         <Translation Key="Rotation">
             <English>rotation</English>
             <German>Rotation</German>
+            <Ukrainian>обертання</Ukrainian>
         </Translation>
-
         <Translation Key="Orientation">
             <English>rotation axis</English>
             <German>Rotationsachse</German>
+            <Ukrainian>вісь обертання</Ukrainian>
         </Translation>
-
         <Translation Key="Trajectories">
             <English>trajectories</English>
             <German>Flugbahnen</German>
+            <Ukrainian>траєкторії</Ukrainian>
         </Translation>
-
         <Translation Key="KinematicSun">
             <English>kinematic</English>
             <German>Kinematik</German>
+            <Ukrainian>кінематика</Ukrainian>
         </Translation>
-
         <Translation Key="HideUI">
             <English>
                 <p>hide UI:</p>
-                <p>&lt;color=#810000>[H]&lt;/color&gt; </p>
+                <p>&lt;color=#810000&gt;[H]&lt;/color&gt; </p>
             </English>
             <German>
                 <p>UI ausblenden: </p>
-                <p>&lt;color=#810000>[H]&lt;/color&gt; </p>
+                <p>&lt;color=#810000&gt;[H]&lt;/color&gt; </p>
             </German>
+            <Ukrainian>
+                <p>приховати інтерфейс:</p>
+                <p>&lt;color=#810000&gt;[H]&lt;/color&gt; </p>
+            </Ukrainian>
         </Translation>
-
-        <Translation Key="Formulas">
+        <Translation Key="PlanetaryFormula">
             <English>Formula</English>
             <German>Formel</German>
+            <Ukrainian>Формула</Ukrainian>
         </Translation>
-
         <Translation Key="Newton">
             <English>
                 <p>Newton's law of Universal Gravitation</p>
@@ -257,8 +231,10 @@
             <German>
                 <p>Newtonsches Gravitationsgesetz</p>
             </German>
+            <Ukrainian>
+                <p>Закон всесвітнього тяжіння Ньютона</p>
+            </Ukrainian>
         </Translation>
-
         <Translation Key="NewtonDescription">
             <English>
                 <p>States that </p>
@@ -280,8 +256,17 @@
                 <p>und umgekehrt proportional zum Quadrat der Entfernung zwischen ihnen. \n\n</p>
                 <p>Mathematisch wird sie durch die folgende Formel dargestellt: </p>
             </German>
+            <Ukrainian>
+                <p>Стверджує, що </p>
+                <p>&lt;color=#810000&gt;будь-яка частинка матерії&lt;/color&gt; </p>
+                <p>у Всесвіті </p>
+                <p>&lt;color=#810000&gt;притягує будь-яку іншу частинку &lt;/color&gt; </p>
+                <p>із силою.\n</p>
+                <p>Ця сила прямо пропорційна добутку їхніх мас </p>
+                <p>і обернено пропорційна квадрату відстані між ними. \n\n</p>
+                <p>Математично це виражається формулою: </p>
+            </Ukrainian>
         </Translation>
-        
         <Translation Key="NewtonFormula">
             <English>
                 <expression>F = G * (m1*m2) / r²</expression>
@@ -289,8 +274,10 @@
             <German>
                 <expression>F = G * (m1*m2) / r²</expression>
             </German>
+            <Ukrainian>
+                <expression>F = G * (m1*m2) / r²</expression>
+            </Ukrainian>
         </Translation>
-
         <Translation Key="NewtonFormulaDescription">
             <English>
                 <p>where:\n</p>
@@ -340,8 +327,31 @@
                 <p>&lt;color=#810000&gt;Abstand&lt;/color&gt; </p>
                 <p>zwischen den Zentren der beiden Körper.\n</p>
             </German>
+            <Ukrainian>
+                <p>де:\n</p>
+                <p>&lt;b&gt;F&lt;/b&gt; </p>
+                <p>це </p>
+                <p>&lt;color=#810000&gt;сила притягання&lt;/color&gt; </p>
+                <p>між двома тілами,\n</p>
+                <p>\n</p>
+                <p>&lt;b&gt;G&lt;/b&gt; </p>
+                <p>це </p>
+                <p>&lt;color=#810000&gt;гравітаційна стала&lt;/color&gt;\n</p>
+                <expression>(приблизно 6.674 * 10^-11 м³*кг^-1*с^-2),\n</expression>
+                <p>\n</p>
+                <p>&lt;b&gt;m1&lt;/b&gt; </p>
+                <p>та </p>
+                <p>&lt;b&gt;m2&lt;/b&gt; </p>
+                <p>це </p>
+                <p>&lt;color=#810000&gt;маси&lt;/color&gt; </p>
+                <p>двох тіл,\n</p>
+                <p>\n</p>
+                <p>&lt;b&gt;r &lt;/b&gt; </p>
+                <p>це </p>
+                <p>&lt;color=#810000&gt;відстань&lt;/color&gt; </p>
+                <p>між центрами двох тіл.\n</p>
+            </Ukrainian>
         </Translation>
-
         <Translation Key="SolarSystem">
             <English>
                 <p>Solar System</p>
@@ -349,8 +359,10 @@
             <German>
                 <p>Sonnensystem</p>
             </German>
+            <Ukrainian>
+                <p>Сонячна система</p>
+            </Ukrainian>
         </Translation>
-
         <Translation Key="SolarSystemDescription">
             <English>
                 <p>Our Solar System is a </p>
@@ -373,8 +385,17 @@
                 <p>&lt;color=#810000&gt;Sonne &lt;/color&gt; </p>
                 <p>kreisen.</p>
             </German>
+            <Ukrainian>
+                <p>Наша Сонячна система — це </p>
+                <p>&lt;color=#810000&gt;Планетарна система&lt;/color&gt;, </p>
+                <p>розташована в Чумацькому Шляху. Вона складається з восьми </p>
+                <p>&lt;color=#810000&gt;гравітаційно пов'язаних&lt;/color&gt; </p>
+                <p>небесних тіл, які називаються </p>
+                <p>&lt;color=#810000&gt;Планетами&lt;/color&gt;, </p>
+                <p>що обертаються навколо центральної зорі під назвою </p>
+                <p>&lt;color=#810000&gt;Сонце&lt;/color&gt;. </p>
+            </Ukrainian>
         </Translation>
-
         <Translation Key="NewtonSolarSystemDescription">
             <English>
                 <p>In context of our solar system </p>
@@ -390,143 +411,174 @@
                 <p>&lt;color=#810000&gt;Gravitationskraft zwischen jedem&lt;/color&gt; </p>
                 <p>Planeten und der Sonne wirkt. </p>
             </German>
+            <Ukrainian>
+                <p>У контексті нашої Сонячної системи </p>
+                <p>&lt;color=#810000&gt;закон Ньютона визначає еліптичні орбіти&lt;/color&gt; </p>
+                <p>планет навколо Сонця, при цьому </p>
+                <p>&lt;color=#810000&gt;гравітаційна сила діє між кожною&lt;/color&gt; </p>
+                <p>планетою та Сонцем. </p>
+            </Ukrainian>
         </Translation>
-
         <Translation Key="PlanetInfo">
             <English>Celestial Body Information</English>
             <German>Himmelskörperinformation</German>
+            <Ukrainian>Інформація про небесне тіло</Ukrainian>
         </Translation>
-        
         <Translation Key="SortingGame">
             <English>Sorting Game</English>
             <German>Sortierspiel</German>
+            <Ukrainian>Гра сортування</Ukrainian>
         </Translation>
-
         <Translation Key="Sunlight">
             <English>
                 <p>sunlight: </p>
-                <p>&lt;color=#810000>[L]&lt;/color&gt; </p>
+                <p>&lt;color=#810000&gt;[L]&lt;/color&gt; </p>
             </English>
             <German>
                 <p>Sonnenlicht: </p>
-                <p>&lt;color=#810000>[L]&lt;/color&gt; </p>
+                <p>&lt;color=#810000&gt;[L]&lt;/color&gt; </p>
             </German>
+            <Ukrainian>
+                <p>сонячне світло: </p>
+                <p>&lt;color=#810000&gt;[L]&lt;/color&gt; </p>
+            </Ukrainian>
         </Translation>
-
         <Translation Key="SolarFlares">
             <English>solar flares</English>
             <German>Sonneneruption</German>
+            <Ukrainian>сонячні спалахи</Ukrainian>
         </Translation>
-
         <Translation Key="Planet">
             <English>Planet</English>
             <German>Planet</German>
+            <Ukrainian>Планета</Ukrainian>
         </Translation>
-
         <Translation Key="PlanetDescription">
             <English>Select a celestial body to show some celestial body information...</English>
             <German>Wähle einen Himmelskörper aus um die Himmelskörperinformation anzuzeigen...</German>
+            <Ukrainian>Виберіть небесне тіло, щоб показати інформацію про нього...</Ukrainian>
         </Translation>
-      
         <Translation Key="Sun">
-          <English>
-            <p>&lt;b&gt;&lt;color=#810000>Sun&lt;/color&gt;&lt;/b&gt; (star / yellow dwarf) </p>
-          </English>
-          <German>
-            <p>&lt;b&gt;&lt;color=#810000>Sonne&lt;/color&gt;&lt;/b&gt; (Stern / Gelber Zwerg) </p>
-          </German>
+            <English>
+                <p>&lt;b&gt;&lt;color=#810000&gt;Sun&lt;/color&gt;&lt;/b&gt; (star / yellow dwarf) </p>
+            </English>
+            <German>
+                <p>&lt;b&gt;&lt;color=#810000&gt;Sonne&lt;/color&gt;&lt;/b&gt; (Stern / Gelber Zwerg) </p>
+            </German>
+            <Ukrainian>
+            <p>&lt;b&gt;&lt;color=#810000&gt;Сонце&lt;/color&gt;&lt;/b&gt; (зоря / жовтий карлик) </p>
+          </Ukrainian>
         </Translation>
-      
         <Translation Key="Mercury">
-          <English>
-            <p>&lt;b&gt;&lt;color=#810000>Mercury&lt;/color&gt;&lt;/b&gt; (planet) </p>
-          </English>
-          <German>
-            <p>&lt;b&gt;&lt;color=#810000>Merkur&lt;/color&gt;&lt;/b&gt; (Planet) </p>
-          </German>
+            <English>
+                <p>&lt;b&gt;&lt;color=#810000&gt;Mercury&lt;/color&gt;&lt;/b&gt; (planet) </p>
+            </English>
+            <German>
+                <p>&lt;b&gt;&lt;color=#810000&gt;Merkur&lt;/color&gt;&lt;/b&gt; (Planet) </p>
+            </German>
+            <Ukrainian>
+            <p>&lt;b&gt;&lt;color=#810000&gt;Меркурій&lt;/color&gt;&lt;/b&gt; (планета) </p>
+          </Ukrainian>
         </Translation>
-
         <Translation Key="Venus">
-          <English>
-            <p>&lt;b&gt;&lt;color=#810000>Venus&lt;/color&gt;&lt;/b&gt; (planet) </p>
-          </English>
-          <German>
-            <p>&lt;b&gt;&lt;color=#810000>Venus&lt;/color&gt;&lt;/b&gt; (Planet) </p>
-          </German>
+            <English>
+                <p>&lt;b&gt;&lt;color=#810000&gt;Venus&lt;/color&gt;&lt;/b&gt; (planet) </p>
+            </English>
+            <German>
+                <p>&lt;b&gt;&lt;color=#810000&gt;Venus&lt;/color&gt;&lt;/b&gt; (Planet) </p>
+            </German>
+            <Ukrainian>
+            <p>&lt;b&gt;&lt;color=#810000&gt;Венера&lt;/color&gt;&lt;/b&gt; (планета) </p>
+          </Ukrainian>
         </Translation>
-
         <Translation Key="Earth">
-          <English>
-            <p>&lt;b&gt;&lt;color=#810000>Earth&lt;/color&gt;&lt;/b&gt; (planet) </p>
-          </English>
-          <German>
-            <p>&lt;b&gt;&lt;color=#810000>Erde&lt;/color&gt;&lt;/b&gt; (Planet) </p>
-          </German>
+            <English>
+                <p>&lt;b&gt;&lt;color=#810000&gt;Earth&lt;/color&gt;&lt;/b&gt; (planet) </p>
+            </English>
+            <German>
+                <p>&lt;b&gt;&lt;color=#810000&gt;Erde&lt;/color&gt;&lt;/b&gt; (Planet) </p>
+            </German>
+            <Ukrainian>
+            <p>&lt;b&gt;&lt;color=#810000&gt;Земля&lt;/color&gt;&lt;/b&gt; (планета) </p>
+          </Ukrainian>
         </Translation>
-
         <Translation Key="Mars">
-          <English>
-            <p>&lt;b&gt;&lt;color=#810000>Mars&lt;/color&gt;&lt;/b&gt; (planet) </p>
-          </English>
-          <German>
-            <p>&lt;b&gt;&lt;color=#810000>Mars&lt;/color&gt;&lt;/b&gt; (Planet) </p>
-          </German>
+            <English>
+                <p>&lt;b&gt;&lt;color=#810000&gt;Mars&lt;/color&gt;&lt;/b&gt; (planet) </p>
+            </English>
+            <German>
+                <p>&lt;b&gt;&lt;color=#810000&gt;Mars&lt;/color&gt;&lt;/b&gt; (Planet) </p>
+            </German>
+            <Ukrainian>
+            <p>&lt;b&gt;&lt;color=#810000&gt;Марс&lt;/color&gt;&lt;/b&gt; (планета) </p>
+          </Ukrainian>
         </Translation>
-
         <Translation Key="Jupiter">
-          <English>
-            <p>&lt;b&gt;&lt;color=#810000>Jupiter&lt;/color&gt;&lt;/b&gt; (planet) </p>
-          </English>
-          <German>
-            <p>&lt;b&gt;&lt;color=#810000>Jupiter&lt;/color&gt;&lt;/b&gt; (Planet) </p>
-          </German>
+            <English>
+                <p>&lt;b&gt;&lt;color=#810000&gt;Jupiter&lt;/color&gt;&lt;/b&gt; (planet) </p>
+            </English>
+            <German>
+                <p>&lt;b&gt;&lt;color=#810000&gt;Jupiter&lt;/color&gt;&lt;/b&gt; (Planet) </p>
+            </German>
+            <Ukrainian>
+            <p>&lt;b&gt;&lt;color=#810000&gt;Юпітер&lt;/color&gt;&lt;/b&gt; (планета) </p>
+          </Ukrainian>
         </Translation>
-
         <Translation Key="Saturn">
-          <English>
-            <p>&lt;b&gt;&lt;color=#810000>Saturn&lt;/color&gt;&lt;/b&gt; (planet) </p>
-          </English>
-          <German>
-            <p>&lt;b&gt;&lt;color=#810000>Saturn&lt;/color&gt;&lt;/b&gt; (Planet) </p>
-          </German>
+            <English>
+                <p>&lt;b&gt;&lt;color=#810000&gt;Saturn&lt;/color&gt;&lt;/b&gt; (planet) </p>
+            </English>
+            <German>
+                <p>&lt;b&gt;&lt;color=#810000&gt;Saturn&lt;/color&gt;&lt;/b&gt; (Planet) </p>
+            </German>
+            <Ukrainian>
+            <p>&lt;b&gt;&lt;color=#810000&gt;Сатурн&lt;/color&gt;&lt;/b&gt; (планета) </p>
+          </Ukrainian>
         </Translation>
-
         <Translation Key="Uranus">
-          <English>
-            <p>&lt;b&gt;&lt;color=#810000>Uranus&lt;/color&gt;&lt;/b&gt; (planet) </p>
-          </English>
-          <German>
-            <p>&lt;b&gt;&lt;color=#810000>Uranus&lt;/color&gt;&lt;/b&gt; (Planet) </p>
-          </German>
+            <English>
+                <p>&lt;b&gt;&lt;color=#810000&gt;Uranus&lt;/color&gt;&lt;/b&gt; (planet) </p>
+            </English>
+            <German>
+                <p>&lt;b&gt;&lt;color=#810000&gt;Uranus&lt;/color&gt;&lt;/b&gt; (Planet) </p>
+            </German>
+            <Ukrainian>
+            <p>&lt;b&gt;&lt;color=#810000&gt;Уран&lt;/color&gt;&lt;/b&gt; (планета) </p>
+          </Ukrainian>
         </Translation>
-
         <Translation Key="Neptune">
-          <English>
-            <p>&lt;b&gt;&lt;color=#810000>Neptune&lt;/color&gt;&lt;/b&gt; (planet) </p>
-          </English>
-          <German>
-            <p>&lt;b&gt;&lt;color=#810000>Neptun&lt;/color&gt;&lt;/b&gt; (Planet) </p>
-          </German>
+            <English>
+                <p>&lt;b&gt;&lt;color=#810000&gt;Neptune&lt;/color&gt;&lt;/b&gt; (planet) </p>
+            </English>
+            <German>
+                <p>&lt;b&gt;&lt;color=#810000&gt;Neptun&lt;/color&gt;&lt;/b&gt; (Planet) </p>
+            </German>
+            <Ukrainian>
+            <p>&lt;b&gt;&lt;color=#810000&gt;Нептун&lt;/color&gt;&lt;/b&gt; (планета) </p>
+          </Ukrainian>
         </Translation>
-      
         <Translation Key="Pluto">
-          <English>
-            <p>&lt;b&gt;&lt;color=#810000>Pluto&lt;/color&gt;&lt;/b&gt; (dwarf planet) </p>
-          </English>
-          <German>
-            <p>&lt;b&gt;&lt;color=#810000>Pluto&lt;/color&gt;&lt;/b&gt; (Zwergplanet) </p>
-          </German>
+            <English>
+                <p>&lt;b&gt;&lt;color=#810000&gt;Pluto&lt;/color&gt;&lt;/b&gt; (dwarf planet) </p>
+            </English>
+            <German>
+                <p>&lt;b&gt;&lt;color=#810000&gt;Pluto&lt;/color&gt;&lt;/b&gt; (Zwergplanet) </p>
+            </German>
+            <Ukrainian>
+            <p>&lt;b&gt;&lt;color=#810000&gt;Плутон&lt;/color&gt;&lt;/b&gt; (карликова планета) </p>
+          </Ukrainian>
         </Translation>
-      
         <Translation Key="Moon">
-          <English>
-            <p>&lt;b&gt;&lt;color=#810000>Moon&lt;/color&gt;&lt;/b&gt; (moon / natural sattellite) </p>
-          </English>
-          <German>
-            <p>&lt;b&gt;&lt;color=#810000>Mond&lt;/color&gt;&lt;/b&gt; (Mond / natürlicher Satellit) </p>
-          </German>
+            <English>
+                <p>&lt;b&gt;&lt;color=#810000&gt;Moon&lt;/color&gt;&lt;/b&gt; (moon / natural sattellite) </p>
+            </English>
+            <German>
+                <p>&lt;b&gt;&lt;color=#810000&gt;Mond&lt;/color&gt;&lt;/b&gt; (Mond / natürlicher Satellit) </p>
+            </German>
+            <Ukrainian>
+            <p>&lt;b&gt;&lt;color=#810000&gt;Місяць&lt;/color&gt;&lt;/b&gt; (супутник / природний супутник) </p>
+          </Ukrainian>
         </Translation>
-
         <Translation Key="PlanetInfo0">
             <English>
                 <p>&lt;b&gt;Celestial Body&lt;/b&gt;: </p>
@@ -534,18 +586,21 @@
             <German>
                 <p>&lt;b&gt;Himmelskörper&lt;/b&gt;: </p>
             </German>
+            <Ukrainian>
+                <p>&lt;b&gt;Небесне тіло&lt;/b&gt;: </p>
+            </Ukrainian>
         </Translation>
-
         <Translation Key="PlanetInfo1">
             <English>
                 <p>&lt;b&gt;Mass &lt;/b&gt;(10^24kg): </p>
-
             </English>
             <German>
                 <p>&lt;b&gt;Masse &lt;/b&gt;(10^24kg): </p>
             </German>
+            <Ukrainian>
+                <p>&lt;b&gt;Маса &lt;/b&gt;(10^24кг): </p>
+            </Ukrainian>
         </Translation>
-
         <Translation Key="PlanetInfo2">
             <English>
                 <p>&lt;b&gt;Diameter &lt;/b&gt;(km): </p>
@@ -553,8 +608,10 @@
             <German>
                 <p>&lt;b&gt;Durchmesser &lt;/b&gt;(km): </p>
             </German>
+            <Ukrainian>
+                <p>&lt;b&gt;Діаметр &lt;/b&gt;(км): </p>
+            </Ukrainian>
         </Translation>
-
         <Translation Key="PlanetInfo3">
             <English>
                 <p>&lt;b&gt;Density&lt;/b&gt;(kg/m^3): </p>
@@ -562,8 +619,10 @@
             <German>
                 <p>&lt;b&gt;Dichte &lt;/b&gt;(kg/m^3): </p>
             </German>
+            <Ukrainian>
+                <p>&lt;b&gt;Густина&lt;/b&gt;(кг/м^3): </p>
+            </Ukrainian>
         </Translation>
-
         <Translation Key="PlanetInfo4">
             <English>
                 <p>&lt;b&gt;Gravity &lt;/b&gt;(m/s^2): </p>
@@ -571,8 +630,10 @@
             <German>
                 <p>&lt;b&gt;Gravitation &lt;/b&gt;(m/s^2): </p>
             </German>
+            <Ukrainian>
+                <p>&lt;b&gt;Гравітація &lt;/b&gt;(м/с^2): </p>
+            </Ukrainian>
         </Translation>
-
         <Translation Key="PlanetInfo5">
             <English>
                 <p>&lt;b&gt;Escape Velocity &lt;/b&gt;(km/s): </p>
@@ -580,8 +641,10 @@
             <German>
                 <p>&lt;b&gt;Fluchtgeschwindigkeit &lt;/b&gt;(km/s): </p>
             </German>
+            <Ukrainian>
+                <p>&lt;b&gt;Друга космічна швидкість &lt;/b&gt;(км/с): </p>
+            </Ukrainian>
         </Translation>
-
         <Translation Key="PlanetInfo6">
             <English>
                 <p>&lt;b&gt;Rotation Period &lt;/b&gt;(hours): </p>
@@ -589,8 +652,10 @@
             <German>
                 <p>&lt;b&gt;Roatationsperiode &lt;/b&gt;(Stunden): </p>
             </German>
+            <Ukrainian>
+                <p>&lt;b&gt;Період обертання &lt;/b&gt;(годин): </p>
+            </Ukrainian>
         </Translation>
-
         <Translation Key="PlanetInfo7">
             <English>
                 <p>&lt;b&gt;Length Of Day &lt;/b&gt;(hours): </p>
@@ -598,8 +663,10 @@
             <German>
                 <p>&lt;b&gt;Tageslänge &lt;/b&gt;(Stunden): </p>
             </German>
+            <Ukrainian>
+                <p>&lt;b&gt;Тривалість доби &lt;/b&gt;(годин): </p>
+            </Ukrainian>
         </Translation>
-
         <Translation Key="PlanetInfo8">
             <English>
                 <p>&lt;b&gt;Distance from Sun &lt;/b&gt;(10^6 km): </p>
@@ -607,8 +674,10 @@
             <German>
                 <p>&lt;b&gt;Entfernung zur Sonne &lt;/b&gt;(10^6 km): </p>
             </German>
+            <Ukrainian>
+                <p>&lt;b&gt;Відстань до Сонця &lt;/b&gt;(10^6 км): </p>
+            </Ukrainian>
         </Translation>
-
         <Translation Key="PlanetInfo9">
             <English>
                 <p>&lt;b&gt;Perihelion &lt;/b&gt;(10^6 km): </p>
@@ -616,8 +685,10 @@
             <German>
                 <p>&lt;b&gt;Perihelium &lt;/b&gt;(10^6 km): </p>
             </German>
+            <Ukrainian>
+                <p>&lt;b&gt;Перигелій &lt;/b&gt;(10^6 км): </p>
+            </Ukrainian>
         </Translation>
-
         <Translation Key="PlanetInfo10">
             <English>
                 <p>&lt;b&gt;Aphelion &lt;/b&gt;(10^6 km): </p>
@@ -625,8 +696,10 @@
             <German>
                 <p>&lt;b&gt;Aphelium &lt;/b&gt;(10^6 km): </p>
             </German>
+            <Ukrainian>
+                <p>&lt;b&gt;Афелій &lt;/b&gt;(10^6 км): </p>
+            </Ukrainian>
         </Translation>
-
         <Translation Key="PlanetInfo11">
             <English>
                 <p>&lt;b&gt;Orbital Period &lt;/b&gt;(days): </p>
@@ -634,8 +707,10 @@
             <German>
                 <p>&lt;b&gt;Umlaufzeit &lt;/b&gt;(Tage): </p>
             </German>
+            <Ukrainian>
+                <p>&lt;b&gt;Орбітальний період &lt;/b&gt;(днів): </p>
+            </Ukrainian>
         </Translation>
-
         <Translation Key="PlanetInfo12">
             <English>
                 <p>&lt;b&gt;Orbital Velocity &lt;/b&gt;(km/s): </p>
@@ -643,8 +718,10 @@
             <German>
                 <p>&lt;b&gt;Orbitalgeschwindigkeit &lt;/b&gt;(km/s): </p>
             </German>
+            <Ukrainian>
+                <p>&lt;b&gt;Орбітальна швидкість &lt;/b&gt;(км/с): </p>
+            </Ukrainian>
         </Translation>
-
         <Translation Key="PlanetInfo13">
             <English>
                 <p>&lt;b&gt;Orbital Inclination &lt;/b&gt;(degrees): </p>
@@ -652,8 +729,10 @@
             <German>
                 <p>&lt;b&gt;Orbitale Neigung &lt;/b&gt;(Grad): </p>
             </German>
+            <Ukrainian>
+                <p>&lt;b&gt;Нахил орбіти &lt;/b&gt;(градусів): </p>
+            </Ukrainian>
         </Translation>
-
         <Translation Key="PlanetInfo14">
             <English>
                 <p>&lt;b&gt;Orbital Eccentricity &lt;/b&gt;(degrees): </p>
@@ -661,8 +740,10 @@
             <German>
                 <p>&lt;b&gt;Exzentrizität der Umlaufbahn &lt;/b&gt;(Grad): </p>
             </German>
+            <Ukrainian>
+                <p>&lt;b&gt;Ексцентриситет орбіти &lt;/b&gt;(градусів): </p>
+            </Ukrainian>
         </Translation>
-
         <Translation Key="PlanetInfo15">
             <English>
                 <p>&lt;b&gt;Obliquity to Orbit: &lt;/b&gt;(degrees): </p>
@@ -670,8 +751,10 @@
             <German>
                 <p>&lt;b&gt;Schräglage zur Umlaufbahn &lt;/b&gt;(Grad): </p>
             </German>
+            <Ukrainian>
+                <p>&lt;b&gt;Нахил осі до орбіти: &lt;/b&gt;(градусів): </p>
+            </Ukrainian>
         </Translation>
-
         <Translation Key="PlanetInfo16">
             <English>
                 <p>&lt;b&gt;Mean Temperature &lt;/b&gt;(degree C): </p>
@@ -679,8 +762,10 @@
             <German>
                 <p>&lt;b&gt;Durchschnittliche Temperatur &lt;/b&gt;(Grad C): </p>
             </German>
+            <Ukrainian>
+                <p>&lt;b&gt;Середня температура &lt;/b&gt;(град C): </p>
+            </Ukrainian>
         </Translation>
-
         <Translation Key="PlanetInfo17">
             <English>
                 <p>&lt;b&gt;Surface Pressure &lt;/b&gt;(bars): </p>
@@ -688,8 +773,10 @@
             <German>
                 <p>&lt;b&gt;Oberflächlicher Druck &lt;/b&gt;(Bar): </p>
             </German>
+            <Ukrainian>
+                <p>&lt;b&gt;Поверхневий тиск &lt;/b&gt;(бар): </p>
+            </Ukrainian>
         </Translation>
-
         <Translation Key="PlanetInfo18">
             <English>
                 <p>&lt;b&gt;Number of Moons &lt;/b&gt;: </p>
@@ -697,8 +784,10 @@
             <German>
                 <p>&lt;b&gt;Anzahl Monde &lt;/b&gt;: </p>
             </German>
+            <Ukrainian>
+                <p>&lt;b&gt;Кількість супутників &lt;/b&gt;: </p>
+            </Ukrainian>
         </Translation>
-
         <Translation Key="PlanetInfo19">
             <English>
                 <p>&lt;b&gt;Ring System &lt;/b&gt;: </p>
@@ -706,8 +795,10 @@
             <German>
                 <p>&lt;b&gt;Ringsystem &lt;/b&gt;: </p>
             </German>
+            <Ukrainian>
+                <p>&lt;b&gt;Кільцева система &lt;/b&gt;: </p>
+            </Ukrainian>
         </Translation>
-
         <Translation Key="PlanetInfo20">
             <English>
                 <p>&lt;b&gt;Global Magnetic Field &lt;/b&gt;: </p>
@@ -715,8 +806,10 @@
             <German>
                 <p>&lt;b&gt;Globales Magnetfeld &lt;/b&gt;: </p>
             </German>
+            <Ukrainian>
+                <p>&lt;b&gt;Глобальне магнітне поле &lt;/b&gt;: </p>
+            </Ukrainian>
         </Translation>
-
         <Translation Key="PlutoNotAPlanet">
             <English>
                 <p>&lt;b&gt; &lt;&lt;planet not found!&gt;&gt;  &lt;/b&gt;\n\n</p>
@@ -728,16 +821,21 @@
             </English>
             <German>
                 <p>&lt;b&gt; &lt;&lt;Planet nicht gefunden!&gt;&gt;  &lt;/b&gt;\n\n</p>
-                <p>In 2006 stufte die Internationale Astronomische Union (IAU) den Status von Pluto </p>
-                <p>aufgrund nicht erfüllter Kriterien für einen vollwertigen Planeten auf einen </p>
+                <p>2006 stufte die Internationale Astronomische Union (IAU) den Status von Pluto </p>
+                <p>aufgrund nicht erfüllter Kriterien für einen vollwertigen Planeten auf einen \n</p>
                 <p>&lt;b&gt;Zwergplaneten&lt;/b&gt; </p>
                 <p>herab. </p>
-                <p>Pluto erfüllt alle Kriterien bis auf eines: Es hat seine Nachbarregion nicht von anderen Objekten "gesäubert". </p>
+                <p>Pluto erfüllt alle Kriterien bis auf eines: Er hat seine Nachbarregion nicht von anderen Objekten "gesäubert". </p>
             </German>
+            <Ukrainian>
+                <p>&lt;b&gt; &lt;&lt;планету не знайдено!&gt;&gt;  &lt;/b&gt;\n\n</p>
+                <p>У 2006 році Міжнародний астрономічний союз (МАС) понизив статус Плутона </p>
+                <p>до \n</p>
+                <p>&lt;b&gt;карликової планети&lt;/b&gt;, </p>
+                <p>оскільки він не відповідав усім критеріям повноцінної планети. </p>
+                <p>Плутон відповідає всім критеріям, крім того, що він «не очистив околиці своєї орбіти від інших об'єктів». </p>
+            </Ukrainian>
         </Translation>
-
-
-
         <!-- Helpi Messages -->
         <Translation Key="EnterPlanetarySystem">
             <English>
@@ -749,7 +847,7 @@
                 <p>you can prove your planetary knowledge </p>
                 <p>in the sorting game or </p>
                 <p>control the visualization with the telscope.</p>
-                </English>
+            </English>
             <German>
                 <p>Willkommen! Hier kannst du unser </p>
                 <p>Planetensystem </p>
@@ -765,8 +863,17 @@
                 <p>Visualisierung </p>
                 <p>steuern.</p>
             </German>
+            <Ukrainian>
+                <p>Ласкаво просимо! Тут ви можете ознайомитися </p>
+                <p>з нашою планетарною системою та впливом гравітації.</p>
+                <p>Озирніться навколо: у цій кімнаті </p>
+                <p>ви можете дізнатися про закон всесвітнього тяжіння Ньютона. </p>
+                <p>Якщо натиснути на монітори ПК, </p>
+                <p>ви зможете перевірити свої знання планет </p>
+                <p>у грі сортування або </p>
+                <p>керувати візуалізацією за допомогою телескопа.</p>
+            </Ukrainian>
         </Translation>
-
         <Translation Key="EnterPlanetarySortingGame">
             <English>
                 <p>In the Sorting Game you have to </p>
@@ -781,11 +888,19 @@
                 <p>Im Sortierspiel musst du die </p>
                 <p>Himmelskörper von der Kiste auf ihre </p>
                 <p>richtige Position im Sonnensystem </p>
-                <p>platzieren. Lies dir die Informationen </p>
+                <p>platzieren.\nLies dir die Informationen </p>
                 <p>zu den Himmelskörpern genau durch. </p>
             </German>
+            <Ukrainian>
+                <p>У грі сортування вам потрібно </p>
+                <p>розмістити небесні тіла </p>
+                <p>з коробки на їхні </p>
+                <p>правильні позиції </p>
+                <p>у Сонячній системі. \n</p>
+                <p>Уважно прочитайте інформацію </p>
+                <p>про небесні тіла. </p>
+            </Ukrainian>
         </Translation>
-
         <Translation Key="OrderedSortingGame">
             <English>
                 <p>Congratulations! All the celestial bodies have been correctly arranged. </p>
@@ -795,8 +910,11 @@
                 <p>Gratuliere! Alle Himmelskörper wurden richtig angeordnet. </p>
                 <p>Wenn du bereits alles erkundet hast, klicke auf den PC-Bildschirm um mit dem Teleskop die Planeten im Weltall zu beobachten. </p>
             </German>
+            <Ukrainian>
+                <p>Вітаємо! Усі небесні тіла правильно розміщено. </p>
+                <p>Якщо ви вже все дослідили, натисніть на екран ПК, щоб за допомогою телескопа спостерігати за планетами в космосі. </p>
+            </Ukrainian>
         </Translation>
-
         <Translation Key="EnterPlanetarySystemSimulation">
             <English>
                 <p>In the planetarys system simulation you can observe the individual planets and their trajectories. </p>
@@ -819,8 +937,17 @@
                 <p>wechseln. </p>
                 <p>Schaffst du es die Planten auf eliptische Flugbahnen zu schicken ohne dass das Sonnensystem zusammenbricht? Oder musst du es erneut probieren? </p>
             </German>
+            <Ukrainian>
+                <p>У симуляції планетарної системи ви можете спостерігати за окремими планетами та їхніми траєкторіями. </p>
+                <p>Спробуйте різні налаштування: </p>
+                <p>Прискорюйте час, змінюйте G або приховуйте планети. </p>
+                <p>Якщо натиснути </p>
+                <p>[Tab], </p>
+                <p>ви можете перемкнутися на керовану </p>
+                <p>вільну камеру. </p>
+                <p>Чи зможете ви відправити планети на еліптичні траєкторії так, щоб Сонячна система не розпалася? Чи доведеться спробувати знову? </p>
+            </Ukrainian>
         </Translation>
-
         <Translation Key="FlyCameraExplained">
             <English>
                 <p>After you have activated the FlyCamera with </p>
@@ -853,6 +980,46 @@
                 <p>die Flugkamera wieder verlassen um die Kamera an den Start zurückzusetzen oder um in der UI etwas umzustellen. </p>
                 <p>Deaktiviere die Kinematik der Sonne, beschleunige die Zeit und verfolge die Planeten. </p>
             </German>
+            <Ukrainian>
+                <p>Після активації вільної камери за допомогою </p>
+                <p>[Tab] </p>
+                <p>ви можете переміщатися в просторі за допомогою </p>
+                <p>[W], </p>
+                <p>[A], </p>
+                <p>[S], </p>
+                <p>[D], </p>
+                <p>[SHIFT], </p>
+                <p>[SPACE]\. </p>
+                <p>Ви можете вийти з режиму польоту в будь-який момент за допомогою </p>
+                <p>[Tab], </p>
+                <p>щоб повернути камеру у вихідне положення або змінити налаштування в інтерфейсі. </p>
+                <p>Вимкніть кінематику Сонця, прискорте час і слідуйте за планетами. </p>
+            </Ukrainian>
+        </Translation>
+        <Translation Key="PlanetPlay">
+            <English>Start</English>
+            <German>Spiel</German>
+            <Ukrainian>Почати гру</Ukrainian>
+        </Translation>
+        <Translation Key="PlanetSort">
+            <English>Sorting Game</English>
+            <German>Sortierspiel</German>
+            <Ukrainian>«Порядок планет»</Ukrainian>
+        </Translation>
+        <Translation Key="PlanetRun">
+            <English>Start</English>
+            <German>Start</German>
+            <Ukrainian>Запустити</Ukrainian>
+        </Translation>
+        <Translation Key="PlanetModel">
+            <English>Simulation</English>
+            <German>Simulation</German>
+            <Ukrainian>симуляцію</Ukrainian>
+        </Translation>
+        <Translation Key="PlanetMnemonic">
+            <English>My Very Easy Method Just Speeds Up Naming</English>
+            <German>Mein Vater erklärt mir jeden Sonntag unseren Nachthimmel</German>
+            <Ukrainian>Мій веселий знайомий Марко юшку сьогодні уранці налив</Ukrainian>
         </Translation>
     </Translations>
 </LanguageManager>

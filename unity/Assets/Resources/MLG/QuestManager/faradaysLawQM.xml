@@ -5,51 +5,61 @@
         <Translation Key="QM_MoveMagnet">
             <English>Move Magnet</English>
             <German>Bewege den Magnet</German>
+            <Ukrainian>Пересувай магніт</Ukrainian>
         </Translation>
 		
 		<Translation Key="QM_MoveMagnetToCoil">
             <English>Move the Magnet near the Coil</English>
             <German>Bewege den Magneten in die Nähe der Spule</German>
+            <Ukrainian>Піднеси магніт ближче до котушки</Ukrainian>
         </Translation>
 		
 		<Translation Key="QM_MoveMagnetAway">
             <English>Move the Magnet away from the Coil.</English>
             <German>Bewege den Magneten von Spule weg.</German>
+            <Ukrainian>Відсунь магніт від котушки.</Ukrainian>
         </Translation>
 		
 		<Translation Key="QM_ChangeParameters">
             <English>Change Experiment Parameters</English>
             <German>Ändere die Versuchsparameter</German>
+            <Ukrainian>Зміни параметри експерименту</Ukrainian>
         </Translation>
         
 		<Translation Key="QM_ChangeMagneticMoment">
             <English>Change Magnetic Moment</English>
             <German>Ändere das magnetische Moment</German>
+            <Ukrainian>Зміни магнітний момент</Ukrainian>
         </Translation>
 		
 		<Translation Key="QM_ChangeCoilConductivity">
             <English>Change Coil Conductivity</English>
             <German>Ändere die Spulenleitfähigkeit</German>
+            <Ukrainian>Зміни провідність котушки</Ukrainian>
         </Translation>
 		
 		<Translation Key="QM_ChangeVisualizationSettings">
             <English>Change Visualization Settings</English>
             <German>Ändere die Visualisierungseinstellungen</German>
+            <Ukrainian>Зміни налаштування візуалізації</Ukrainian>
         </Translation>
 		
 		<Translation Key="QM_ChangeFieldLines">
             <English>Change the Number of Field Lines</English>
             <German>Ändere die Anzahl der Feldlinien</German>
+            <Ukrainian>Зміни кількість силових ліній</Ukrainian>
         </Translation>
 		
 		<Translation Key="QM_ChangeVectorFieldResolution">
             <English>Change the VectorField Resolution</English>
             <German>Ändere die Vektorfeld-Auflösung</German>
+            <Ukrainian>Зміни роздільну здатність векторного поля</Ukrainian>
         </Translation>
 		
 		<Translation Key="QM_EnableIronFilling">
             <English>Enable Iron Filling</English>
             <German>Aktiviere die Eisenspan-Visualisierung</German>
+            <Ukrainian>Увімкни залізні ошурки</Ukrainian>
         </Translation>
 		
     </Translations>

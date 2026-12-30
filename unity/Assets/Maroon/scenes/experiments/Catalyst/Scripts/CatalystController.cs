@@ -6,6 +6,7 @@ using System.Linq;
 using System.Text.RegularExpressions;
 using GameLabGraz.QuestManager;
 using GEAR.Gadgets.Extensions;
+using GEAR.Localization;
 using Maroon.Physics;
 using Maroon.UI;
 using TMPro;
@@ -109,8 +110,29 @@ namespace Maroon.Chemistry.Catalyst
 
         public bool AreHinshelwoodMoleculesFreed => _freedMoleculeCounter == _moleculesToFree;
 
+        private TextMeshProUGUI _addO2ButtonText;
+        private TextMeshProUGUI _addCOButtonText;
+        private TextMeshProUGUI _nextStepButtonText;
+        private TextMeshProUGUI _interactiveToggleLabel;
+        private TextMeshProUGUI _stepWiseToggleLabel;
+        private TMP_Dropdown _variantDropdown;
+        private TextMeshProUGUI _simulationParametersPanelTitle;
+        private TextMeshProUGUI _interactionPanelTitle;
+        private TextMeshProUGUI _optionsPanelTitle;
+        private TextMeshProUGUI _turnOverFrequencyPanelTitle;
+        private TextMeshProUGUI _variationLabel;
+        private TextMeshProUGUI _stepWiseSelectionLabel;
+        private TextMeshProUGUI _interactiveSimulationLabel;
+        private TextMeshProUGUI _temperatureLabel;
+        private TextMeshProUGUI _partialPressureLabel;
+
         private void Awake()
         {
+            if (temperature != null && string.IsNullOrEmpty(temperature.assessmentName))
+                temperature.assessmentName = "temperature";
+            if (partialPressure != null && string.IsNullOrEmpty(partialPressure.assessmentName))
+                partialPressure.assessmentName = "partial_pressure";
+
             var coordFile = Resources.Load<TextAsset>("SurfaceData/Pt-111");
             FillSpawnPoints(coordFile);
             coordFile = Resources.Load<TextAsset>("SurfaceData/Co3O4_111");
@@ -143,7 +165,218 @@ namespace Maroon.Chemistry.Catalyst
                 questManagerObject.SetActive(false);
             }
 
+            InitLanguageDependentUIElements();
+
+            if (LanguageManager.Instance)
+                LanguageManager.Instance.OnLanguageChanged.AddListener(_ => UpdateLanguageDependentUI());
+
+            UpdateLanguageDependentUI();
+
             ResetObject();
+        }
+
+        private void InitLanguageDependentUIElements()
+        {
+            foreach (var btn in Resources.FindObjectsOfTypeAll<Button>())
+            {
+                if (!btn.gameObject.scene.isLoaded) continue;
+                if (btn.gameObject.name == "AddO2Button")
+                    _addO2ButtonText = btn.GetComponentInChildren<TextMeshProUGUI>();
+                else if (btn.gameObject.name == "AddCOButton")
+                    _addCOButtonText = btn.GetComponentInChildren<TextMeshProUGUI>();
+                else if (btn.gameObject.name == "NextStepButton")
+                    _nextStepButtonText = btn.GetComponentInChildren<TextMeshProUGUI>();
+            }
+
+            foreach (var toggle in Resources.FindObjectsOfTypeAll<Toggle>())
+            {
+                if (!toggle.gameObject.scene.isLoaded) continue;
+                if (toggle.gameObject.name == "InteractiveToggle")
+                {
+                    var tmps = toggle.GetComponentsInChildren<TextMeshProUGUI>();
+                    foreach (var tmp in tmps)
+                    {
+                        if (tmp != interactiveSimulationText)
+                        {
+                            _interactiveToggleLabel = tmp;
+                            break;
+                        }
+                    }
+                }
+                else if (toggle.gameObject.name == "StepWiseToggle")
+                {
+                    var tmps = toggle.GetComponentsInChildren<TextMeshProUGUI>();
+                    foreach (var tmp in tmps)
+                    {
+                        if (tmp != stepWiseEnableText)
+                        {
+                            _stepWiseToggleLabel = tmp;
+                            break;
+                        }
+                    }
+                }
+            }
+
+            foreach (var dd in Resources.FindObjectsOfTypeAll<TMP_Dropdown>())
+            {
+                if (dd.gameObject.scene.isLoaded)
+                {
+                    _variantDropdown = dd;
+                    break;
+                }
+            }
+
+            foreach (var tmp in Resources.FindObjectsOfTypeAll<TextMeshProUGUI>())
+            {
+                if (!tmp.gameObject.scene.isLoaded) continue;
+
+                string objName = tmp.gameObject.name.Trim();
+                string currentText = tmp.text != null ? tmp.text.Trim() : "";
+
+                if (objName == "VariationText" || currentText.StartsWith("Variation"))
+                    _variationLabel = tmp;
+                else if (objName == "StepWiseSelectionText" || currentText.StartsWith("Enable Step Wise"))
+                    _stepWiseSelectionLabel = tmp;
+                else if (objName == "InteractiveSimulationText" || currentText.StartsWith("Enable Interactive"))
+                    _interactiveSimulationLabel = tmp;
+                else if (objName == "TemperatureText" || currentText.StartsWith("Temperature ("))
+                    _temperatureLabel = tmp;
+                else if (objName == "PartialPressureText" || currentText.StartsWith("Partial Pressure"))
+                    _partialPressureLabel = tmp;
+                else if (currentText.StartsWith("Simulation Parameters"))
+                    _simulationParametersPanelTitle = tmp;
+                else if (currentText.StartsWith("Interaction"))
+                    _interactionPanelTitle = tmp;
+                else if (currentText.StartsWith("Options"))
+                    _optionsPanelTitle = tmp;
+                else if (currentText.StartsWith("Turn over Frequency"))
+                    _turnOverFrequencyPanelTitle = tmp;
+                else
+                {
+                    var parent = tmp.transform.parent;
+                    if (parent != null)
+                    {
+                        string parentName = parent.gameObject.name.Trim();
+                        if (parentName.Equals("Titel", StringComparison.OrdinalIgnoreCase) ||
+                            parentName.Equals("Title", StringComparison.OrdinalIgnoreCase) ||
+                            parentName.Equals("VariantOptionsTitle", StringComparison.OrdinalIgnoreCase) ||
+                            parent.GetSiblingIndex() == 0)
+                        {
+                            var grandParent = parent.parent;
+                            if (grandParent != null)
+                            {
+                                string grandParentName = grandParent.gameObject.name.Trim();
+                                if (grandParentName == "SimulationParametersPanel")
+                                    _simulationParametersPanelTitle = tmp;
+                                else if (grandParentName == "SpawnMoleculesPanel")
+                                    _interactionPanelTitle = tmp;
+                                else if (grandParentName == "OptionsPanel")
+                                    _optionsPanelTitle = tmp;
+                                else if (grandParentName == "TurnOverFrequencyPanel")
+                                    _turnOverFrequencyPanelTitle = tmp;
+                            }
+                        }
+                    }
+                }
+            }
+
+            if (!_simulationParametersPanelTitle)
+                _simulationParametersPanelTitle = FindPanelTitle("SimulationParametersPanel");
+            if (!_interactionPanelTitle)
+                _interactionPanelTitle = FindPanelTitle("SpawnMoleculesPanel");
+            if (!_optionsPanelTitle)
+                _optionsPanelTitle = FindPanelTitle("OptionsPanel ") ?? FindPanelTitle("OptionsPanel");
+            if (!_turnOverFrequencyPanelTitle)
+                _turnOverFrequencyPanelTitle = FindPanelTitle("TurnOverFrequencyPanel");
+        }
+
+        private static TextMeshProUGUI FindPanelTitle(string panelName)
+        {
+            foreach (var go in Resources.FindObjectsOfTypeAll<GameObject>())
+            {
+                if (!go.scene.isLoaded) continue;
+                if (go.name.Trim() == panelName.Trim())
+                {
+                    if (go.transform.childCount > 0)
+                    {
+                        var titleChild = go.transform.GetChild(0);
+                        var tmp = titleChild.GetComponentInChildren<TextMeshProUGUI>(true);
+                        if (tmp != null) return tmp;
+                    }
+                    var allTmps = go.GetComponentsInChildren<TextMeshProUGUI>(true);
+                    if (allTmps.Length > 0) return allTmps[0];
+                }
+            }
+            return null;
+        }
+
+        /// <summary>Re-applies all language-sensitive UI texts. Called on Start and on every language change.</summary>
+        private void UpdateLanguageDependentUI()
+        {
+            var lm = LanguageManager.Instance;
+            if (lm == null) return;
+
+            if (stepWiseEnableText)
+                stepWiseEnableText.text = lm.GetString(_doStepWiseSimulation ? "catalyst_enabled" : "catalyst_disabled");
+
+            if (interactiveSimulationText)
+                interactiveSimulationText.text = lm.GetString(_doInteractiveSimulation ? "catalyst_enabled" : "catalyst_disabled");
+
+            if (currentStepText && currentStepText.gameObject.activeSelf)
+                currentStepText.text = lm.GetString(CurrentExperimentStage.ToString());
+
+            if (_addO2ButtonText)
+                _addO2ButtonText.text = lm.GetString("add_O2");
+
+            if (_addCOButtonText)
+                _addCOButtonText.text = lm.GetString("add_CO");
+
+            if (_nextStepButtonText)
+                _nextStepButtonText.text = lm.GetString("next_step");
+
+            if (_interactiveToggleLabel)
+                _interactiveToggleLabel.text = lm.GetString("interactive_mode");
+
+            if (_stepWiseToggleLabel)
+                _stepWiseToggleLabel.text = lm.GetString("step_wise_mode");
+
+            if (_stepWiseSelectionLabel)
+                _stepWiseSelectionLabel.text = lm.GetString("enable_step_wise_simulation");
+
+            if (_interactiveSimulationLabel)
+                _interactiveSimulationLabel.text = lm.GetString("enable_interactive_simulation");
+
+            if (_variationLabel)
+                _variationLabel.text = lm.GetString("variation");
+
+            if (_temperatureLabel)
+                _temperatureLabel.text = lm.GetString("temperature_celsius");
+
+            if (_partialPressureLabel)
+                _partialPressureLabel.text = lm.GetString("partial_pressure");
+
+            if (_simulationParametersPanelTitle)
+                _simulationParametersPanelTitle.text = lm.GetString("simulation_parameters");
+
+            if (_interactionPanelTitle)
+                _interactionPanelTitle.text = lm.GetString("interaction");
+
+            if (_optionsPanelTitle)
+                _optionsPanelTitle.text = lm.GetString("options");
+
+            if (_turnOverFrequencyPanelTitle)
+                _turnOverFrequencyPanelTitle.text = lm.GetString("turn_over_frequency");
+
+            if (_variantDropdown != null && _variantDropdown.options.Count >= 3)
+            {
+                int currentVal = _variantDropdown.value;
+                _variantDropdown.options[0].text = lm.GetString("variant_1");
+                _variantDropdown.options[1].text = lm.GetString("variant_2");
+                _variantDropdown.options[2].text = lm.GetString("variant_3");
+                if (_variantDropdown.captionText != null)
+                    _variantDropdown.captionText.text = _variantDropdown.options[currentVal].text;
+                _variantDropdown.RefreshShownValue();
+            }
         }
 
         private void StartExperiment()
@@ -716,7 +949,12 @@ namespace Maroon.Chemistry.Catalyst
             };
 
             if (currentStepText.gameObject.activeSelf)
-                currentStepText.text = CurrentExperimentStage.ToString();
+            {
+                var lm = LanguageManager.Instance;
+                currentStepText.text = lm != null
+                    ? lm.GetString(CurrentExperimentStage.ToString())
+                    : CurrentExperimentStage.ToString();
+            }
             SetSimulationParametersMinMax(ExperimentVariation);
             
             if (isVrVersion)
@@ -742,9 +980,19 @@ namespace Maroon.Chemistry.Catalyst
         {
             _doStepWiseSimulation = val;
             if (stepWiseEnableText)
-                stepWiseEnableText.text = _doStepWiseSimulation ? "enabled" : "disabled";
+            {
+                var lm = LanguageManager.Instance;
+                stepWiseEnableText.text = lm != null
+                    ? lm.GetString(_doStepWiseSimulation ? "catalyst_enabled" : "catalyst_disabled")
+                    : (_doStepWiseSimulation ? "enabled" : "disabled");
+            }
             currentStepText.gameObject.SetActive(val);
-            currentStepText.text = CurrentExperimentStage.ToString();
+            {
+                var lm = LanguageManager.Instance;
+                currentStepText.text = lm != null
+                    ? lm.GetString(CurrentExperimentStage.ToString())
+                    : CurrentExperimentStage.ToString();
+            }
         }
 
         public void NextStepButtonClicked()
@@ -767,14 +1015,24 @@ namespace Maroon.Chemistry.Catalyst
                 _ => CurrentExperimentStage
             };
 
-            currentStepText.text = CurrentExperimentStage.ToString();
+            {
+                var lm = LanguageManager.Instance;
+                currentStepText.text = lm != null
+                    ? lm.GetString(CurrentExperimentStage.ToString())
+                    : CurrentExperimentStage.ToString();
+            }
         }
 
         public void InteractiveSimulationValueChanged(bool val)
         {
             _doInteractiveSimulation = val;
             if (interactiveSimulationText)
-                interactiveSimulationText.text = _doInteractiveSimulation ? "enabled" : "disabled";
+            {
+                var lm = LanguageManager.Instance;
+                interactiveSimulationText.text = lm != null
+                    ? lm.GetString(_doInteractiveSimulation ? "catalyst_enabled" : "catalyst_disabled")
+                    : (_doInteractiveSimulation ? "enabled" : "disabled");
+            }
         }
 
         private static int GetTemperatureIndex(float temperatureValue)

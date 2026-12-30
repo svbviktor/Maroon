@@ -69,6 +69,28 @@ namespace Maroon.Physics.Viscosimeter
             GetAllMeasurableObjects();
         }
 
+        private GEAR.Localization.LanguageManager languageSource;
+        private void Start()
+        {
+            languageSource = GEAR.Localization.LanguageManager.Instance;
+            if (!languageSource) return;
+            languageSource.OnLanguageChanged.AddListener(TranslateFluids);
+            TranslateFluids(languageSource.CurrentLanguage);
+        }
+
+        private void OnDestroy()
+        {
+            if (languageSource) languageSource.OnLanguageChanged.RemoveListener(TranslateFluids);
+        }
+
+        private void TranslateFluids(SystemLanguage language)
+        {
+            if (_fluids == null || !_fluid_dropdown) return;
+            for (int i = 0; i < _fluids.Length; i++)
+                _fluid_dropdown.options[i].text = languageSource.GetString(_fluids[i].fluidNameTranslationKey, language);
+            _fluid_dropdown.RefreshShownValue();
+        }
+
         private void PrepareFluids()
         {
             _fluids = Resources.LoadAll<FluidViscosityData>(
@@ -144,7 +166,9 @@ namespace Maroon.Physics.Viscosimeter
             {
                 ballMaxSpeed = ball_velocity;
             }
-            debug_text.text = "Ball Velocity:\n" + ball_velocity.ToString("0.00000000") + "\nMax Vel:\n" + ballMaxSpeed.ToString("0.00000000") + "\nFluid density\n" + fluid_density_;
+            var language = GEAR.Localization.LanguageManager.Instance;
+            var format = language ? language.GetString("BallVelocityReadout") : "Ball Velocity:\n{0}\nMax Vel:\n{1}\nFluid density\n{2}";
+            debug_text.text = string.Format(format, ball_velocity.ToString("0.00000000"), ballMaxSpeed.ToString("0.00000000"), fluid_density_);
       
         }
 

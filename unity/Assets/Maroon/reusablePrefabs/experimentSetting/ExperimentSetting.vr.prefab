@@ -3713,6 +3713,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1272221725091636341}
     m_Modifications:
+    - target: {fileID: 4090638363657070428, guid: c7ee92604ed6ea744b7204c26cfcbb81, type: 3}
+      propertyPath: MainQuestBody
+      value: 
+      objectReference: {fileID: 2320138328581379366, guid: 165b4be620b6f9247a346ef87397339c, type: 3}
     - target: {fileID: 119559073936594910, guid: c7ee92604ed6ea744b7204c26cfcbb81,
         type: 3}
       propertyPath: m_LocalPosition.y

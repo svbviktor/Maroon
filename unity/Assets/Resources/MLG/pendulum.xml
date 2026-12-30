@@ -4,82 +4,98 @@
         <Translation Key="Parameters">
             <English>Parameters</English>
             <German>Parameter</German>
+            <Ukrainian>Параметри</Ukrainian>
         </Translation>
         
         <Translation Key="PendulumWeight">
             <English>Pendulum Weight</English>
             <German>Pendelgewicht</German>
+            <Ukrainian>Вага маятника</Ukrainian>
         </Translation>
         
         <Translation Key="RopeLength">
             <English>Rope Length</English>
             <German>Seillänge</German>
+            <Ukrainian>Довжина мотузки</Ukrainian>
         </Translation>    
 
         <Translation Key="StopWatch">
-            <English>Stop Watch</English>
+            <English>Stopwatch</English>
             <German>Stoppuhr</German>
+            <Ukrainian>Секундомір</Ukrainian>
         </Translation>
                 
         <Translation Key="Calculator">
             <English>Calculator</English>
             <German>Rechner</German>
+            <Ukrainian>Калькулятор</Ukrainian>
         </Translation>
 
         <Translation Key="EnterNumber">
             <English>Enter number...</English>
             <German>Zahl eingeben...</German>
+            <Ukrainian>Введи число...</Ukrainian>
         </Translation>            
                 
         
         <Translation Key="P1 Welcome">
             <English>Welcome at the Pendulum Experiment. Get used to the experiment: deflect the pendulum with drag and drop.</English>
             <German>Willkommen beim Pendel-Experiment. Mach dich vertraut. Lenke das Pendel mittels Drag and Drop aus.</German>
+            <Ukrainian>Ласкаво просимо до експерименту «Маятник». Освоюйся: відхили маятник за допомогою перетягування.</Ukrainian>
         </Translation>
         
         <Translation Key="P1 Ropelength">
             <English>Well done! Now use the Mouse wheel to adjust the rope length.</English>
             <German>Sehr gut! Jetzt verwende das Mausrad, um die Seillänge zu verändern</German>
+            <Ukrainian>Молодець! Тепер покрути коліщатком миші, щоб змінити довжину мотузки.</Ukrainian>
         </Translation>
         
         <Translation Key="P1 Weight">
             <English>Nice! Now use 'A' and 'D' on your keyboard to adjust the mass.</English>
             <German>Super! Jetzt verändere die Masse mit den Tasten 'A' und 'D'.</German>
+            <Ukrainian>Чудово! Тепер змінюй масу клавішами 'A' і 'D' на клавіатурі.</Ukrainian>
         </Translation>
         
         <Translation Key="P1 Stopwatch Start">
             <English>Perfect! Now start the stop watch by clicking on it.</English>
             <German>Perfekt! Jetzt zur Stoppuhr: Klicke darauf um sie zu starten.</German>
+            <Ukrainian>Ідеально! Тепер запусти секундомір, клацнувши по ньому.</Ukrainian>
         </Translation>
         
         <Translation Key="P1 Stopwatch Stop">
             <English>Now stop it by klicking it again.</English>
             <German>Und jetzt stoppe sie wieder, indem du abermals darauf klickst.</German>
+            <Ukrainian>Тепер зупини його, клацнувши ще раз.</Ukrainian>
         </Translation>
         
         <Translation Key="P1 Timelaps">
             <English>Wow! You found the time laps function! This will come in handy during the experiment!</English>
             <German>Wow! Du hast die Zeitlupe gefunden! Sie wird beim Experimentieren sehr nützlich sein!</German>
+            <Ukrainian>Ого! Ти знайшов функцію сповільнення часу! Вона дуже знадобиться під час експерименту!</Ukrainian>
         </Translation>
         
         <Translation Key="P1 Moveon">
             <English>Great! Click on 'Let's go' at the white board.</English>
             <German>Sehr gut! Klicke auf 'Los gehts!' am Whiteboard.</German>
+            <Ukrainian>Супер! Клацни «Погнали» на дошці.</Ukrainian>
         </Translation>
         
         <Translation Key="P1 Easteregg">
             <English>(Watch out: There is still an easter-egg hidden!)</English>
             <German>(Achtung: Es gibt noch ein Easter Egg!)</German>
+            <Ukrainian>(Зверни увагу: тут захований пасхальний великодень!)</Ukrainian>
         </Translation>
         
         <Translation Key="P1 Start">
             <English>Awesome! Let's move to the next chapter, shall we?</English>
             <German>Sehr gut! Kann's los gehen?</German>
+            <Ukrainian>Класно! Перейдемо до наступного розділу?</Ukrainian>
         </Translation>
         
         <Translation Key="Lets Go">
             <English>Awesome! Let's move to the next chapter, shall we?</English>
             <German>Sehr gut! Kann's los gehen?</German>
+            <Ukrainian>Класно! Перейдемо до наступного розділу?</Ukrainian>
         </Translation>
         
         <Translation Key="P2 Exercise">
@@ -89,91 +105,111 @@ I'm going to support you as best as I can.</English>
             <German>Aufgabe 1: eine Frequenz eines beliebigen Pendels zu messen/errechnen
 Stelle dazu das Pendel auf beliebige Länge und Gewicht. Versuche, 3 mal das Pendel zu messen und trage deine Ergebnisse hier ein.
 Ich werde dich so gut es geht unterstützen.</German>
+            <Ukrainian>Вправа 1: обчисли частоту будь-якого маятника
+Змінюй довжину та масу маятника як завгодно. Спробуй виміряти період 3 рази, обчисли частоту та введи свої значення тут.
+Я допомагатиму тобі якнайкраще.</Ukrainian>
         </Translation>
         
         <Translation Key="P2 Ropelength">
             <English>Length of Rope (cm)</English>
             <German>Länge des Seils (cm)</German>
+            <Ukrainian>Довжина мотузки (см)</Ukrainian>
         </Translation>
         
         <Translation Key="P2 Weight">
             <English>Mass (kg)</English>
             <German>Masse (kg)</German>
+            <Ukrainian>Маса (кг)</Ukrainian>
         </Translation>
         
         <Translation Key="P2 MeasuredTime">
             <English>Measured Time (s)</English>
             <German>Gemessene Zeit (s)</German>
+            <Ukrainian>Виміряний час (с)</Ukrainian>
         </Translation>
         
         <Translation Key="P2 CalcFreq">
             <English>Calculated Frequency (Hz)</English>
             <German>Berechnete Frequenz (Hz)</German>
+            <Ukrainian>Обчислена частота (Гц)</Ukrainian>
         </Translation>
         
         <Translation Key="Check">
             <English>Check</English>
             <German>Prüfen</German>
+            <Ukrainian>Перевірити</Ukrainian>
         </Translation>
         
         <Translation Key="P2 FarDeflected">
             <English>Caution! The simple formula just works for deflection angles lower than 5°</English>
             <German>Achtung! Die simple Formel funktioniert nur für Auslenkungen unter 5°!</German>
+            <Ukrainian>Увага! Проста формула працює лише для кутів відхилення менше 5°</Ukrainian>
         </Translation>
         
         <Translation Key="P2 NoPeriod">
             <English>Caution! This wasn't a period! Your measurement could be wrong.</English>
             <German>Achtung! Das war nicht ganz eine Periode! Deine Messung könnte falsch sein.</German>
+            <Ukrainian>Увага! Це був не повний період! Твоє вимірювання може бути неточним.</Ukrainian>
         </Translation>
         
         <Translation Key="P2 GoodCalc1">
             <English>Awesome! your calculation misses the theory by a margin of</English>
             <German>Sehr gut! Deine Berechnung liegt um nur</German>
+            <Ukrainian>Чудово! Твій розрахунок відрізняється від теорії лише на</Ukrainian>
         </Translation>
         
         <Translation Key="P2 GoodCalc2">
             <English>Hz</English>
             <German>Hz neben der Theorie</German>
+            <Ukrainian>Гц</Ukrainian>
         </Translation>
         
         <Translation Key="P2 BadCalc1">
             <English>I'm sorry, that's not correct. Please check these things:</English>
             <German>Das ist leider nicht ganz korrekt. Prüfe folgende dinge nach:</German>
+            <Ukrainian>На жаль, це неправильно. Перевір ось ці моменти:</Ukrainian>
         </Translation>
         
         <Translation Key="P2 MisCalc">
             <English>you probably miscalculated,</English>
             <German>du hast dich wahrscheinlich verrechnet,</German>
+            <Ukrainian>ти, імовірно, помилився в обчисленнях,</Ukrainian>
         </Translation>
         
         <Translation Key="P2 TimeMeasure">
             <English>your time measurement is not as exactly as it should be,</English>
             <German>deine Zeitmessung scheint nicht genau genug zu sein,</German>
+            <Ukrainian>твоє вимірювання часу недостатньо точне,</Ukrainian>
         </Translation>
         
         <Translation Key="P2 WrongRopeLength">
             <English>your given rope length is not equal to the current rope length,</English>
             <German>deine angegebene Seillänge stimmt nicht mit der derzeitigen überein,</German>
+            <Ukrainian>вказана тобою довжина мотузки не збігається з поточною,</Ukrainian>
         </Translation>
         
         <Translation Key="Try Again">
             <English>Try Again!</English>
             <German>Probier's nochmal!</German>
+            <Ukrainian>Спробуй ще раз!</Ukrainian>
         </Translation>
         
         <Translation Key="P2 FinalQuest">
             <English>So what's the frequency of the pendulum?</English>
             <German>Was ist also die Frequenz des Pendels?</German>
+            <Ukrainian>Отже, яка частота маятника?</Ukrainian>
         </Translation>
         
         <Translation Key="P2 FinalOK">
             <English>Perfect! Let's move on right away!</English>
             <German>Perfekt! Machen wir gleich weiter...</German>
+            <Ukrainian>Ідеально! Рухаємося далі!</Ukrainian>
         </Translation>
         
         <Translation Key="P2 FinalWrong">
             <English>Sorry, that's not correct. You have to calculate the average.</English>
             <German>Das ist leider nicht ganz korrekt. Du musst den Mittelwert berechnen.</German>
+            <Ukrainian>На жаль, це неправильно. Потрібно обчислити середнє значення.</Ukrainian>
         </Translation>
         
         <Translation Key="P3 Exercise">
@@ -181,91 +217,110 @@ Ich werde dich so gut es geht unterstützen.</German>
 Set the pendulum to any desired rope length and mass. Measure the time and frequency. Adjust the rope length or the mass and measure again.</English>
             <German>Aufgabe 2: Zusammenhang zwischen Seillänge/Masse und Frequenz
 Stelle dazu das Pendel auf beliebige Länge und Masse. Miss die Zeit und die Frequenz. Verändere dann die Seillänge oder die Masse und miss nochmal.</German>
+            <Ukrainian>Вправа 2: зв'язок між масою/довжиною мотузки та частотою
+Задай маятнику будь-яку довжину мотузки та масу. Виміряй час і частоту. Зміни довжину мотузки або масу та виміряй знову.</Ukrainian>
         </Translation>
 
         <Translation Key="P3 FinalQuestLength">
             <English>How is the rope length connected to the frequency? The longer the rope, the...</English>
             <German>Wie wirkt sich die Länge des Seils auf die Frequenz aus? Je länger das Seil, desto...</German>
+            <Ukrainian>Як довжина мотузки впливає на частоту? Що довша мотузка, то...</Ukrainian>
         </Translation>
         
          <Translation Key="P3 FinalQuestWeight">
             <English>How is the mass connected to the frequency? The higher the mass, the...</English>
             <German>Wie wirkt sich die Masse auf die Frequenz aus? Je höher die Masse, desto...</German>
+            <Ukrainian>Як маса впливає на частоту? Що більша маса, то...</Ukrainian>
         </Translation>
 
          <Translation Key="P3 HigherFrequ">
             <English>higher the frequency</English>
             <German>höher die Frequenz</German>
+            <Ukrainian>вища частота</Ukrainian>
         </Translation>
         
         <Translation Key="PP3 LowerFrequ">
             <English>lower the frequency</English>
             <German>niedriger die Frequenz</German>
+            <Ukrainian>нижча частота</Ukrainian>
         </Translation>
 
         <Translation Key="No Correlation">
             <English>No Correlation</English>
             <German>hat keine Auswirkung</German>
+            <Ukrainian>не впливає</Ukrainian>
         </Translation>
 
         <Translation Key="Send">
             <English>Send</English>
             <German>Senden</German>
+            <Ukrainian>Надіслати</Ukrainian>
         </Translation>
 
         <Translation Key="P3 CorrAnswWeight">
             <English>Great! The mass doesn't have any correlation to the frequency.</English>
             <German>Sehr gut! Das ist korrekt! Die Masse hat keine Auswirkung auf die Frequenz.</German>
+            <Ukrainian>Чудово! Маса не впливає на частоту.</Ukrainian>
         </Translation>
         
         <Translation Key="P3 FalseAnsw">
             <English>I'm sorry, thats not correct. Please read the questions carefully. You may do more measurements and replace your values above.</English>
             <German>Das ist leider nicht ganz korrekt. Lies dir die Antworten genau durch. Du kannst auch noch mehr Messungen machen und die Werte oben ersetzen.</German>
+            <Ukrainian>На жаль, це неправильно. Уважно перечитай питання. Можеш зробити більше вимірювань і замінити свої значення вище.</Ukrainian>
         </Translation>
         
          <Translation Key="P3 CorrAnswLength">
             <English>Nice one! The rope length dictates the frquency: the longer the rope, the lower the frequency.</English>
             <German>Sehr gut! Das ist korrekt! Die Seillänge bestimmt die Frequenz - je länger das Seil, desto langsamer das Pendel.</German>
+            <Ukrainian>Чудово! Довжина мотузки визначає частоту: що довша мотузка, то нижча частота.</Ukrainian>
         </Translation>
         
         <Translation Key="P3 diff12">
             <English>The first and second measurement should not differ in both mass and rope length, otherwise it will be hard to recognize how they influence the frequency.</English>
             <German>Die erste und zweite Messung sollte sich entweder nur in Masse oder nur in Seillänge unterscheiden. Ansonsten wird es schwierig zu erkennen, wie sich Masse/Seillänge auf die Frequenz auswirken.</German>
+            <Ukrainian>Перше та друге вимірювання не мають відрізнятися одночасно і масою, і довжиною мотузки, інакше буде складно зрозуміти, як вони впливають на частоту.</Ukrainian>
         </Translation>
 
         <Translation Key="P3 diff13">
             <English>The first and third measurement should not differ in both mass and rope length, otherwise it will be hard to recognize how they influence the frequency.</English>
             <German>Die erste und dritte Messung sollte sich entweder nur in Masse oder nur in Seillänge unterscheiden. Ansonsten wird es schwierig zu erkennen, wie sich Masse/Seillänge auf die Frequenz auswirken.</German>
+            <Ukrainian>Перше та третє вимірювання не мають відрізнятися одночасно і масою, і довжиною мотузки, інакше буде складно зрозуміти, як вони впливають на частоту.</Ukrainian>
         </Translation>  
         
         <Translation Key="P3 diff23">
             <English>The second and third measurement should not differ in both mass and rope length, otherwise it will be hard to recognize how they influence the frequency.</English>
             <German>Die zweite und dritte Messung sollte sich entweder nur in Masse oder nur in Seillänge unterscheiden. Ansonsten wird es schwierig zu erkennen, wie sich Masse/Seillänge auf die Frequenz auswirken.</German>
+            <Ukrainian>Друге та третє вимірювання не мають відрізнятися одночасно і масою, і довжиною мотузки, інакше буде складно зрозуміти, як вони впливають на частоту.</Ukrainian>
         </Translation>
         
         <Translation Key="P3 same12">
             <English>The first and second measurement should differ in either mass or rope length, otherwise it will be hard to recognize how they influence the frequency.</English>
             <German>Die erste und zweite Messung sollten nicht in Masse und Seillänge gleich sein. Ansonsten wird es schwierig zu erkennen, wie sich Masse/Seillänge auf die Frequenz auswirken.</German>
+            <Ukrainian>Перше та друге вимірювання мають відрізнятися або масою, або довжиною мотузки, інакше буде складно зрозуміти, як вони впливають на частоту.</Ukrainian>
         </Translation>
         
         <Translation Key="P3 same13">
             <English>The first and third measurement should differ in either mass or rope length, otherwise it will be hard to recognize how they influence the frequency.</English>
             <German>Die erste und dritte Messung sollten nicht in Masse und Seillänge gleich sein. Ansonsten wird es schwierig zu erkennen, wie sich Masse/Seillänge auf die Frequenz auswirken.</German>
+            <Ukrainian>Перше та третє вимірювання мають відрізнятися або масою, або довжиною мотузки, інакше буде складно зрозуміти, як вони впливають на частоту.</Ukrainian>
         </Translation>
         
         <Translation Key="P3 same23">
             <English>The second and third measurement should differ in either mass or rope length, otherwise it will be hard to recognize how they influence the frequency.</English>
             <German>Die zweite und dritte Messung sollten nicht in Masse und Seillänge gleich sein. Ansonsten wird es schwierig zu erkennen, wie sich Masse/Seillänge auf die Frequenz auswirken.</German>
+            <Ukrainian>Друге та третє вимірювання мають відрізнятися або масою, або довжиною мотузки, інакше буде складно зрозуміти, як вони впливають на частоту.</Ukrainian>
         </Translation>
         
         <Translation Key="P3 length123">
             <English>You have chosen the same rope length 3 times. You should choose a different rope length once, otherwise it will be hard to recognize how they influence the frequency.</English>
             <German>Du hast drei mal die gleiche Seillänge gewählt. Wähle einmal eine andere. Ansonsten wird es schwierig zu erkennen, wie sich Masse/Seillänge auf die Frequenz auswirken.</German>
+            <Ukrainian>Ти обрав однакову довжину мотузки 3 рази. Обери один раз іншу, інакше буде складно зрозуміти, як це впливає на частоту.</Ukrainian>
         </Translation>
         
         <Translation Key="P3 weight123">
             <English>You have chosen the same mass 3 times. You should choose a differentmass once, otherwise it will be hard to recognize how they influence the frequency.</English>
             <German>Du hast drei mal die gleiche Masse gewählt. Wähle einmal eine andere. Ansonsten wird es schwierig zu erkennen, wie sich Masse/Seillänge auf die Frequenz auswirken.</German>
+            <Ukrainian>Ти обрав однакову масу 3 рази. Обери один раз іншу, інакше буде складно зрозуміти, як це впливає на частоту.</Ukrainian>
         </Translation>
         
     </Translations>

@@ -5,62 +5,104 @@
 		<Translation Key="QM_Instructions">
 			<English>Experiment Instructions</English>
 			<German>Anweisungen zum Experiment</German>
+			<Ukrainian>Інструкції до експерименту</Ukrainian>
 		</Translation>
 
 		<Translation Key="QM_ReadInstructions">
 			<English>Read Instructions on the Whiteboard</English>
 			<German>Anweisungen auf am Whiteboard lesen</German>
+			<Ukrainian>Прочитай інструкції на дошці</Ukrainian>
 		</Translation>
 
         <Translation Key="QM_WaveSimulation">
             <English>Wave Simulation</English>
             <German>Wellen Simulation</German>
+            <Ukrainian>Симуляція хвилі</Ukrainian>
         </Translation>
 		
 		<Translation Key="QM_StartSimulation">
             <English>Start Simulation</English>
             <German>Starte die Simulation</German>
+            <Ukrainian>Запустити симуляцію</Ukrainian>
         </Translation>
 
       <Translation Key="QM_ChangeSlitNumber2">
 			<English>Change Slit Number to 2</English>
 			<German>Ändere die Spaltenanzahl auf 2</German>
+			<Ukrainian>Зміни кількість щілин на 2</Ukrainian>
 		</Translation>
 
 	    <Translation Key="QM_ChangeSlitWidth">
 		    <English>Change Slit Width</English>
 		    <German>Ändere die Spaltenbreite</German>
+	    	<Ukrainian>Зміни ширину щілини</Ukrainian>
 	    </Translation>	    
       
       <Translation Key="QM_MoveSlitPlate">
 		    <English>Move Slith Plate</English>
 		    <German>Bewege die Spaltenplatte</German>
+	    	<Ukrainian>Перемісти пластину зі щілинами</Ukrainian>
 	    </Translation>
 
 	    <Translation Key="QM_ChangeWaveParameters">
 		    <English>Change Wave Parameters</English>
 		    <German>Ändere die Wellenparameter</German>
+	    	<Ukrainian>Зміни параметри хвилі</Ukrainian>
 	    </Translation>
 		
 	    <Translation Key="QM_IntensityDistribution">
 		    <English>Intensity Distribution</English>
 		    <German>Intensitätsverteilung</German>
+	    	<Ukrainian>Розподіл інтенсивності</Ukrainian>
 	    </Translation>
 
 		<Translation Key="QM_IntensityDistribution1">
 			<English>Find the Parameters to create the intensity distribution 1</English>
 			<German>Bestimme die Parameter für die Intensitätsverteilung 1</German>
+			<Ukrainian>Знайди параметри для розподілу інтенсивності 1</Ukrainian>
 		</Translation>
 
 	    <Translation Key="QM_IntensityDistribution2">
 			<English>Find the Parameters to create the intensity distribution 2</English>
 		    <German>Bestimme die Parameter für die Intensitätsverteilung 2</German>
+	    	<Ukrainian>Знайди параметри для розподілу інтенсивності 2</Ukrainian>
 	    </Translation>
 
 	    <Translation Key="QM_IntensityDistribution3">
 		    <English>Find the Parameters to create the intensity distribution 3</English>
 		    <German>Bestimme die Parameter für die Intensitätsverteilung 3</German>
+	    	<Ukrainian>Знайди параметри для розподілу інтенсивності 3</Ukrainian>
 	    </Translation>
 
+        <Translation Key="QM_ChangeSlitPlate">
+            <English>Change the slit plate</English>
+            <German>Wechsle die Spaltblende</German>
+            <Ukrainian>Заміни пластину зі щілинами</Ukrainian>
+        </Translation>
+        <Translation Key="QM_ChangeWaveParameter">
+            <English>Change a wave parameter</English>
+            <German>Ändere einen Wellenparameter</German>
+            <Ukrainian>Зміни один із параметрів хвилі</Ukrainian>
+        </Translation>
+        <Translation Key="QM_ChangePropagationMode">
+            <English>Change the propagation mode</English>
+            <German>Ändere den Ausbreitungsmodus</German>
+            <Ukrainian>Зміни режим поширення хвилі</Ukrainian>
+        </Translation>
+        <Translation Key="QM_ChangeWaveColor">
+            <English>Change the wave color</English>
+            <German>Ändere die Wellenfarbe</German>
+            <Ukrainian>Зміни колір хвилі</Ukrainian>
+        </Translation>
+        <Translation Key="QM_ChangeWallFloor">
+            <English>Change the floor or walls</English>
+            <German>Ändere den Boden oder die Wände</German>
+            <Ukrainian>Зміни підлогу або стіни</Ukrainian>
+        </Translation>
+        <Translation Key="QM_ChangeDeco">
+            <English>Add or change decorations</English>
+            <German>Füge Dekoration hinzu oder ändere sie</German>
+            <Ukrainian>Додай або зміни декоративні об’єкти</Ukrainian>
+        </Translation>
     </Translations>
 </LanguageManager>

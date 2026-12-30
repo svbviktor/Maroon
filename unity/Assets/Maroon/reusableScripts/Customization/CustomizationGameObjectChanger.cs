@@ -13,7 +13,8 @@ public class CustomizationGameObjectChanger : MonoBehaviour
 
         for (var i = 0; i < changingObjects.Count; ++i)
         {
-            changingObjects[i].SetActive(i == selectedMaterial);
+            // Some VR rooms omit the optional wall pictures.
+            if (changingObjects[i]) changingObjects[i].SetActive(i == selectedMaterial);
         }
     }
 }

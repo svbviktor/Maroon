@@ -4,86 +4,103 @@
         <Translation Key="Titrant">
             <English>Titrant</English>
             <German>Titrant</German>
+            <Ukrainian>Титрант</Ukrainian>
         </Translation>
 
         <Translation Key="Parameters">
             <English>Parameters</English>
             <German>Parameter</German>
+            <Ukrainian>Параметри</Ukrainian>
         </Translation>
         
         <Translation Key="Base">
             <English>Base</English>
             <German>Base</German>
+            <Ukrainian>Основа</Ukrainian>
         </Translation>
 
         <Translation Key="Acid">
             <English>Acid</English>
             <German>Säure</German>
+            <Ukrainian>Кислота</Ukrainian>
         </Translation>
 
         <Translation Key="Indicator">
             <English>Indicator</English>
             <German>Indikator</German>
+            <Ukrainian>Індикатор</Ukrainian>
         </Translation>
 
         <Translation Key="Concentration">
             <English>Concentration</English>
             <German>Konzentration</German>
+            <Ukrainian>Концентрація</Ukrainian>
         </Translation>
 
         <Translation Key="Visualization">
             <English>Visualization</English>
             <German>Visualisierung</German>
+            <Ukrainian>Візуалізація</Ukrainian>
         </Translation>
 
         <Translation Key="FluidRestriction">
             <English>Fluid Restriction</English>
             <German>Flüssigkeitsbeschränkung</German>
+            <Ukrainian>Максимальний об'єм титранту</Ukrainian>
         </Translation>
 
         <Translation Key="Display">
             <English>Display</English>
             <German>Anzeige</German>
+            <Ukrainian>Відображення</Ukrainian>
         </Translation>
 
         <Translation Key="EquivalencePoint">
             <English>Equivalence Point</English>
             <German>Äquivalenzpunkt</German>
+            <Ukrainian>Еквівалентна точка</Ukrainian>
         </Translation>
 
         <Translation Key="VolumeAdded">
             <English>Volume Added</English>
             <German>Volumenzugabe</German>
+            <Ukrainian>Доданий об'єм</Ukrainian>
         </Translation>
 
         <Translation Key="Volume">
             <English>Volume</English>
             <German>Volumen</German>
+            <Ukrainian>Об'єм</Ukrainian>
         </Translation>
 
         <Translation Key="Graph">
             <English>Graph</English>
             <German>Graph</German>
+            <Ukrainian>Графік</Ukrainian>
         </Translation>
 
         <Translation Key="TitrationCurve">
             <English>Titration curve</English>
             <German>Titrationskurve</German>
+            <Ukrainian>Крива титрування</Ukrainian>
         </Translation>
 
         <Translation Key="Phenolphthalein">
             <English>Phenolphthalein</English>
             <German>Phenolphthalein</German>
+            <Ukrainian>Фенолфталеїн</Ukrainian>
         </Translation>
 
         <Translation Key="MethylOrange">
             <English>Methyl orange</English>
             <German>Methylorange</German>
+            <Ukrainian>Метилоранж</Ukrainian>
         </Translation>
 
         <Translation Key="BromothymolBlue">
             <English>Bromothymol blue</English>
             <German>Bromthymolblau</German>
+            <Ukrainian>Бромтимоловий синій</Ukrainian>
         </Translation>
 
         

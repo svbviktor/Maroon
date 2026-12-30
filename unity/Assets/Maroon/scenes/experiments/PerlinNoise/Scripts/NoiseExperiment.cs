@@ -223,9 +223,7 @@ namespace Maroon.ComputerScience.PerlinNoise
             if (_dialogue_manager == null)
                 return;
 
-            var message = LanguageManager.Instance.GetString(key);
-
-            _dialogue_manager.ShowMessage(message);
+            _dialogue_manager.ShowLocalizedMessage(key);
         }
 
     }

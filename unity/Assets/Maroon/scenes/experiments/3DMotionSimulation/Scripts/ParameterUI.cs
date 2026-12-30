@@ -114,8 +114,7 @@ namespace Maroon.Parameter
             if (_dialogueManager == null)
                 _dialogueManager = FindObjectOfType<DialogueManager>();
 
-            string message = LanguageManager.Instance.GetString("Welcome");
-            DisplayMessage(message);
+            if (_dialogueManager) _dialogueManager.ShowLocalizedMessage("Welcome");
         }
 
         public void OnFilesLoadedInital()

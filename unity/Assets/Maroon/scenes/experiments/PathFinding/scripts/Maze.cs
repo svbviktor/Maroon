@@ -245,6 +245,37 @@ public class Maze : PausableObject, IResetObject
     }
 
 
+    private string codeWithOriginalTitle;
+    private GEAR.Localization.LanguageManager codeLanguage;
+
+    private void OnDestroy()
+    {
+        if (codeLanguage) codeLanguage.OnLanguageChanged.RemoveListener(RefreshCodeTitle);
+    }
+
+    private void RefreshCodeTitle(SystemLanguage language)
+    {
+        if (!_algoPseudoCode || codeWithOriginalTitle == null) return;
+        const string prefix = "<style=\"sortingTitle\">";
+        int start = codeWithOriginalTitle.IndexOf(prefix, StringComparison.Ordinal);
+        int end = codeWithOriginalTitle.IndexOf(":</style>", StringComparison.Ordinal);
+        if (!codeLanguage || start < 0 || end <= start + prefix.Length)
+        {
+            _algoPseudoCode.text = codeWithOriginalTitle;
+            return;
+        }
+        start += prefix.Length;
+        var title = codeWithOriginalTitle.Substring(start, end - start);
+        var key = title switch
+        {
+            "Dijkstra" => "PF_DijkstraName",
+            "Breadth First Search" => "Breadth First",
+            "Depth First Search" => "Depth First",
+            _ => title
+        };
+        _algoPseudoCode.text = codeWithOriginalTitle.Substring(0, start) + codeLanguage.GetString(key, language) + codeWithOriginalTitle.Substring(end);
+    }
+
     public void DisplayPseudocode(List<string> pseudocode, int highlightLine)
     {
         string highlightedCode = "";
@@ -260,6 +291,12 @@ public class Maze : PausableObject, IResetObject
             }
         }
 
-        _algoPseudoCode.text = highlightedCode;
+        codeWithOriginalTitle = highlightedCode;
+        if (!codeLanguage)
+        {
+            codeLanguage = GEAR.Localization.LanguageManager.Instance;
+            if (codeLanguage) codeLanguage.OnLanguageChanged.AddListener(RefreshCodeTitle);
+        }
+        RefreshCodeTitle(codeLanguage ? codeLanguage.CurrentLanguage : SystemLanguage.English);
     }
 }

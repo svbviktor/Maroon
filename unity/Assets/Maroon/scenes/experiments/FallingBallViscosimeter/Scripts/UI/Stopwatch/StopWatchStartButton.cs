@@ -1,6 +1,7 @@
 using System;
 using System.Collections;
 using System.Collections.Generic;
+using GEAR.Localization;
 using Maroon.UI;
 using TMPro;
 using UnityEngine;
@@ -39,12 +40,17 @@ namespace Maroon.Physics.Viscosimeter
                 if (hovering)
                 {
                     hover_timer += Time.unscaledDeltaTime;
-                    text.text = "Dropping in " + (3 - Math.Floor(hover_timer)).ToString("0") + " Seconds";
-                    timer_countdown.text = (3 - Math.Floor(hover_timer)).ToString("0");
+                    int remaining = (int)(3 - Math.Floor(hover_timer));
+                    var lm = LanguageManager.Instance;
+                    text.text = lm != null
+                        ? string.Format(lm.GetString("dropping_in_seconds"), remaining)
+                        : "Dropping in " + remaining + " Seconds";
+                    timer_countdown.text = remaining.ToString("0");
                 }
                 else
                 {
-                    text.text = "Start";
+                    var lm = LanguageManager.Instance;
+                    text.text = lm != null ? lm.GetString("btn_start") : "Start";
                     timer_countdown.text = "3";
                 }
             }

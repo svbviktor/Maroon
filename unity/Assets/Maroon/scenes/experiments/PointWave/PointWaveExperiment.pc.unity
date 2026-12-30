@@ -4118,7 +4118,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e40813caf04046245adca9d9f261bd42, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  key: Button_Add
+  key: PointWave_AddSource
   suffix: 
 --- !u!1 &1906362050
 GameObject:

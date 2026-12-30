@@ -4,49 +4,62 @@
 		<Translation Key="DescriptionTitle">
 			<English>Description</English>
 			<German>Beschreibung</German>
+            <Ukrainian>Опис</Ukrainian>
 		</Translation>
         
         <Translation Key="BreadthFirstSeach">
             <English>Breadth First is a simple search algorithm but can also be used for path finding. It first searches all neighbor nodes of the starting point, and only then moves on to their neighbors.</English>
             <German>Breitensuche ist ein Suchalgorithmus, aber er kann auch zur Pfadfindung verwendet werden. Zuerst werden alle Nachbarn des Startpunktes besucht, und erst danach deren Nachbarn</German>
+            <Ukrainian>Пошук у ширину обходить граф рівень за рівнем. Спочатку він відвідує всіх сусідів початкової вершини, потім їхніх ще не відвіданих сусідів. Так можна знайти найкоротший шлях у лабіринті з однаковою вартістю кроків.</Ukrainian>
         </Translation>
         <Translation Key="DepthFirstSeach">
             <English>Depth First is a simple search algorithm but can also be used for path finding. Like Breadth First search it also traverses all neighbors of the starting node, but recursively searches all possible paths of that one neighbor before moving on to the next.</English>
             <German>Tiefensuche ist ein Suchalgorithmus, der auch zur Pfadfindung verwendet werden kann. Ähnlich wie die Breitensuche werden alle Nachbarn des Startpunktes besucht, allerdings werden rekursiv jeweils die Nachbarn durchsucht, bevor zum nächsten Nachbarn gegangen wird.</German>
+            <Ukrainian>Пошук у глибину йде від початкової вершини до ще не відвіданого сусіда й продовжує цей шлях якомога далі. У глухому куті він повертається до попереднього розгалуження й досліджує інший шлях.</Ukrainian>
         </Translation>
         <Translation Key="Dijkstra">
-            <English>Dijkstra's algorithm is pathfinding algorithm for finding the shortest route to any point on a network, or in this case labyrinth. We start by going through all neighbors of the start point and note their distance as 1, because they are 1 step away from the start. Now for all neighbors of these tiles, we again go though all their neighbors and repeat until we find the end.
-Because we always search neighbors, we know the their distance from the start of the original tile plus 1.</English>
-            <German>Dijkstras algorithmus ist ein Pfadfindungs Algorithmus, der den kürzesten Weg zu jedem Feld im Labyrinth berechnet. Wir starten damit die Nachbarn des Startpunktes zu besuchen. Die Distanz zu denen ist jeweils 1, da sie einen Schritt vom Start entfernt sind.
-Danach besuchen wir die neuen Nachbarn, und deren Distanz ist wiederum die Distanz des Nachbarn plus 1, bis wir das Ziel gefunden haben.</German>
+            <English>Dijkstra’s algorithm finds shortest paths. The start has distance zero and its neighbors are one step away. Select the unvisited tile with the smallest known distance from the start.
+For each neighbor, add one step to that distance. Update the neighbor’s distance if this path is shorter. Repeat until you reach the goal.</English>
+            <German>Dijkstras Algorithmus findet kürzeste Wege. Das Startfeld hat Abstand null, seine Nachbarn sind einen Schritt entfernt. Wähle das noch nicht besuchte Feld mit dem kleinsten bekannten Abstand zum Start.
+Addiere für jedes Nachbarfeld einen Schritt zu diesem Abstand. Aktualisiere den Abstand, wenn der neue Weg kürzer ist. Wiederhole dies bis zum Ziel.</German>
+            <Ukrainian>Алгоритм Дейкстри шукає найкоротший шлях. Відстань до старту дорівнює нулю, до сусідніх клітинок — одному кроку. Щоразу вибираємо ще не опрацьовану клітинку з найменшою відомою відстанню від старту.
+Для кожного її сусіда додаємо до цієї відстані один крок. Якщо новий шлях коротший, оновлюємо відстань. Повторюємо, доки не дістанемося цілі.</Ukrainian>
         </Translation>
         <Translation Key="A*">
-            <English>A*(A Star) is a derivative of dijkstra's algorithm that uses distance to prioritize what path to search next, reducing the number of steps needed.
-We start by looking at all neighbors from the player position, and since they are exactly 1 step away from the player, we save this and call it g. Now we estimate the distance for all of them to the goal, and call it h.
-Next we look for the tile with the lowest combined g + h, called f, will be selected next. For all neighbors of that tile, we again now know that it takes 1 additional step to get there. We repeat this process until the goal is one of the neighbors, in which case we have found a path.</English>
-            <German>A* basiert auf dem Dijkstra Algorithmus, und nutzt die geschätzte Distanz zum Ziel, um die Suche nach dem Ziel zu beschleunigen.
-Wir starten damit, die benachbarten Felder zum Spieler zu besuchen, und da diese 1 Schritt vom Start entfernt sind, merken wir uns das als g. Nun schätzen wir jeweils die Distanz ab, und merken sie uns als h.
-Als nächstes suchen wir das Feld mit der niedrigsten gesamten g + h, auch genannt f. Für dieses Feld wissen wir wieder, dass die Nachbarn 1 Schritt weiter vom Start entfernt sind. Dieser Prozess wird solange wiederholt, das Ziel einer der Nachbarn ist, womit ein Pfad dorthin gefunden wurde.</German>
+            <English>A* uses the estimated distance to the goal to prioritize paths.
+For each tile, g is the length of the best known path from the start and h estimates the remaining distance. For neighbors of the start, g = 1.
+Choose the tile with the smallest f = g + h. For each neighbor, check whether g + 1 gives a shorter path and update it if needed. Repeat until you reach the goal.</English>
+            <German>A* nutzt den geschätzten Abstand zum Ziel, um die Suche zu steuern.
+Für jedes Feld ist g die Länge des bisher kürzesten bekannten Weges vom Start und h der geschätzte restliche Abstand. Für Nachbarn des Starts gilt g = 1.
+Wähle das Feld mit dem kleinsten Wert f = g + h. Prüfe für jedes Nachbarfeld, ob g + 1 einen kürzeren Weg ergibt, und aktualisiere ihn gegebenenfalls. Wiederhole dies bis zum Ziel.</German>
+            <Ukrainian>Алгоритм A* використовує оцінку відстані до цілі, щоб визначити, який шлях перевірити далі.
+Для кожної клітинки g — довжина найкращого відомого шляху від старту, а h — оцінка відстані до цілі. Для сусідів старту g = 1.
+Вибираємо клітинку з найменшим значенням f = g + h. Для її сусідів перевіряємо шлях довжиною g + 1 і оновлюємо дані, якщо він коротший. Повторюємо пошук до досягнення цілі.</Ukrainian>
         </Translation>
         <Translation Key="PathfindingAlgo">
             <English>Pathfinding Algorithm</English>
             <German>Pfadfindungsalgorithmus</German>
+            <Ukrainian>Алгоритм пошуку шляху</Ukrainian>
         </Translation>
-        <Translation Key="NumberOfElements">
+        <Translation Key="PF_MazeSize">
             <English>Maze Size</English>
             <German>Labyrinthgröße</German>
+            <Ukrainian>Розмір лабіринту</Ukrainian>
         </Translation>
         <Translation Key="Speed">
             <English>Animation Speed</English>
             <German>Animationsgeschwindigkeit</German>
+            <Ukrainian>Швидкість анімації</Ukrainian>
         </Translation>
         <Translation Key="TileInspector">
             <English>Tile Inspector</English>
             <German>Kacheln ansehen</German>
+            <Ukrainian>Дані клітинки</Ukrainian>
         </Translation>
         <Translation Key="TileCoords">
             <English>Tile Coordinates</English>
             <German>Kachel Koordinaten</German>
+            <Ukrainian>Координати клітинки</Ukrainian>
         </Translation>
 	</Translations>
 </LanguageManager>

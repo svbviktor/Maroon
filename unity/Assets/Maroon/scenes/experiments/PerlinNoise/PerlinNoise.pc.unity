@@ -3511,6 +3511,7 @@ GameObject:
   - component: {fileID: 418667871}
   - component: {fileID: 418667873}
   - component: {fileID: 418667872}
+  - component: {fileID: 78564900000004}
   m_Layer: 5
   m_Name: Text (TMP)
   m_TagString: Untagged
@@ -3628,6 +3629,20 @@ MonoBehaviour:
   m_hasFontAssetChanged: 0
   m_baseMaterial: {fileID: 0}
   m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
+--- !u!114 &78564900000004
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 418667870}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e40813caf04046245adca9d9f261bd42, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  key: VoxelView
+  suffix: 
 --- !u!222 &418667873
 CanvasRenderer:
   m_ObjectHideFlags: 0
@@ -4748,6 +4763,7 @@ GameObject:
   - component: {fileID: 538587925}
   - component: {fileID: 538587927}
   - component: {fileID: 538587926}
+  - component: {fileID: 78564900000003}
   m_Layer: 5
   m_Name: Text (TMP)
   m_TagString: Untagged
@@ -4865,6 +4881,20 @@ MonoBehaviour:
   m_hasFontAssetChanged: 0
   m_baseMaterial: {fileID: 0}
   m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
+--- !u!114 &78564900000003
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 538587924}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e40813caf04046245adca9d9f261bd42, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  key: WireframeView
+  suffix: 
 --- !u!222 &538587927
 CanvasRenderer:
   m_ObjectHideFlags: 0
@@ -15852,8 +15882,30 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 3831747236779710014, guid: e2b704602653a724bbbe19e9499fd447, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 78564900000015}
   m_SourcePrefab: {fileID: 100100000, guid: e2b704602653a724bbbe19e9499fd447, type: 3}
+--- !u!1 &78564900000014 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 3831747236779710014, guid: e2b704602653a724bbbe19e9499fd447, type: 3}
+  m_PrefabInstance: {fileID: 1965029677}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &78564900000015
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 78564900000014}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e40813caf04046245adca9d9f261bd42, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  key: PerlinSeed
+  suffix: 
 --- !u!224 &1965599347 stripped
 RectTransform:
   m_CorrespondingSourceObject: {fileID: 3134226572171519034, guid: e2b704602653a724bbbe19e9499fd447,
@@ -15946,6 +15998,7 @@ GameObject:
   - component: {fileID: 1985452244}
   - component: {fileID: 1985452246}
   - component: {fileID: 1985452245}
+  - component: {fileID: 78564900000020}
   m_Layer: 5
   m_Name: Text (TMP)
   m_TagString: Untagged
@@ -16063,6 +16116,20 @@ MonoBehaviour:
   m_hasFontAssetChanged: 0
   m_baseMaterial: {fileID: 0}
   m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
+--- !u!114 &78564900000020
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1985452243}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e40813caf04046245adca9d9f261bd42, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  key: MarchingCubesView
+  suffix: 
 --- !u!222 &1985452246
 CanvasRenderer:
   m_ObjectHideFlags: 0
@@ -18264,8 +18331,30 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 7201648050145499614, guid: 804ae9890eac3f941be98f32cab2066a, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 78564900000017}
   m_SourcePrefab: {fileID: 100100000, guid: 804ae9890eac3f941be98f32cab2066a, type: 3}
+--- !u!1 &78564900000016 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 7201648050145499614, guid: 804ae9890eac3f941be98f32cab2066a, type: 3}
+  m_PrefabInstance: {fileID: 5825050775343817891}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &78564900000017
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 78564900000016}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e40813caf04046245adca9d9f261bd42, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  key: ShadedView
+  suffix: 
 --- !u!224 &5825050775343817892 stripped
 RectTransform:
   m_CorrespondingSourceObject: {fileID: 2472079172140665120, guid: 804ae9890eac3f941be98f32cab2066a,

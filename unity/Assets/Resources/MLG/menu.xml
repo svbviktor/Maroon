@@ -5,65 +5,83 @@
 		<Translation Key="Menu Settings">
 			<English>Settings</English>
 			<German>Einstellungen</German>
+			<Ukrainian>Налаштування</Ukrainian>
 		</Translation>
 		
         <!-- Language -->
         <Translation Key="Menu Language">
             <English>Language</English>
             <German>Sprache</German>
+            <Ukrainian>Мова</Ukrainian>
         </Translation>
 
         <Translation Key="English">
             <English>English</English>
             <German>Englisch</German>
+            <Ukrainian>Англійська</Ukrainian>
         </Translation>
     
         <Translation Key="German">
             <English>German</English>
             <German>Deutsch</German>
+            <Ukrainian>Німецька</Ukrainian>
+        </Translation>
+
+        <Translation Key="Ukrainian">
+            <English>Ukrainian</English>
+            <German>Ukrainisch</German>
+            <Ukrainian>Українська</Ukrainian>
         </Translation>
 
         <!-- Audio -->
         <Translation Key="Menu Audio">
             <English>Audio</English>
             <German>Audio</German>
+            <Ukrainian>Аудіо</Ukrainian>
         </Translation>
         
         <Translation Key="Menu Music">
             <English>Music</English>
             <German>Musik</German>
+            <Ukrainian>Музика</Ukrainian>
         </Translation>
         
         <Translation Key="Menu Sound">
             <English>Sound FX</English>
-            <German>Sound FX</German>
+            <German>Soundeffekte</German>
+            <Ukrainian>Звукові ефекти</Ukrainian>
         </Translation>
 		
 		<!-- Controls -->
 		<Translation Key="Menu Controls">
 			<English>Controls</English>
 			<German>Steuerung</German>
+			<Ukrainian>Керування</Ukrainian>
 		</Translation>
 
 		<Translation Key="Mouse Sensitivity">
 			<English>Mouse Sensitivity</English>
 			<German>Maussensitivität</German>
+			<Ukrainian>Чутливість миші</Ukrainian>
 		</Translation>
         
         <!-- Navigation -->
         <Translation Key="Menu Main Menu">
             <English>Main Menu</English>
             <German>Hauptmenü</German>
+            <Ukrainian>Головне меню</Ukrainian>
         </Translation>
 
         <Translation Key="Menu Pause Menu">
             <English>Pause Menu</English>
             <German>Pausenmenü</German>
+            <Ukrainian>Меню паузи</Ukrainian>
         </Translation>
 
         <Translation Key="Menu Credits">
             <English>Credits</English>
             <German>Mitwirkende</German>
+            <Ukrainian>Розробники</Ukrainian>
         </Translation>
 
 
@@ -72,41 +90,55 @@
 This disk will show you a list of all organizations and people involved in the Maroon project.</English>
             <German>&lt;align="center"&gt;&lt;size=120%&gt;&lt;b&gt;Mitwirkende&lt;/b&gt;&lt;/size&gt;&lt;/align&gt;
 Diese Disk spielt eine Liste der Organisationen, welche an der Entwicklung von Maroon beteiligt sind, ab.</German>
+            <Ukrainian>&lt;align="center"&gt;&lt;size=120%&gt;&lt;b&gt;Розробники&lt;/b&gt;&lt;/size&gt;&lt;/align&gt;
+Цей диск показує список організацій та людей, які брали участь у проєкті Maroon.</Ukrainian>
         </Translation>
 
         <Translation Key="Menu Lab">
             <English>Enter Lab</English>
             <German>Labor betreten</German>
+            <Ukrainian>Увійти в лабораторію</Ukrainian>
         </Translation>
         
         <Translation Key="Menu Resume">
             <English>Resume</English>
             <German>Fortsetzen</German>
+            <Ukrainian>Продовжити</Ukrainian>
         </Translation>
 
         <Translation Key="Menu Exit">
             <English>Exit</English>
             <German>Beenden</German>
+            <Ukrainian>Вийти</Ukrainian>
         </Translation>
 		
 		<Translation Key="Menu Properties">
             <English>Properties</English>
             <German>Einstellungen</German>
+            <Ukrainian>Властивості</Ukrainian>
         </Translation>
         
 		<Translation Key="Disk Hint">
             <English>Please insert disk.</English>
             <German>Bitte eine Disk einlegen.</German>
+            <Ukrainian>Будь ласка, вставте диск.</Ukrainian>
         </Translation>
 
         <Translation Key="PLAY">
             <English>Play Simulation</English>
             <German>Simulation starten</German>
+            <Ukrainian>Запустити симуляцію</Ukrainian>
         </Translation>
 
         <Translation Key="RESET">
             <English>Reset Simulation</English>
             <German>Simulation zurücksetzen</German>
+            <Ukrainian>Скинути симуляцію</Ukrainian>
+        </Translation>
+        <Translation Key="Menu Credits Body">
+            <English>Powered by\nUnity software\n\nDeveloped by\nGameLabGraz\n\nCreated at\nGraz University of Technology\n\nIn cooperation with the\nAustrian Federal Ministry of Education, Science and Research</English>
+            <German>Erstellt mit\nUnity\n\nEntwicklung\nGameLabGraz\n\nEntstanden an der\nTechnischen Universität Graz\n\nIn Zusammenarbeit mit dem\nösterreichischen Bundesministerium für Bildung, Wissenschaft und Forschung</German>
+            <Ukrainian>Створено за допомогою\nUnity\n\nРозробник\nGameLabGraz\n\nМісце розробки\nГрацький технічний університет\n\nУ співпраці з\nФедеральним міністерством освіти, науки й досліджень Австрії</Ukrainian>
         </Translation>
     </Translations>
 </LanguageManager>

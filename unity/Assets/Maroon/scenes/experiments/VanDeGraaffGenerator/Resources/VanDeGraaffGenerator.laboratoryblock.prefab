@@ -578,6 +578,11 @@ PrefabInstance:
       propertyPath: m_Text
       value: VandeGraaff Generator
       objectReference: {fileID: 0}
+    - target: {fileID: 78564900000001, guid: fd4627f046664a148bf225c3c790da09,
+        type: 3}
+      propertyPath: key
+      value: VandeGraaffGenerator
+      objectReference: {fileID: 0}
     - target: {fileID: 1253634968037966275, guid: fd4627f046664a148bf225c3c790da09,
         type: 3}
       propertyPath: _messageKey

@@ -316,6 +316,7 @@ GameObject:
   - component: {fileID: 380462923}
   - component: {fileID: 380462926}
   - component: {fileID: 380462924}
+  - component: {fileID: 78564900000355}
   m_Layer: 0
   m_Name: Value
   m_TagString: Untagged
@@ -436,6 +437,19 @@ MonoBehaviour:
   m_hasFontAssetChanged: 0
   m_renderer: {fileID: 380462926}
   m_maskType: 0
+--- !u!114 &78564900000355
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 380462922}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 52ac36a9c2a04965b0c85e960ee0a188, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  sourceTokens: On|Off
 --- !u!23 &380462926
 MeshRenderer:
   m_ObjectHideFlags: 0
@@ -1879,7 +1893,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: Sample text
+  m_text: —
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
@@ -2797,7 +2811,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: Sample text
+  m_text: —
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
@@ -3367,7 +3381,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: Sample text
+  m_text: —
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
@@ -4125,6 +4139,7 @@ GameObject:
   - component: {fileID: 1890019564}
   - component: {fileID: 1890019563}
   - component: {fileID: 1890019562}
+  - component: {fileID: 78564900000356}
   m_Layer: 0
   m_Name: Value
   m_TagString: Untagged
@@ -4245,6 +4260,19 @@ MonoBehaviour:
   m_hasFontAssetChanged: 0
   m_renderer: {fileID: 1890019564}
   m_maskType: 0
+--- !u!114 &78564900000356
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1890019560}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 52ac36a9c2a04965b0c85e960ee0a188, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  sourceTokens: On|Off
 --- !u!222 &1890019563
 CanvasRenderer:
   m_ObjectHideFlags: 0
@@ -4408,7 +4436,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: Sample text
+  m_text: —
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}

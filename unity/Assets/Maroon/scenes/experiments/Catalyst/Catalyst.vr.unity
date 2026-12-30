@@ -1353,6 +1353,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 386579249}
     m_Modifications:
+    - target: {fileID: 4090638363657070428, guid: c7ee92604ed6ea744b7204c26cfcbb81, type: 3}
+      propertyPath: MainQuestBody
+      value: 
+      objectReference: {fileID: 2320138328581379366, guid: 165b4be620b6f9247a346ef87397339c, type: 3}
     - target: {fileID: 119559073936594910, guid: c7ee92604ed6ea744b7204c26cfcbb81,
         type: 3}
       propertyPath: m_LocalPosition.y
@@ -3393,9 +3397,9 @@ MonoBehaviour:
   m_fontSize: 0.25
   m_fontSizeBase: 0.25
   m_fontWeight: 400
-  m_enableAutoSizing: 0
-  m_fontSizeMin: 0.1
-  m_fontSizeMax: 72
+  m_enableAutoSizing: 1
+  m_fontSizeMin: 0.150
+  m_fontSizeMax: 0.25
   m_fontStyle: 0
   m_HorizontalAlignment: 2
   m_VerticalAlignment: 512
@@ -52019,9 +52023,9 @@ MonoBehaviour:
   m_fontSize: 0.25
   m_fontSizeBase: 0.25
   m_fontWeight: 400
-  m_enableAutoSizing: 0
-  m_fontSizeMin: 0.1
-  m_fontSizeMax: 72
+  m_enableAutoSizing: 1
+  m_fontSizeMin: 0.150
+  m_fontSizeMax: 0.25
   m_fontStyle: 0
   m_HorizontalAlignment: 2
   m_VerticalAlignment: 512
@@ -94206,7 +94210,7 @@ PrefabInstance:
         type: 3}
       propertyPath: OnStop.m_PersistentCalls.m_Calls.Array.data[0].m_Target
       value: 
-      objectReference: {fileID: 0}
+      objectReference: {fileID: 1158274658}
     - target: {fileID: 7080847694316621784, guid: 31a6116c7cb92304fae6c40f09b2d852,
         type: 3}
       propertyPath: OnReset.m_PersistentCalls.m_Calls.Array.data[1].m_Target
@@ -94251,7 +94255,7 @@ PrefabInstance:
         type: 3}
       propertyPath: OnStart.m_PersistentCalls.m_Calls.Array.data[0].m_Target
       value: 
-      objectReference: {fileID: 0}
+      objectReference: {fileID: 1158274658}
     - target: {fileID: 7080847694316621784, guid: 31a6116c7cb92304fae6c40f09b2d852,
         type: 3}
       propertyPath: OnStart.m_PersistentCalls.m_Calls.Array.data[1].m_Target
@@ -94325,7 +94329,7 @@ PrefabInstance:
     - target: {fileID: 7080847694316621784, guid: 31a6116c7cb92304fae6c40f09b2d852,
         type: 3}
       propertyPath: OnStop.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
-      value: ChangExperimentVariation
+      value: ChangeExperimentVariation
       objectReference: {fileID: 0}
     - target: {fileID: 7080847694316621784, guid: 31a6116c7cb92304fae6c40f09b2d852,
         type: 3}
@@ -94385,7 +94389,7 @@ PrefabInstance:
     - target: {fileID: 7080847694316621784, guid: 31a6116c7cb92304fae6c40f09b2d852,
         type: 3}
       propertyPath: OnStop.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
-      value: Maroon.Chemistry.Catalyst.CatalystController, Assembly-CSharp
+      value: Maroon.Chemistry.Catalyst.VR.CatalystControllerVR, Maroon.Experiments.Catalyst.VR
       objectReference: {fileID: 0}
     - target: {fileID: 7080847694316621784, guid: 31a6116c7cb92304fae6c40f09b2d852,
         type: 3}
@@ -94430,7 +94434,7 @@ PrefabInstance:
     - target: {fileID: 7080847694316621784, guid: 31a6116c7cb92304fae6c40f09b2d852,
         type: 3}
       propertyPath: OnStart.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
-      value: Maroon.Chemistry.Catalyst.CatalystController, Assembly-CSharp
+      value: Maroon.Chemistry.Catalyst.VR.CatalystControllerVR, Maroon.Experiments.Catalyst.VR
       objectReference: {fileID: 0}
     - target: {fileID: 7080847694316621784, guid: 31a6116c7cb92304fae6c40f09b2d852,
         type: 3}
@@ -99830,9 +99834,9 @@ MonoBehaviour:
   m_fontSize: 0.25
   m_fontSizeBase: 0.25
   m_fontWeight: 400
-  m_enableAutoSizing: 0
-  m_fontSizeMin: 0.1
-  m_fontSizeMax: 72
+  m_enableAutoSizing: 1
+  m_fontSizeMin: 0.150
+  m_fontSizeMax: 0.25
   m_fontStyle: 0
   m_HorizontalAlignment: 2
   m_VerticalAlignment: 512
@@ -102510,9 +102514,9 @@ MonoBehaviour:
   m_fontSize: 0.25
   m_fontSizeBase: 0.25
   m_fontWeight: 400
-  m_enableAutoSizing: 0
-  m_fontSizeMin: 0.1
-  m_fontSizeMax: 72
+  m_enableAutoSizing: 1
+  m_fontSizeMin: 0.150
+  m_fontSizeMax: 0.25
   m_fontStyle: 0
   m_HorizontalAlignment: 2
   m_VerticalAlignment: 512
@@ -111267,6 +111271,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 386579249}
     m_Modifications:
+    - target: {fileID: 4090638363657070428, guid: c7ee92604ed6ea744b7204c26cfcbb81, type: 3}
+      propertyPath: MainQuestBody
+      value: 
+      objectReference: {fileID: 2320138328581379366, guid: 165b4be620b6f9247a346ef87397339c, type: 3}
     - target: {fileID: 119559073936594910, guid: c7ee92604ed6ea744b7204c26cfcbb81,
         type: 3}
       propertyPath: m_LocalPosition.y
@@ -129880,6 +129888,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 386579249}
     m_Modifications:
+    - target: {fileID: 4090638363657070428, guid: c7ee92604ed6ea744b7204c26cfcbb81, type: 3}
+      propertyPath: MainQuestBody
+      value: 
+      objectReference: {fileID: 2320138328581379366, guid: 165b4be620b6f9247a346ef87397339c, type: 3}
     - target: {fileID: 119559073936594910, guid: c7ee92604ed6ea744b7204c26cfcbb81,
         type: 3}
       propertyPath: m_LocalPosition.y

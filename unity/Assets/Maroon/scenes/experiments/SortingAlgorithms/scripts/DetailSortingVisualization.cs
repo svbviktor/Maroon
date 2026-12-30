@@ -359,6 +359,37 @@ public class DetailSortingVisualization : MonoBehaviour
         swapsText.text = text;
     }
 
+    private string codeWithOriginalTitle;
+    private GEAR.Localization.LanguageManager codeLanguage;
+
+    private void OnDestroy()
+    {
+        if (codeLanguage) codeLanguage.OnLanguageChanged.RemoveListener(RefreshCodeTitle);
+    }
+
+    private void RefreshCodeTitle(SystemLanguage language)
+    {
+        if (!pseudoCodeText || codeWithOriginalTitle == null) return;
+        const string prefix = "<style=\"sortingTitle\">";
+        int start = codeWithOriginalTitle.IndexOf(prefix, StringComparison.Ordinal);
+        int end = codeWithOriginalTitle.IndexOf(":</style>", StringComparison.Ordinal);
+        if (!codeLanguage || start < 0 || end <= start + prefix.Length)
+        {
+            pseudoCodeText.text = codeWithOriginalTitle;
+            return;
+        }
+        start += prefix.Length;
+        var title = codeWithOriginalTitle.Substring(start, end - start);
+        var key = title switch
+        {
+            "Heap Sort" => "Heapsort",
+            "Quick Sort" => "Quicksort",
+            "Shell Sort" => "Shellsort",
+            _ => title
+        };
+        pseudoCodeText.text = codeWithOriginalTitle.Substring(0, start) + codeLanguage.GetString(key, language) + codeWithOriginalTitle.Substring(end);
+    }
+
     public void DisplayPseudocode(List<string> pseudocode, int highlightLine, Dictionary<string, int> extraVars)
     {
         string highlightedCode = "";
@@ -395,7 +426,13 @@ public class DetailSortingVisualization : MonoBehaviour
             }
         }
 
-        pseudoCodeText.text = highlightedCode;
+        codeWithOriginalTitle = highlightedCode;
+        if (!codeLanguage)
+        {
+            codeLanguage = GEAR.Localization.LanguageManager.Instance;
+            if (codeLanguage) codeLanguage.OnLanguageChanged.AddListener(RefreshCodeTitle);
+        }
+        RefreshCodeTitle(codeLanguage ? codeLanguage.CurrentLanguage : SystemLanguage.English);
     }
     
     private int GetElementValue(int index)

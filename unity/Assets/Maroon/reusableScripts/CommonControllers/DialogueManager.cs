@@ -18,6 +18,7 @@ namespace Maroon.UI
     {
         public MessageIcon Icon { get; set; }
         public string Text { get; set; }
+        public string TranslationKey { get; set; }
         public Color Color { get; set; }
 
         public Message(string text, MessageIcon icon = MessageIcon.MI_None) : this(text, Color.black, icon) { }
@@ -44,6 +45,31 @@ namespace Maroon.UI
         private IEnumerator _coroutine;        private readonly Queue<Message> _messages = new Queue<Message>();
 
         public bool TypeMessageRunning { get; private set; }
+        public bool FollowCurrentStep { get; set; }
+
+        private GEAR.Localization.LanguageManager language;
+        private Message displayed;
+        private int visibleLetters;
+
+        public void ShowLocalizedMessage(string key)
+        {
+            ShowMessage(new Message(language ? language.GetString(key) : key) { TranslationKey = key });
+        }
+
+        private void RefreshMessage(SystemLanguage current)
+        {
+            if (displayed == null || string.IsNullOrEmpty(displayed.TranslationKey) || !dialogView || !dialogView.IsActive) return;
+            var previousLength = displayed.Text.Length;
+            displayed.Text = language.GetString(displayed.TranslationKey, current);
+            visibleLetters = previousLength == 0 ? displayed.Text.Length :
+                Mathf.RoundToInt((float)visibleLetters / previousLength * displayed.Text.Length);
+            dialogView.ShowMessage(displayed.Text.Substring(0, visibleLetters));
+        }
+
+        private void OnDestroy()
+        {
+            if (language) language.OnLanguageChanged.RemoveListener(RefreshMessage);
+        }
 
         private void Awake()
         {
@@ -52,6 +78,8 @@ namespace Maroon.UI
                 Debug.LogError("DialogueManager::Awake: There is no dialogue view.");
                 return;
             }
+            language = GEAR.Localization.LanguageManager.Instance;
+            if (language) language.OnLanguageChanged.AddListener(RefreshMessage);
             dialogView.SetActive(false);
         }
 
@@ -60,7 +88,7 @@ namespace Maroon.UI
             if (!dialogView)
                 return;
 
-            if (dialogView.IsActive && Input.GetMouseButtonDown(0))
+            if (!FollowCurrentStep && dialogView.IsActive && Input.GetMouseButtonDown(0))
             {
                 StopCoroutine(_coroutine);
                 dialogView.SetActive(false);
@@ -76,11 +104,17 @@ namespace Maroon.UI
 
         public void ShowMessage(string message)
         {
-            _messages.Enqueue(new Message(message));
+            ShowMessage(new Message(message));
         }
 
         public void ShowMessage(Message message)
         {
+            if (FollowCurrentStep)
+            {
+                _messages.Clear();
+                if (_coroutine != null) StopCoroutine(_coroutine);
+                TypeMessageRunning = false;
+            }
             _messages.Enqueue(message);
         }
 
@@ -90,14 +124,16 @@ namespace Maroon.UI
             TypeMessageRunning = true;
 
             dialogView.SetActive(true);
-            SoundManager.Instance.PlaySoundEffect(typeSound);
+            if (!FollowCurrentStep) SoundManager.Instance.PlaySoundEffect(typeSound);
 
-            var text = "";
+            displayed = message;
+            if (language && !string.IsNullOrEmpty(message.TranslationKey)) message.Text = language.GetString(message.TranslationKey);
+            visibleLetters = 0;
             dialogView.ClearMessage();
             dialogView.SetTextColor(message.Color);
             dialogView.SetIcon(message.Icon);
 
-            foreach (var letter in message.Text)
+            while (visibleLetters < message.Text.Length)
             {
                 if (!dialogView.IsActive)
                 {
@@ -105,17 +141,15 @@ namespace Maroon.UI
                     yield break;
                 }
 
-                text += letter;
-                dialogView.ShowMessage(text);
+                dialogView.ShowMessage(message.Text.Substring(0, ++visibleLetters));
 
                 yield return new WaitForSeconds(letterPause);
             }
 
+            if (FollowCurrentStep) { TypeMessageRunning = false; yield break; }
             yield return new WaitForSeconds(Mathf.Max(minMessageTime, letterPause * 5f * message.Text.Length));
             dialogView.SetActive(false);
             TypeMessageRunning = false;
         }
     }
 }
-
-

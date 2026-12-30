@@ -4050,6 +4050,7 @@ GameObject:
   - component: {fileID: 675381364}
   - component: {fileID: 675381363}
   - component: {fileID: 675381362}
+  - component: {fileID: 78564900000602}
   m_Layer: 0
   m_Name: RawImage
   m_TagString: Untagged
@@ -4057,6 +4058,19 @@ GameObject:
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
+--- !u!114 &78564900000602
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 675381360}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e11a894c812e4f00a9eca7f702ba6c8c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  player: {fileID: 733394779}
 --- !u!224 &675381361
 RectTransform:
   m_ObjectHideFlags: 0
@@ -10287,6 +10301,7 @@ GameObject:
   - component: {fileID: 1843280446}
   - component: {fileID: 1843280449}
   - component: {fileID: 1843280448}
+  - component: {fileID: 78564900000202}
   m_Layer: 0
   m_Name: Text
   m_TagString: Untagged
@@ -10423,6 +10438,20 @@ MonoBehaviour:
   m_hasFontAssetChanged: 0
   m_baseMaterial: {fileID: 0}
   m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
+--- !u!114 &78564900000202
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1843280445}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e40813caf04046245adca9d9f261bd42, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  key: Menu Credits Body
+  suffix: 
 --- !u!222 &1843280449
 CanvasRenderer:
   m_ObjectHideFlags: 0
@@ -11763,7 +11792,7 @@ PrefabInstance:
     - target: {fileID: 7270113034279621583, guid: b7d03e9b39655cc4785137bcde5b5b49,
         type: 3}
       propertyPath: m_IsActive
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -11898,6 +11927,7 @@ GameObject:
   - component: {fileID: 2059509362}
   - component: {fileID: 2059509364}
   - component: {fileID: 2059509363}
+  - component: {fileID: 785641230001010}
   m_Layer: 0
   m_Name: Text (TMP)
   m_TagString: Untagged
@@ -12015,6 +12045,20 @@ MonoBehaviour:
   m_hasFontAssetChanged: 0
   m_baseMaterial: {fileID: 0}
   m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
+--- !u!114 &785641230001010
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2059509361}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e40813caf04046245adca9d9f261bd42, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  key: Loading...
+  suffix: 
 --- !u!222 &2059509364
 CanvasRenderer:
   m_ObjectHideFlags: 0
@@ -14418,6 +14462,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   display: {fileID: 1070958616}
+  pageButtonTemplate: {fileID: 194598077}
   diskParent: {fileID: 832842795}
   diskPrefab: {fileID: 2902633736518369678, guid: 707d87fd44da4db4f912df6caa7a908d,
     type: 3}

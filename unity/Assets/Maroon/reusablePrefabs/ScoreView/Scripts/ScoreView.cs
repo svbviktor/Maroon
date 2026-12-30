@@ -16,6 +16,7 @@ namespace Maroon.ScoreView
                 if(experimentScore == null) continue;
 
                 var experimentScoreViews = Instantiate(experimentScoreViewPrefab, this.transform).GetComponent<ExperimentScoreView>();
+                experimentScoreViews.TitleKey = scene.SceneNameWithoutPlatformExtension;
                 experimentScoreViews.ExperimentScore = experimentScore;
             }
         }

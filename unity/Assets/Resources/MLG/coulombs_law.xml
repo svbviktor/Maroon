@@ -4,33 +4,39 @@
         <Translation Key="Play">
             <English>Play</English>
             <German>Play</German>
+            <Ukrainian>Пуск</Ukrainian>
         </Translation>
 
         <Translation Key="Reset">
             <English>Reset</English>
-            <German>Reset</German>
+            <German>Zurücksetzen</German>
+            <Ukrainian>Скинути</Ukrainian>
         </Translation>
         
-        <Translation Key="Charge">
+        <Translation Key="CoulombChargeNC">
             <English>Charge in nC</English>
             <German>Ladung in nC</German>
+            <Ukrainian>Заряд у нКл</Ukrainian>
         </Translation>
 
 
         <Translation Key="IronFilings">
-            <English>Toggle Iron Fillings</English>
+            <English>Toggle Iron Filings</English>
             <German>Eisenspan-Visualisierung</German>
+            <Ukrainian>Залізні ошурки</Ukrainian>
         </Translation>
         
         <!-- Tools Translations Note(MartinR): Should probably be in a custom file, as these should be reusable -->
 		<Translation Key="Voltage">
             <English>Voltage</English>
             <German>Spannung</German>
+            <Ukrainian>Напруга</Ukrainian>
         </Translation>
 
 		<Translation Key="Distance">
             <English>Distance</English>
             <German>Entfernung</German>
+            <Ukrainian>Відстань</Ukrainian>
         </Translation>
 
 		
@@ -38,26 +44,31 @@
         <Translation Key="ChargeCarrier">
             <English>Charge Carrier</English>
             <German>Ladungsträger</German>
+            <Ukrainian>Носій заряду</Ukrainian>
         </Translation>
 
         <Translation Key="Position">
             <English>Position</English>
             <German>Position</German>
+            <Ukrainian>Положення</Ukrainian>
         </Translation>
 
         <Translation Key="LockPosition">
             <English>Lock Position</English>
             <German>Fixiere Position</German>
+            <Ukrainian>Зафіксувати положення</Ukrainian>
         </Translation>
 
         <Translation Key="Button_Add">
             <English>Add Charge</English>
             <German>Hinzufügen</German>
+            <Ukrainian>Додати заряд</Ukrainian>
         </Translation>
 
         <Translation Key="Button_Delete">
             <English>Delete</English>
             <German>Entfernen</German>
+            <Ukrainian>Видалити</Ukrainian>
         </Translation>
 
 
@@ -66,31 +77,37 @@
         <Translation Key="Visualization">
             <English>Visualization</English>
             <German>Visualisierung</German>
+            <Ukrainian>Візуалізація</Ukrainian>
         </Translation>
         
         <Translation Key="VectorField">
             <English>Vector Field</English>
-            <German>Vektor Feld</German>
+            <German>Vektorfeld</German>
+            <Ukrainian>Векторне поле</Ukrainian>
         </Translation>
 
         <Translation Key="VectorField_Resolution">
             <English>Resolution</English>
             <German>Auflösung</German>
+            <Ukrainian>Роздільна здатність</Ukrainian>
         </Translation>
         
         <Translation Key="ToggleVoltageHeatmap">
             <English>Toggle Voltage Heatmap</English>
-            <German>Spannungs Visualisierung</German>
+            <German>Spannungskarte</German>
+            <Ukrainian>Карта напруги</Ukrainian>
         </Translation>   
         
         <Translation Key="HeatmapFalloff">
             <English>Heatmap Falloff</English>
             <German>Heatmap Falloff</German>
+            <Ukrainian>Затухання теплової карти</Ukrainian>
         </Translation>   
         
         <Translation Key="ToggleEquipotentialLines">
             <English>Toggle Equipotential Lines</English>
-            <German>Äquipotentialkurven</German>
+            <German>Äquipotenziale</German>
+            <Ukrainian>Еквіпотенціалі</Ukrainian>
         </Translation>
 		
 
@@ -98,126 +115,152 @@
         <Translation Key="ShowCharge">
             <English>Show Charge</English>
             <German>Ladungen anzeigen</German>
+            <Ukrainian>Показати заряди</Ukrainian>
         </Translation>
         
         <Translation Key="Display">
             <English>Display</English>
             <German>Anzeige</German>
+            <Ukrainian>Відображення</Ukrainian>
         </Translation>
 
         <Translation Key="Settings">
             <English>Settings and Tools</English>
             <German>Einstellungen und Hilfswerkzeuge</German>
+            <Ukrainian>Налаштування та інструменти</Ukrainian>
         </Translation>
 
         <Translation Key="ErrorMaxCharges">
             <English>Maximum amount of charges reached.</English>
             <German>Maximale Anzahl an Punktladungen erreicht.</German>
+            <Ukrainian>Досягнуто максимальної кількості зарядів.</Ukrainian>
         </Translation>
         
         <Translation Key="Voltmeter">
             <English>Voltmeter</English>
             <German>Voltmeter</German>
+            <Ukrainian>Вольтметр</Ukrainian>
         </Translation>
 
         <Translation Key="Difference">
             <English>Difference</English>
             <German>Differenz</German>
+            <Ukrainian>Різниця</Ukrainian>
         </Translation>
         
         <Translation Key="PotentialDifference">
             <English>Potential Difference</English>
             <German>Potentialunterschied</German>
+            <Ukrainian>Різниця потенціалів</Ukrainian>
         </Translation>
         
         <Translation Key="Resistance">
             <English>Resistance in Ohm</English>
             <German>Wiederstand in Ohm</German>
+            <Ukrainian>Опір в Ом</Ukrainian>
         </Translation>
 
         <Translation Key="VisualizationPlaneKey">
             <English>Visualization Plane</English>
             <German>Visualisierungsebene</German>
+            <Ukrainian>Площина візуалізації</Ukrainian>
         </Translation>
 
         <Translation Key="Show_VisualizationPlaneKey">
             <English>Show Visualization Plane</English>
             <German>Zeige Visualisierungsebene</German>
+            <Ukrainian>Показати площину візуалізації</Ukrainian>
         </Translation>
         
         <Translation Key="VoltmeterPositiveKey">
             <English>Positive Measuring Point</English>
             <German>Positiver Messpunkt</German>
+            <Ukrainian>Позитивна вимірювальна точка</Ukrainian>
         </Translation>
 
         <Translation Key="VoltmeterNegativeKey">
             <English>Negative Measuring Point</English>
             <German>Negativer Messpunkt</German>
+            <Ukrainian>Негативна вимірювальна точка</Ukrainian>
         </Translation>
 
         <Translation Key="Tab_BasicSetting">
             <English>Basic Settings</English>
             <German>Basis Einstellungen</German>
+            <Ukrainian>Основні налаштування</Ukrainian>
         </Translation>
         
         <Translation Key="Tab_Visualization">
             <English>Visualization</English>
             <German>Visualisierung</German>
+            <Ukrainian>Візуалізація</Ukrainian>
         </Translation>
         <Translation Key="Tab_Voltmeter">
             <English>Voltmeter</English>
             <German>Voltmeter</German>
+            <Ukrainian>Вольтметр</Ukrainian>
         </Translation>
         <Translation Key="Tab_Ruler">
             <English>Ruler</English>
             <German>Lineal</German>
+            <Ukrainian>Лінійка</Ukrainian>
         </Translation>
         <Translation Key="Tab_Selection">
             <English>Selection</English>
             <German>Selektion</German>
+            <Ukrainian>Виділення</Ukrainian>
         </Translation>
 
         <Translation Key="Object">
             <English>Object</English>
             <German>Objekt</German>
+            <Ukrainian>Об'єкт</Ukrainian>
         </Translation>
 
         <Translation Key="StartPos">
             <English>Start Position</English>
             <German>Start-Position</German>
+            <Ukrainian>Початкове положення</Ukrainian>
         </Translation>
         <Translation Key="Start">
             <English>Start</English>
             <German>Start</German>
+            <Ukrainian>Початок</Ukrainian>
         </Translation>
 
         <Translation Key="EndPos">
             <English>End Position</English>
             <German>End-Position</German>
+            <Ukrainian>Кінцеве положення</Ukrainian>
         </Translation>
         <Translation Key="End">
             <English>End</English>
             <German>Ende</German>
+            <Ukrainian>Кінець</Ukrainian>
         </Translation>
 
         <Translation Key="Perspective_Free">
             <English>Free Perspective</English>
             <German>Frei-wählbare Ansicht</German>
+            <Ukrainian>Вільна перспектива</Ukrainian>
         </Translation>
 
         <Translation Key="Perspective_Front">
             <English>Front View</English>
             <German>Vorderansicht</German>
+            <Ukrainian>Вид спереду</Ukrainian>
         </Translation>
 
         <Translation Key="Perspective_Side">
             <English>Side View</English>
             <German>Seitenansicht</German>
+            <Ukrainian>Вид збоку</Ukrainian>
         </Translation>
 
         <Translation Key="Perspective_Top">
             <English>Top View</English>
             <German>Vogelansicht</German>
+            <Ukrainian>Вид зверху</Ukrainian>
         </Translation>
         
         
@@ -228,66 +271,79 @@
         <Translation Key="TT_DragDrop">
             <English>Move the object with the mouse into the experiment to place it.</English>
             <German>Verschiebe das Objekt mit der Maus ins Experiment, um es zu platzieren.</German>
+            <Ukrainian>Перемісти об'єкт мишею в експеримент, щоб розмістити його.</Ukrainian>
         </Translation>
 
         <Translation Key="TT_ChargeLoad">
             <English>Sets the charge's load.</English>
             <German>Legt die Ladung fest.</German>
+            <Ukrainian>Задає величину заряду.</Ukrainian>
         </Translation>        
         
         <Translation Key="TT_ChargePos">
             <English>the charge's position</English>
             <German>die Position der Ladung</German>
+            <Ukrainian>положення заряду</Ukrainian>
         </Translation>
 
         <Translation Key="TT_ChargeFixPos">
             <English>Specifies wheter the charge will move or if its position will be fixed.</English>
             <German>Legt fest ob sich die Ladung bewegen wird oder ihre Position fixiert ist.</German>
+            <Ukrainian>Визначає, чи буде заряд рухатися, чи його положення буде зафіксоване.</Ukrainian>
         </Translation>
 
         <Translation Key="TT_ChargeAdd">
             <English>Adds a new charge with the specified settings.</English>
             <German>Erzeugt eine neue Ladung mit den angegebenen Optionen.</German>
+            <Ukrainian>Додає новий заряд із заданими параметрами.</Ukrainian>
         </Translation>
 
         <Translation Key="TT_ChargeDelete">
             <English>Deletes the selected charge.</English>
             <German>Löscht die ausgewählte Ladung.</German>
+            <Ukrainian>Видаляє вибраний заряд.</Ukrainian>
         </Translation>
 
         <Translation Key="TT_ShowVectorField">
             <English>Specifies whether the vector field is displayed.</English>
             <German>Legt fest ob das Vektorfeld angezeigt wird.</German>
+            <Ukrainian>Визначає, чи відображається векторне поле.</Ukrainian>
         </Translation>
 
         <Translation Key="TT_VectorFieldResolution">
             <English>Specifies the vector field resolution.</English>
             <German>Legt die Vektorfeld-Auflösung fest.</German>
+            <Ukrainian>Задає роздільну здатність векторного поля.</Ukrainian>
         </Translation>
 
         <Translation Key="TT_ShowVisPlane">
             <English>Specifies whether the visualization plane is displayed.</English>
             <German>Legt fest ob die Visualisierungebene angezeigt wird.</German>
+            <Ukrainian>Визначає, чи відображається площина візуалізації.</Ukrainian>
         </Translation>
 
         <Translation Key="TT_ToggleVoltage">
             <English>Toggles the voltage visualization on the visualization plane.</English>
             <German>Zeigt die Spannungsvisualisierung auf der Visualisierungebene.</German>
+            <Ukrainian>Умикає/вимикає візуалізацію напруги на площині візуалізації.</Ukrainian>
         </Translation>
 
         <Translation Key="TT_ToggleEquiLines">
             <English>Toggles the equipotential line visualization on the visualization plane.</English>
             <German>Zeigt die Äquipotentialkurven-Visualisierung auf der Visualisierungebene.</German>
+            <Ukrainian>Умикає/вимикає візуалізацію еквіпотенціальних ліній на площині візуалізації.</Ukrainian>
         </Translation>
 
         <Translation Key="TT_ModeSwitch">
             <English>Switches between the 2D and 3D mode of the experiment.</English>
             <German>Wechselt zwischen dem 2D und 3D Modus des Experiments.</German>
+            <Ukrainian>Перемикає між 2D- і 3D-режимом експерименту.</Ukrainian>
         </Translation>
 
         <Translation Key="TT_SwitchPerspective">
             <English>Switches in the 3D mode between the different perspectives.</English>
             <German>Wechselt im 3D Modus zwischen den verschiedenen Ansichten.</German>
+            <Ukrainian>У 3D-режимі перемикає між різними перспективами.</Ukrainian>
         </Translation>
 
 <!--        ACHTUNG: Hier KEINE Zeileneinrückungen!!!-->
@@ -296,31 +352,38 @@
 Move the red and black measuring point with the mouse into the scene to measure the voltage.</English>
             <German>Voltmeter:
 Bewege den roten und schwarzen Messpunkt mit der Maus ins Experiment, um die Spannung zu messen.</German>
+            <Ukrainian>Вольтметр:
+Перемісти червону та чорну вимірювальні точки мишею в експеримент, щоб виміряти напругу.</Ukrainian>
         </Translation>
 
         <Translation Key="TT_RulerStart">
             <English>Sets the 'start position' of the ruler.</English>
             <German>Setzt die 'Startposition' vom Lineal.</German>
+            <Ukrainian>Задає «початкове положення» лінійки.</Ukrainian>
         </Translation>
 
         <Translation Key="TT_RulerEnd">
             <English>Sets the 'end position' of the ruler.</English>
             <German>Setzt die 'Endposition' vom Lineal.</German>
+            <Ukrainian>Задає «кінцеве положення» лінійки.</Ukrainian>
         </Translation>
 
         <Translation Key="TT_RulerDistance">
             <English>The measured distance between start and end.</English>
             <German>Die gemessene Distanz zwischen Start und Ende.</German>
+            <Ukrainian>Виміряна відстань між початком і кінцем.</Ukrainian>
         </Translation>
 
         <Translation Key="TT_SelectionPos">
             <English>Sets the position of the selected object.</English>
             <German>Setzt die Position des selektierten Objektes.</German>
+            <Ukrainian>Задає положення вибраного об'єкта.</Ukrainian>
         </Translation>
 
         <Translation Key="TT_SelectionRot">
             <English>Sets the rotation of the selected object.</English>
             <German>Setzt die Rotation des selektierten Objektes.</German>
+            <Ukrainian>Задає поворот вибраного об'єкта.</Ukrainian>
         </Translation>
         
     </Translations>

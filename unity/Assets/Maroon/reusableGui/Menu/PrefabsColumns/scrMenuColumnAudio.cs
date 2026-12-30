@@ -25,7 +25,7 @@ public class scrMenuColumnAudio : MonoBehaviour
         if (_musicSlider)
         {
             var musicSliderComponent = _musicSlider.GetComponent<Slider>();
-            musicSliderComponent.value = SoundManager.Instance.MusicVolume;
+            musicSliderComponent.SetValueWithoutNotify(SoundManager.Instance.MusicVolume);
             musicSliderComponent.onValueChanged.AddListener(this.OnChangeMusicSlider);
         }
         
@@ -33,18 +33,21 @@ public class scrMenuColumnAudio : MonoBehaviour
         if (_soundEffectSlider)
         {
             var soundEffectSliderComponent = _soundEffectSlider.GetComponent<Slider>();
-            soundEffectSliderComponent.value = SoundManager.Instance.SoundEffectVolume;
+            soundEffectSliderComponent.SetValueWithoutNotify(SoundManager.Instance.SoundEffectVolume);
             soundEffectSliderComponent.onValueChanged.AddListener(this.OnChangeSoundEffectSlider);
         }
     }
 
     public void OnChangeMusicSlider(float value)
     {
-        SettingsManager.Instance.Settings.MusicVolume = value;
+        // The VR drawer can fire serialized callbacks before settings load on frame two.
+        var settings = SettingsManager.Instance?.Settings;
+        if (settings != null) settings.MusicVolume = value;
     }
 
     public void OnChangeSoundEffectSlider(float value)
     {
-        SettingsManager.Instance.Settings.SoundEffectVolume = value;
+        var settings = SettingsManager.Instance?.Settings;
+        if (settings != null) settings.SoundEffectVolume = value;
     }
 }

@@ -16,6 +16,8 @@ public class LevelAutomat : MonoBehaviour
     }
     
     [SerializeField] private TextMeshPro display;
+    [SerializeField] private GameLabGraz.VRInteraction.VRHoverButton pageButtonTemplate;
+    private TextMeshPro pageLabel;
     private string _displayString = "";
     [SerializeField] private GameObject diskParent;
     [SerializeField] private GameObject diskPrefab;
@@ -198,6 +200,7 @@ public class LevelAutomat : MonoBehaviour
 
         int currentTransform = 0;
         int currentPage = 0;
+        var trailingDisks = new List<GameObject>(AdditionalDisks);
 
         foreach (var cat in categories)
         {
@@ -226,6 +229,12 @@ public class LevelAutomat : MonoBehaviour
             {
                 var sceneDisk = CreateSceneDisk(scene, defaultPositions[currentTransform].position, currentPage,
                     categoryMat, scene.SceneMaterial == null? categoryHighlightMat : scene.SceneMaterial);
+                // Keep the existing keypad assignments, including the extra disk on page 2.
+                if (scene.SceneName == "Polarization.vr")
+                {
+                    trailingDisks.Add(sceneDisk);
+                    continue;
+                }
                 if(currentTransform == 0)
                     diskCollection.Add(currentPage, new List<GameObject>());
                 diskCollection[currentPage].Add(sceneDisk);
@@ -241,7 +250,7 @@ public class LevelAutomat : MonoBehaviour
             }
         }
 
-        foreach (var disk in AdditionalDisks)
+        foreach (var disk in trailingDisks)
         {
             //add all the additional disks
             disk.transform.position = defaultPositions[currentTransform].position;
@@ -262,12 +271,33 @@ public class LevelAutomat : MonoBehaviour
             }
         }
         
-        _pageCount = currentPage + 1;
+        _pageCount = diskCollection.Count;
+        if (_pageCount > 1 && pageButtonTemplate)
+        {
+            // Same physical travel as the keypad. Leave the original clear key untouched.
+            var button = Instantiate(pageButtonTemplate, pageButtonTemplate.transform.parent);
+            button.name = "Next page";
+            button.transform.position += Vector3.up * .89f;
+            button.onButtonDown = new Valve.VR.InteractionSystem.HandEvent();
+            button.onButtonDown.AddListener(_ => ShowNextPage());
+            pageLabel = button.GetComponentInChildren<TextMeshPro>();
+            pageLabel.enableAutoSizing = true;
+            pageLabel.fontSizeMin = .05f;
+            pageLabel.fontSizeMax = pageLabel.fontSize;
+            pageLabel.enableWordWrapping = false;
+            UpdatePageDisplay();
+        }
+    }
+
+    private void UpdatePageDisplay()
+    {
+        OnClear();
+        if (pageLabel) pageLabel.text = $"{_currentPage + 1}/{_pageCount} >";
     }
 
     public void ShowNextPage()
     {
-        if (_pageCount == 1)
+        if (_pageCount <= 1)
             return;
         
         Debug.Assert(diskCollection.ContainsKey(_currentPage));
@@ -277,6 +307,7 @@ public class LevelAutomat : MonoBehaviour
         _currentPage++;
         if (_currentPage >= _pageCount)
             _currentPage = 0;
+        UpdatePageDisplay();
 
         Debug.Assert(diskCollection.ContainsKey(_currentPage));
         foreach(var disk in diskCollection[_currentPage])
@@ -285,7 +316,7 @@ public class LevelAutomat : MonoBehaviour
 
     public void ShowPrevPage()
     {
-        if (_pageCount == 1)
+        if (_pageCount <= 1)
             return;
         
         Debug.Assert(diskCollection.ContainsKey(_currentPage));
@@ -295,6 +326,7 @@ public class LevelAutomat : MonoBehaviour
         _currentPage--;
         if (_currentPage < 0)
             _currentPage = _pageCount - 1;
+        UpdatePageDisplay();
 
         Debug.Assert(diskCollection.ContainsKey(_currentPage));
         foreach(var disk in diskCollection[_currentPage])

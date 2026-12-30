@@ -153,8 +153,9 @@ namespace Maroon.Build
             // Set PlayerSettings for Build
             SetPlayerSettings(BuildPlayerSetOptions);
 
-            // Enable "Initialize XR on Startup" only for VR
-            XRGeneralSettings.Instance.InitManagerOnStart = buildTarget == MaroonBuildTarget.VR;
+            // Enable "Initialize XR on Startup" only for VR (XRGeneralSettings may be null for WebGL builds)
+            if (XRGeneralSettings.Instance != null)
+                XRGeneralSettings.Instance.InitManagerOnStart = buildTarget == MaroonBuildTarget.VR;
 
             var unityBuildTarget = MaroonBuildTarget2UnityBuildTarget(buildTarget);
             var unityBuildTargetGroup = GetBuildTargetGroup(buildTarget);

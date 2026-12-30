@@ -10,7 +10,45 @@ public class GuiWhiteboard : MonoBehaviour
 	private int selectedLectureIndex;
     private bool showMenu = true;
 
-    private string[] LectureNames => whiteboardController.Lectures.Select(lecture => lecture.Name).ToArray();
+    private static string TextFor(string key)
+    {
+        var language = GEAR.Localization.LanguageManager.Instance;
+        return language ? language.GetString(key) : key;
+    }
+
+    private static string LectureTitle(Lecture lecture)
+    {
+        var key = lecture.Name switch
+        {
+            "Falling Coil" => "FallingCoil",
+            "Electric Field" => "WBElectric",
+            "Tesla Transformator" => "WBTesla",
+            "Van De Graaff Generator" => "WBGenerator",
+            _ => lecture.Name
+        };
+        return TextFor(key);
+    }
+
+    // Preserve the source plate. Display its translated legend beside it.
+    private void DrawLegend()
+    {
+        var lecture = whiteboardController.SelectedLecture;
+        var index = whiteboardController.CurrentContentIndex;
+        if (!lecture || index < 0 || index >= lecture.Contents.Count) return;
+        var plate = lecture.Contents[index];
+        var language = GEAR.Localization.LanguageManager.Instance;
+        if (!language) return;
+        var key = plate ? "WB " + plate.name : "WB unavailable";
+        if (!language.Translations.ContainsKey(key)) return;
+        var legend = new GUIContent(language.GetString(key));
+        var style = new GUIStyle(GUI.skin.box) { wordWrap = true, alignment = TextAnchor.MiddleLeft };
+        var width = Mathf.Min(250f, Screen.width * .28f);
+        var height = style.CalcHeight(legend, width);
+        GUI.Label(new Rect(Mathf.Min(Screen.width / 2f + 320, Screen.width - width - 8),
+            Screen.height - height - 14, width, height), legend, style);
+    }
+
+    private string[] LectureNames => whiteboardController.Lectures.Select(LectureTitle).ToArray();
 
 	public void Start () 
 	{
@@ -52,7 +90,9 @@ public class GuiWhiteboard : MonoBehaviour
                 $"{whiteboardController.CurrentContentIndex + 1}/{whiteboardController.SelectedLecture.Contents.Count}", textStyle);
 		}
 
-		// Show lecture menu when activated
+		if (whiteboardController) DrawLegend();
+
+        // Show lecture menu when activated
 		if (showMenu)
 		{
 			// Begin the ScrollView
@@ -63,7 +103,7 @@ public class GuiWhiteboard : MonoBehaviour
 
 			// Put something inside the ScrollView
 			GUILayout.BeginArea (new Rect (0, 0, 250, 1000f));
-			GUILayout.Box ("PLEASE SELECT A LECTURE");
+			GUILayout.Box(TextFor("WBChoose"));
 			selectedLectureIndex = GUILayout.SelectionGrid (selectedLectureIndex, LectureNames, 1);
 			GUILayout.EndArea ();
 

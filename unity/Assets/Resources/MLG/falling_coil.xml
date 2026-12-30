@@ -5,71 +5,85 @@
         <Translation Key="IronFilings">
             <English>Toggle Iron Filings</English>
             <German>Eisenspan-Visualisierung</German>
+            <Ukrainian>Залізні ошурки</Ukrainian>
         </Translation>
                 
         <Translation Key="MagneticMoment">
             <English>Magnetic Moment</English>
             <German>Magnetisches Moment</German>
+            <Ukrainian>Магнітний момент</Ukrainian>
         </Translation>
         
         <Translation Key="CoilConductivity">
             <English>Coil Conductivity</English>
             <German>Spulenleitfähigkeit</German>
+            <Ukrainian>Провідність котушки</Ukrainian>
         </Translation>
         
         <Translation Key="Fieldlines">
             <English>Fieldlines</English>
             <German>Feldlinien</German>
+            <Ukrainian>Силові лінії</Ukrainian>
         </Translation>
         
         <Translation Key="NumberOfLines">
             <English>Number of Lines</English>
             <German>Anzahl der Linien</German>
+            <Ukrainian>Кількість ліній</Ukrainian>
         </Translation>
         
         <Translation Key="VectorfieldResolution">
             <English>Vectorfield Resolution</English>
             <German>Vektorfeld Auflösung</German>
+            <Ukrainian>Роздільна здатність векторного поля</Ukrainian>
         </Translation>
         
         <Translation Key="ShowVectorFieldGrid">
             <English>Show Vector Field Grid</English>
             <German>Vektorfeldraster anzeigen</German>
+            <Ukrainian>Показати сітку векторного поля</Ukrainian>
         </Translation>
         
         <Translation Key="ShowFieldLines">
             <English>Show Field Lines</English>
             <German>Feldlinien anzeigen</German>
+            <Ukrainian>Показати силові лінії</Ukrainian>
         </Translation>
         
         <Translation Key="Graph">
             <English>Graph</English>
             <German>Graph</German>
+            <Ukrainian>Графік</Ukrainian>
         </Translation>
 
         <Translation Key="CurrentCurve">
             <English>Current Curve</English>
             <German>Stromverlauf</German>
+            <Ukrainian>Крива струму</Ukrainian>
         </Translation>
 
         <Translation Key="Amperage">
             <English>Amperage</English>
             <German>Stromstaerke</German>
+            <Ukrainian>Сила струму</Ukrainian>
         </Translation>
         
         <Translation Key="Time">
             <English>Time</English>
             <German>Zeit</German>
+            <Ukrainian>Час</Ukrainian>
         </Translation>
         
         <Translation Key="Parameters">
             <English>Parameters</English>
             <German>Parameter</German>
+            <Ukrainian>Параметри</Ukrainian>
         </Translation>
         
-        <Translation Key="Visualization">
+        <Translation Key="FieldVisualization">
             <English>Field Visualization</English>
             <German>Feldvisualisierung</German>
+            <Ukrainian>Візуалізація поля</Ukrainian>
         </Translation>
         
     </Translations>

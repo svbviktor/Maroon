@@ -659,9 +659,7 @@ public class MSTController : MonoBehaviour
         if (_dialogueManager == null)
             return;
 
-        var message = LanguageManager.Instance.GetString(key);
-
-        _dialogueManager.ShowMessage(message);
+        _dialogueManager.ShowLocalizedMessage(key);
     }
 
     /**

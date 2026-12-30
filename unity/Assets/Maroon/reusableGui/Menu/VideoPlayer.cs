@@ -8,18 +8,22 @@ using UnityEngine.Video;
 // The video location is StreamingAssets. The video is
 // played on the camera background.
 
-public class VideoPlayer : MonoBehaviour
+namespace Maroon.Menu
 {
-    private UnityEngine.Video.VideoPlayer videoPlayer;
-
-    void Start()
+    // Renamed from VideoPlayer to avoid conflict with UnityEngine.Video.VideoPlayer built-in component.
+    public class MenuVideoPlayer : MonoBehaviour
     {
-        videoPlayer = this.GetComponent<UnityEngine.Video.VideoPlayer>();
+        private UnityEngine.Video.VideoPlayer videoPlayer;
 
-        // Obtain the location of the video clip.
-        videoPlayer.url = Path.Combine(Application.streamingAssetsPath, "maroon-main-menu-background.webm");
+        void Start()
+        {
+            videoPlayer = this.GetComponent<UnityEngine.Video.VideoPlayer>();
 
-        // Restart from beginning when done.
-        videoPlayer.isLooping = true;
+            // Obtain the location of the video clip.
+            videoPlayer.url = Path.Combine(Application.streamingAssetsPath, "maroon-main-menu-background.webm");
+
+            // Restart from beginning when done.
+            videoPlayer.isLooping = true;
+        }
     }
 }

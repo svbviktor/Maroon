@@ -11,7 +11,21 @@ public class Disk : MonoBehaviour
 
     [SerializeField] protected GameObject activateSnapObject = null;
     
-    // Start is called before the first frame update
+    private string titleKey;
+    private GEAR.Localization.LanguageManager manager;
+
+    private void RefreshTitle(SystemLanguage language)
+    {
+        if (!nameField || string.IsNullOrEmpty(titleKey)) return;
+        var title = manager ? manager.GetString(titleKey, language) : null;
+        nameField.text = string.IsNullOrEmpty(title) ? titleKey : title;
+    }
+
+    private void OnDestroy()
+    {
+        if (manager) manager.OnLanguageChanged.RemoveListener(RefreshTitle);
+    }
+
     public void Setup(Material outsideMaterial, Material highlightImageMaterial, string displayName = "", string descriptionKey = "")
     {
         if (!innerModel)
@@ -28,7 +42,13 @@ public class Disk : MonoBehaviour
         rend.materials = materials;
 
         if(displayName != "")
-            nameField.text = displayName;
+        {
+            titleKey = displayName;
+            if (manager) manager.OnLanguageChanged.RemoveListener(RefreshTitle);
+            manager = GEAR.Localization.LanguageManager.Instance;
+            if (manager) manager.OnLanguageChanged.AddListener(RefreshTitle);
+            RefreshTitle(manager ? manager.CurrentLanguage : SystemLanguage.English);
+        }
 
         if (descriptionKey != "")
         {

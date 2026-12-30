@@ -141,8 +141,8 @@ public class PointWave_SelectionHandler : MonoBehaviour, IResetObject
         if (!SourceButtonText) return;
         SourceButtonText.GetComponent<LocalizedTMP>().Key =
             selectedObject == null || selectedObject.type != PointWaveSelectScript.SelectObjectType.SourceSelect
-                ? "Button_Add"
-                : "Button_Delete";
+                ? "PointWave_AddSource"
+                : "PointWave_DeleteSource";
     }
 
     public void SetSourceVariableFields()

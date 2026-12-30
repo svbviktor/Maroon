@@ -6,18 +6,509 @@
         <Translation Key="ExperimentDrawer">
             <English>Experiment</English>
             <German>Experiment</German>
+            <Ukrainian>Експеримент</Ukrainian>
         </Translation>
         <Translation Key="AudioDrawer">
             <English>Audio</English>
             <German>Audio</German>
+            <Ukrainian>Аудіо</Ukrainian>
         </Translation>
         <Translation Key="LanguageDrawer">
             <English>Language</English>
             <German>Sprache</German>
+            <Ukrainian>Мова</Ukrainian>
         </Translation>
         <Translation Key="CustomizationDrawer">
             <English>Customization</English>
             <German>Personalisierung</German>
+            <Ukrainian>Персоналізація</Ukrainian>
+        </Translation>
+
+        <!-- Stopwatch Button -->
+        <Translation Key="btn_start">
+            <English>Start</English>
+            <German>Start</German>
+            <Ukrainian>Старт</Ukrainian>
+        </Translation>
+        <Translation Key="dropping_in_seconds">
+            <English>Dropping in {0} Seconds</English>
+            <German>Einwurf in {0} Sekunden</German>
+            <Ukrainian>Відпускання через {0} с</Ukrainian>
+        </Translation>
+        <Translation Key="Experiment Scores">
+            <English>Experiment Scores</English>
+            <German>Ergebnisse</German>
+            <Ukrainian>Результати</Ukrainian>
+        </Translation>
+        <Translation Key="Loading...">
+            <English>Loading...</English>
+            <German>Laden...</German>
+            <Ukrainian>Завантаження...</Ukrainian>
+        </Translation>
+        <Translation Key="Enter">
+            <English>Enter</English>
+            <German>Betreten</German>
+            <Ukrainian>Увійти</Ukrainian>
+        </Translation>
+        <Translation Key="ChatParseError">
+            <English>Parse error</English>
+            <German>Fehler beim Lesen der Antwort</German>
+            <Ukrainian>Помилка обробки відповіді</Ukrainian>
+        </Translation>
+        <Translation Key="BallVelocityReadout">
+            <English>Ball velocity:\n{0}\nMax. velocity:\n{1}\nFluid density:\n{2}</English>
+            <German>Kugelgeschwindigkeit:\n{0}\nMax. Geschwindigkeit:\n{1}\nFlüssigkeitsdichte:\n{2}</German>
+            <Ukrainian>Швидкість кульки:\n{0}\nМакс. швидкість:\n{1}\nГустина рідини:\n{2}</Ukrainian>
+        </Translation>
+        <Translation Key="WBExperiment">
+            <English>Van de Graaff experiment</English>
+            <German>Van-de-Graaff-Experiment</German>
+            <Ukrainian>Дослід Ван де Граафа</Ukrainian>
+        </Translation>
+        <Translation Key="WBGenerator">
+            <English>Van de Graaff generator</English>
+            <German>Van-de-Graaff-Generator</German>
+            <Ukrainian>Генератор Ван де Граафа</Ukrainian>
+        </Translation>
+        <Translation Key="WBElectric">
+            <English>Electric field</English>
+            <German>Elektrisches Feld</German>
+            <Ukrainian>Електричне поле</Ukrainian>
+        </Translation>
+        <Translation Key="WBTesla">
+            <English>Tesla coil</English>
+            <German>Teslaspule</German>
+            <Ukrainian>Котушка Тесли</Ukrainian>
+        </Translation>
+        <Translation Key="CapacitanceLabel">
+            <English>Capacitance</English>
+            <German>Kapazität</German>
+            <Ukrainian>Ємність</Ukrainian>
+        </Translation>
+        <Translation Key="ChargingMode">
+            <English>Charging/discharging</English>
+            <German>Laden/Entladen</German>
+            <Ukrainian>Заряджання/розряджання</Ukrainian>
+        </Translation>
+        <Translation Key="1,2-Ethanediol">
+            <English>Ethane-1,2-diol</English>
+            <German>Ethan-1,2-diol</German>
+            <Ukrainian>Етан-1,2-діол</Ukrainian>
+        </Translation>
+        <Translation Key="Glycerol">
+            <English>Glycerol</English>
+            <German>Glycerin</German>
+            <Ukrainian>Гліцерин</Ukrainian>
+        </Translation>
+        <Translation Key="Cyclohexane">
+            <English>Cyclohexane</English>
+            <German>Cyclohexan</German>
+            <Ukrainian>Циклогексан</Ukrainian>
+        </Translation>
+        <Translation Key="Ethanol">
+            <English>Ethanol</English>
+            <German>Ethanol</German>
+            <Ukrainian>Етанол</Ukrainian>
+        </Translation>
+        <Translation Key="Falloff:">
+            <English>Falloff:</English>
+            <German>Abnahme:</German>
+            <Ukrainian>Спад:</Ukrainian>
+        </Translation>
+        <Translation Key="Drag">
+            <English>Drag</English>
+            <German>Widerstand</German>
+            <Ukrainian>Опір</Ukrainian>
+        </Translation>
+        <Translation Key="Friction">
+            <English>Friction</English>
+            <German>Reibung</German>
+            <Ukrainian>Тертя</Ukrainian>
+        </Translation>
+        <Translation Key="Bounciness">
+            <English>Bounciness</English>
+            <German>Elastizität</German>
+            <Ukrainian>Пружність</Ukrainian>
+        </Translation>
+        <Translation Key="Maximum">
+            <English>Maximum</English>
+            <German>Maximum</German>
+            <Ukrainian>Максимум</Ukrainian>
+        </Translation>
+        <Translation Key="Spacing">
+            <English>Spacing</English>
+            <German>Abstand</German>
+            <Ukrainian>Інтервал</Ukrainian>
+        </Translation>
+        <Translation Key="Cutoff:">
+            <English>Cutoff:</English>
+            <German>Schwelle:</German>
+            <Ukrainian>Поріг:</Ukrainian>
+        </Translation>
+        <Translation Key="CL_Simulation">
+            <English>Simulation</English>
+            <German>Simulation</German>
+            <Ukrainian>Моделювання</Ukrainian>
+        </Translation>
+        <Translation Key="PseudoCodeTitle">
+            <English>Pseudocode</English>
+            <German>Pseudocode</German>
+            <Ukrainian>Псевдокод</Ukrainian>
+        </Translation>
+        <Translation Key="PerlinSeed">
+            <English>Seed</English>
+            <German>Startwert</German>
+            <Ukrainian>Зерно</Ukrainian>
+        </Translation>
+        <Translation Key="ShadedView">
+            <English>Shaded</English>
+            <German>Schattiert</German>
+            <Ukrainian>З тінями</Ukrainian>
+        </Translation>
+        <Translation Key="WireframeView">
+            <English>Wireframe</English>
+            <German>Drahtmodell</German>
+            <Ukrainian>Каркас</Ukrainian>
+        </Translation>
+        <Translation Key="VoxelView">
+            <English>Voxel</English>
+            <German>Voxel</German>
+            <Ukrainian>Воксель</Ukrainian>
+        </Translation>
+        <Translation Key="AxisPair">
+            <English>Vertical – horizontal</English>
+            <German>Vertikal – horizontal</German>
+            <Ukrainian>Вертикаль – горизонталь</Ukrainian>
+        </Translation>
+        <Translation Key="Breadth First">
+            <English>Breadth-first search</English>
+            <German>Breitensuche</German>
+            <Ukrainian>Пошук у ширину</Ukrainian>
+        </Translation>
+        <Translation Key="Depth First">
+            <English>Depth-first search</English>
+            <German>Tiefensuche</German>
+            <Ukrainian>Пошук у глибину</Ukrainian>
+        </Translation>
+        <Translation Key="A Star">
+            <English>A*</English>
+            <German>A*</German>
+            <Ukrainian>A*</Ukrainian>
+        </Translation>
+        <Translation Key="Insertion Sort">
+            <English>Insertion sort</English>
+            <German>Einfügesortierung</German>
+            <Ukrainian>Сортування вставками</Ukrainian>
+        </Translation>
+        <Translation Key="Merge Sort">
+            <English>Merge sort</English>
+            <German>Mergesort</German>
+            <Ukrainian>Сортування злиттям</Ukrainian>
+        </Translation>
+        <Translation Key="Heapsort">
+            <English>Heapsort</English>
+            <German>Heapsort</German>
+            <Ukrainian>Пірамідальне сортування</Ukrainian>
+        </Translation>
+        <Translation Key="Quicksort">
+            <English>Quicksort</English>
+            <German>Quicksort</German>
+            <Ukrainian>Швидке сортування</Ukrainian>
+        </Translation>
+        <Translation Key="Selection Sort">
+            <English>Selection sort</English>
+            <German>Auswahlsortierung</German>
+            <Ukrainian>Сортування вибором</Ukrainian>
+        </Translation>
+        <Translation Key="Bubble Sort">
+            <English>Bubble sort</English>
+            <German>Bubblesort</German>
+            <Ukrainian>Бульбашкове сортування</Ukrainian>
+        </Translation>
+        <Translation Key="Gnome Sort">
+            <English>Gnome sort</English>
+            <German>Gnomesort</German>
+            <Ukrainian>Гномове сортування</Ukrainian>
+        </Translation>
+        <Translation Key="Radix Sort">
+            <English>Radix sort</English>
+            <German>Radixsort</German>
+            <Ukrainian>Порозрядне сортування</Ukrainian>
+        </Translation>
+        <Translation Key="Shellsort">
+            <English>Shell sort</English>
+            <German>Shellsort</German>
+            <Ukrainian>Сортування Шелла</Ukrainian>
+        </Translation>
+        <Translation Key="MarchingCubesView">
+            <English>Marching cubes</English>
+            <German>Marching Cubes</German>
+            <Ukrainian>Рухомі куби</Ukrainian>
+        </Translation>
+        <Translation Key="PF_DijkstraName">
+            <English>Dijkstra</English>
+            <German>Dijkstra</German>
+            <Ukrainian>Дейкстра</Ukrainian>
+        </Translation>
+        <Translation Key="PrimTitle">
+            <English>Prim’s algorithm:</English>
+            <German>Prims Algorithmus:</German>
+            <Ukrainian>Алгоритм Прима:</Ukrainian>
+        </Translation>
+        <Translation Key="0_Tutorial">
+            <English>Tutorial</English>
+            <German>Einführung</German>
+            <Ukrainian>Навчання</Ukrainian>
+        </Translation>
+        <Translation Key="1_Scenario">
+            <English>Scenario 1</English>
+            <German>Szenario 1</German>
+            <Ukrainian>Сценарій 1</Ukrainian>
+        </Translation>
+        <Translation Key="2_Scenario">
+            <English>Scenario 2</English>
+            <German>Szenario 2</German>
+            <Ukrainian>Сценарій 2</Ukrainian>
+        </Translation>
+        <Translation Key="3_Scenario">
+            <English>Scenario 3</English>
+            <German>Szenario 3</German>
+            <Ukrainian>Сценарій 3</Ukrainian>
+        </Translation>
+        <Translation Key="Data">
+            <English>Data</English>
+            <German>Daten</German>
+            <Ukrainian>Дані</Ukrainian>
+        </Translation>
+        <Translation Key="Line Chart">
+            <English>Line chart</English>
+            <German>Liniendiagramm</German>
+            <Ukrainian>Лінійний графік</Ukrainian>
+        </Translation>
+        <Translation Key="On">
+            <English>On</English>
+            <German>Ein</German>
+            <Ukrainian>Увімк.</Ukrainian>
+        </Translation>
+        <Translation Key="Off">
+            <English>Off</English>
+            <German>Aus</German>
+            <Ukrainian>Вимк.</Ukrainian>
+        </Translation>
+        <Translation Key="Scan Barcode">
+            <English>Scan barcode</English>
+            <German>Code scannen</German>
+            <Ukrainian>Скануй код</Ukrainian>
+        </Translation>
+        <Translation Key="Value">
+            <English>Value</English>
+            <German>Wert</German>
+            <Ukrainian>Значення</Ukrainian>
+        </Translation>
+        <Translation Key="Menu Reel Move">
+            <English>move</English>
+            <German>bewegen</German>
+            <Ukrainian>рух</Ukrainian>
+        </Translation>
+        <Translation Key="Menu Reel Interact">
+            <English>interact</English>
+            <German>interagieren</German>
+            <Ukrainian>взаємодія</Ukrainian>
+        </Translation>
+        <Translation Key="Button">
+            <English>Button</English>
+            <German>Schaltfläche</German>
+            <Ukrainian>Кнопка</Ukrainian>
+        </Translation>
+        <Translation Key="Tab 1">
+            <English>Tab 1</English>
+            <German>Reiter 1</German>
+            <Ukrainian>Вкладка 1</Ukrainian>
+        </Translation>
+        <Translation Key="Tab 2">
+            <English>Tab 2</English>
+            <German>Reiter 2</German>
+            <Ukrainian>Вкладка 2</Ukrainian>
+        </Translation>
+        <Translation Key="Enter text...">
+            <English>Enter text...</English>
+            <German>Text eingeben...</German>
+            <Ukrainian>Введи текст...</Ukrainian>
+        </Translation>
+        <Translation Key="Vector Value">
+            <English>Vector value</English>
+            <German>Vektorwert</German>
+            <Ukrainian>Значення вектора</Ukrainian>
+        </Translation>
+        <Translation Key="Title">
+            <English>Title</English>
+            <German>Titel</German>
+            <Ukrainian>Заголовок</Ukrainian>
+        </Translation>
+        <Translation Key="New Text">
+            <English>New text</English>
+            <German>Neuer Text</German>
+            <Ukrainian>Новий текст</Ukrainian>
+        </Translation>
+        <Translation Key="Slow Motion">
+            <English>Slow motion</English>
+            <German>Zeitlupe</German>
+            <Ukrainian>Уповільнення</Ukrainian>
+        </Translation>
+        <Translation Key="Stop Watch">
+            <English>Stopwatch</English>
+            <German>Stoppuhr</German>
+            <Ukrainian>Секундомір</Ukrainian>
+        </Translation>
+        <Translation Key="Group Name Question Title">
+            <English>Question title</English>
+            <German>Fragetitel</German>
+            <Ukrainian>Заголовок запитання</Ukrainian>
+        </Translation>
+        <Translation Key="Stop">
+            <English>Stop</English>
+            <German>Stopp</German>
+            <Ukrainian>Стоп</Ukrainian>
+        </Translation>
+        <Translation Key="WB unavailable">
+            <English>Slide unavailable</English>
+            <German>Folie nicht verfügbar</German>
+            <Ukrainian>Слайд недоступний</Ukrainian>
+        </Translation>
+        <Translation Key="Option D">
+            <English>Option D</English>
+            <German>Option D</German>
+            <Ukrainian>Варіант D</Ukrainian>
+        </Translation>
+        <Translation Key="Option A">
+            <English>Option A</English>
+            <German>Option A</German>
+            <Ukrainian>Варіант A</Ukrainian>
+        </Translation>
+        <Translation Key="Option B">
+            <English>Option B</English>
+            <German>Option B</German>
+            <Ukrainian>Варіант B</Ukrainian>
+        </Translation>
+        <Translation Key="Option C">
+            <English>Option C</English>
+            <German>Option C</German>
+            <Ukrainian>Варіант C</Ukrainian>
+        </Translation>
+        <Translation Key="Enter Number ...">
+            <English>Enter a number...</English>
+            <German>Zahl eingeben...</German>
+            <Ukrainian>Введи число...</Ukrainian>
+        </Translation>
+        <Translation Key="Distance:">
+            <English>Distance:</English>
+            <German>Abstand:</German>
+            <Ukrainian>Відстань:</Ukrainian>
+        </Translation>
+        <Translation Key="Parameter">
+            <English>Parameters</English>
+            <German>Parameter</German>
+            <Ukrainian>Параметри</Ukrainian>
+        </Translation>
+        <Translation Key="X Value">
+            <English>X value</English>
+            <German>X-Wert</German>
+            <Ukrainian>Значення X</Ukrainian>
+        </Translation>
+        <Translation Key="Y Value">
+            <English>Y value</English>
+            <German>Y-Wert</German>
+            <Ukrainian>Значення Y</Ukrainian>
+        </Translation>
+        <Translation Key="Z Value">
+            <English>Z value</English>
+            <German>Z-Wert</German>
+            <Ukrainian>Значення Z</Ukrainian>
+        </Translation>
+        <Translation Key="Font size">
+            <English>Font size</English>
+            <German>Schriftgröße</German>
+            <Ukrainian>Розмір шрифту</Ukrainian>
+        </Translation>
+        <Translation Key="Uniform axis length">
+            <English>Equal axis lengths</English>
+            <German>Gleiche Achsenlängen</German>
+            <Ukrainian>Однакова довжина осей</Ukrainian>
+        </Translation>
+        <Translation Key="Enable negative direction">
+            <English>Show negative direction</English>
+            <German>Negative Richtung anzeigen</German>
+            <Ukrainian>Показати від’ємний напрямок</Ukrainian>
+        </Translation>
+        <Translation Key="WBChoose">
+            <English>SELECT A LECTURE</English>
+            <German>VORTRAG AUSWÄHLEN</German>
+            <Ukrainian>ВИБЕРИ ЛЕКЦІЮ</Ukrainian>
+        </Translation>
+        <Translation Key="WB Line Resistance">
+            <English>Wire resistance. R in Ω, length l in m, conductivity γ in m/(Ω·mm²), cross-sectional area A in mm².</English>
+            <German>Leiterwiderstand. R in Ω, Länge l in m, Leitfähigkeit γ in m/(Ω·mm²), Querschnitt A in mm².</German>
+            <Ukrainian>Опір провідника R в Ом, довжина l у м, питома провідність γ у м/(Ом·мм²), площа перерізу A у мм².</Ukrainian>
+        </Translation>
+        <Translation Key="WB Electromagnetic Coil">
+            <English>A coil is a wound conductor. Its equivalent circuit combines ideal inductance L and wire resistance R. Current in the coil creates a magnetic field.</English>
+            <German>Eine Spule besteht aus einem gewickelten Leiter. Die Ersatzschaltung enthält die ideale Induktivität L und den Drahtwiderstand R. Der Strom erzeugt ein Magnetfeld.</German>
+            <Ukrainian>Котушка — це намотаний провідник. Її еквівалентна схема містить ідеальну індуктивність L та опір дроту R. Струм у котушці створює магнітне поле.</Ukrainian>
+        </Translation>
+        <Translation Key="WB Magnetic Field Lines">
+            <English>The tangent to a field line gives the field direction. Closer lines indicate a stronger field. Iron filings align along the field.</English>
+            <German>Die Tangente an eine Feldlinie zeigt die Feldrichtung. Engere Linien stehen für ein stärkeres Feld. Eisenspäne richten sich im Feld aus.</German>
+            <Ukrainian>Дотична до силової лінії показує напрямок магнітного поля. Що густіші лінії, то сильніше поле. Залізні ошурки орієнтуються вздовж ліній поля.</Ukrainian>
+        </Translation>
+        <Translation Key="WB Magnetic Field of Permanent Magnets">
+            <English>Magnetic field of a permanent magnet. The arrows show the direction of the field lines.</English>
+            <German>Magnetfeld eines Dauermagneten. Die Pfeile zeigen die Richtung der Feldlinien.</German>
+            <Ukrainian>Магнітне поле постійного магніту. Стрілки показують напрямок силових ліній.</Ukrainian>
+        </Translation>
+        <Translation Key="WB Magnetic Field Strength">
+            <English>Magnetic field strength H in A/m around a straight wire. I is the current in A and r the distance from the wire axis in m.</English>
+            <German>Magnetische Feldstärke H in A/m um einen geraden Leiter. I ist die Stromstärke in A, r der Abstand zur Leiterachse in m.</German>
+            <Ukrainian>Напруженість магнітного поля H навколо прямого провідника вимірюють в А/м. I — сила струму в А, r — відстань до осі провідника в м.</Ukrainian>
+        </Translation>
+        <Translation Key="WB Induction">
+            <English>Changing the magnetic flux Φ through a coil with N turns induces a voltage U. ΔΦ is measured in Wb, Δt in s and U in V.</English>
+            <German>Ändert sich der magnetische Fluss Φ durch eine Spule mit N Windungen, entsteht eine Induktionsspannung U. ΔΦ in Wb, Δt in s und U in V.</German>
+            <Ukrainian>Зміна магнітного потоку Φ через котушку з N витків індукує напругу U. ΔΦ вимірюють у Вб, Δt — у с, U — у В.</Ukrainian>
+        </Translation>
+        <Translation Key="WB Force Effects">
+            <English>Magnetic force on a wire perpendicular to the field. Force F in N, magnetic flux density B in T, wire length l in m and current I in A.</English>
+            <German>Magnetische Kraft auf einen Leiter senkrecht zum Feld. Kraft F in N, magnetische Flussdichte B in T, Leiterlänge l in m und Stromstärke I in A.</German>
+            <Ukrainian>Сила Ампера для провідника, перпендикулярного до поля. Сила F у Н, магнітна індукція B у Тл, довжина провідника l у м, сила струму I в А.</Ukrainian>
+        </Translation>
+        <Translation Key="WB 3_Tesla5">
+            <English>Top to bottom: top terminal, support plate, secondary coil, primary coil support, connector board, base and PVC pipe.</English>
+            <German>Von oben nach unten: Kopfelektrode, Halteplatte, Sekundärspule, Primärspulenhalter, Anschlussplatte, Sockel und PVC-Rohr.</German>
+            <Ukrainian>Згори вниз — верхній електрод, опорна пластина, вторинна котушка, стійка первинної котушки, плата з’єднань, основа й труба з ПВХ.</Ukrainian>
+        </Translation>
+        <Translation Key="WB 3_Tesla6">
+            <English>AC or DC supply, spark gap, primary and secondary circuits, high-voltage output terminal.</English>
+            <German>Wechsel- oder Gleichspannungsquelle, Funkenstrecke, Primär- und Sekundärkreis, Hochspannungsanschluss.</German>
+            <Ukrainian>Джерело змінної або постійної напруги, іскровий проміжок, первинне й вторинне кола, високовольтний вивід.</Ukrainian>
+        </Translation>
+        <Translation Key="WB 1_Generator1">
+            <English>Historical cross-section of a Van de Graaff generator. A moving belt transports charge to the upper hollow conductor.</English>
+            <German>Historischer Schnitt durch einen Van-de-Graaff-Generator. Ein umlaufendes Band befördert Ladung zum oberen Hohlleiter.</German>
+            <Ukrainian>Історичний розріз генератора Ван де Граафа. Рухома стрічка переносить заряд до верхнього порожнистого провідника.</Ukrainian>
+        </Translation>
+        <Translation Key="WB 1_Generator2">
+            <English>Charge is deposited on the moving belt at A and transferred to the hollow conductor at B. The diagram also shows the grounded grid and insulator.</English>
+            <German>Bei A gelangt Ladung auf das laufende Band, bei B auf den Hohlleiter. Gezeigt sind auch das geerdete Gitter und der Isolator.</German>
+            <Ukrainian>У точці A заряд надходить на рухому стрічку, а в точці B переходить до порожнистого провідника. Також показано заземлену сітку та ізолятор.</Ukrainian>
+        </Translation>
+        <Translation Key="WB 1_Generator3">
+            <English>Metal dome, combs with metal points, polyethylene and acrylic rollers, insulating belt and ground connection.</English>
+            <German>Metallkugel, Kämme mit Metallspitzen, Rollen aus Polyethylen und Plexiglas, Isolierband und Erdung.</German>
+            <Ukrainian>Металева куля, гребінки з металевими вістрями, ролики з поліетилену й оргскла, ізоляційна стрічка та заземлення.</Ukrainian>
+        </Translation>
+        <Translation Key="WB 1_Generator4">
+            <English>A spark can jump between the charged dome and the grounded electrode.</English>
+            <German>Zwischen der geladenen Kugel und der geerdeten Elektrode kann ein Funke überspringen.</German>
+            <Ukrainian>Між зарядженою кулею і заземленим електродом може виникнути іскровий розряд.</Ukrainian>
         </Translation>
     </Translations>
 </LanguageManager>

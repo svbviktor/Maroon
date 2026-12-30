@@ -4,178 +4,217 @@
         <Translation Key="StateMenu">
             <English>State Menu</English>
             <German>Zustandsmenü</German>
+            <Ukrainian>Меню станів</Ukrainian>
         </Translation>
         <Translation Key="NewState">
             <English>Add new state</English>
             <German>Neuen Zustand hinzufügen</German>
+            <Ukrainian>Додати стан</Ukrainian>
         </Translation>
         <Translation Key="EnterText">
             <English>Enter text...</English>
             <German>Text eingeben...</German>
+            <Ukrainian>Введи текст…</Ukrainian>
         </Translation>	
 		<Translation Key="Add">
             <English>Add</English>
             <German>Hinzufügen</German>
+            <Ukrainian>Додати</Ukrainian>
         </Translation>
 		<Translation Key="RuleMenu">
             <English>Rule Menu</English>
             <German>Regel Menü</German>
+            <Ukrainian>Меню правил</Ukrainian>
         </Translation>
 		<Translation Key="StartState">
-            <English>Actual state</English>
+            <English>Current state</English>
             <German>Aktueller Zustand</German>
+            <Ukrainian>Поточний стан</Ukrainian>
         </Translation>
 		<Translation Key="FinalState">
             <English>Next state</English>
             <German>Nächster Zustand</German>
+            <Ukrainian>Наступний стан</Ukrainian>
         </Translation>
 		<Translation Key="MoveOption">
             <English>Move option</English>
             <German>Zugoption</German>
+            <Ukrainian>Варіант ходу</Ukrainian>
         </Translation>
 		<Translation Key="DeleteAll">
             <English>Delete all</English>
             <German>Alle löschen</German>
+            <Ukrainian>Видалити все</Ukrainian>
         </Translation>
 		<Translation Key="DeleteSingleRule">
             <English>Delete a single rule</English>
             <German>Einzelne Regel löschen</German>
+            <Ukrainian>Видалити одне правило</Ukrainian>
         </Translation>
 		<Translation Key="DeleteRule">
             <English>Delete rule</English>
             <German>Regel löschen</German>
+            <Ukrainian>Видалити правило</Ukrainian>
         </Translation>
 		<Translation Key="AddedRules">
             <English>State transitions</English>
             <German>Zustandsübergänge</German>
+            <Ukrainian>Переходи між станами</Ukrainian>
         </Translation>
 		<Translation Key="Start">
             <English>Start</English>
             <German>Start</German>
+            <Ukrainian>Початок</Ukrainian>
         </Translation>
 		<Translation Key="End">
             <English>End</English>
             <German>Ende</German>
+            <Ukrainian>Кінець</Ukrainian>
         </Translation>
 		<Translation Key="Direction">
             <English>Direction</English>
             <German>Richtung</German>
+            <Ukrainian>Напрямок</Ukrainian>
         </Translation>
 		<Translation Key="Option">
             <English>Option</English>
             <German>Option</German>
+            <Ukrainian>Варіант</Ukrainian>
         </Translation>
 		<Translation Key="Surrounding">
             <English>Location</English>
             <German>Umfeld</German>
+            <Ukrainian>Розташування</Ukrainian>
         </Translation>
 		<Translation Key="Up">
             <English>Up</English>
             <German>Oben</German>
+            <Ukrainian>Угору</Ukrainian>
         </Translation>
 		<Translation Key="Down">
             <English>Down</English>
             <German>Unten</German>
+            <Ukrainian>Униз</Ukrainian>
         </Translation>
 		<Translation Key="Left">
             <English>Left</English>
             <German>Links</German>
+            <Ukrainian>Ліворуч</Ukrainian>
         </Translation>
 		<Translation Key="Right">
             <English>Right</English>
             <German>Rechts</German>
+            <Ukrainian>Праворуч</Ukrainian>
         </Translation>
 		<Translation Key="CaptureFigure">
             <English>Capture figure</English>
             <German>Figur schlagen</German>
+            <Ukrainian>Взяти фігуру</Ukrainian>
         </Translation>
 		<Translation Key="EnterEmptyField">
             <English>Enter empty field</English>
-            <German>Leeres Feld betreten</German>
+            <German>Auf freies Feld</German>
+            <Ukrainian>На вільне поле</Ukrainian>
         </Translation>
 		<Translation Key="EmptyFieldEndMove">
             <English>Empty field + end move</English>
-            <German>Leeres Feld + Zug beenden</German>
+            <German>Freies Feld + Ende</German>
+            <Ukrainian>Вільне поле, стоп</Ukrainian>
         </Translation>
 		<Translation Key="SM-Overview">
             <English>State Machine Overview</English>
             <German>Überblick über Zustandsautomat</German>
+            <Ukrainian>Огляд скінченного автомата</Ukrainian>
         </Translation>
 		<Translation Key="Scenario">
             <English>Scenario</English>
             <German>Szenario</German>
+            <Ukrainian>Сценарій</Ukrainian>
         </Translation>
 		<Translation Key="ErrorNoRule">
             <English>No rule found</English>
             <German>Keine Regel gefunden</German>
+            <Ukrainian>Правило не знайдено</Ukrainian>
         </Translation>
 		<Translation Key="ErrorNotAllFiguresCaptured">
             <English>Not all figures were captured</English>
             <German>Nicht alle Figuren wurden geschlagen</German>
+            <Ukrainian>Взято не всі фігури</Ukrainian>
         </Translation>
 		<Translation Key="ErrorIncorrectTargetOrEndState">
             <English>Incorrect <!-- target or  -->end state</English>
             <German><!-- Zielfeld oder  -->Endzustand falsch</German>
+            <Ukrainian>Неправильний кінцевий стан</Ukrainian>
         </Translation>
 		<Translation Key="AllFiguresCaptured">
             <English>All figures were captured</English>
             <German>Alle Figuren wurden geschlagen</German>
-        </Translation>
-        <Translation Key="AllFiguresCaptured">
-            <English>All figures were captured</English>
-            <German>Alle Figuren wurden geschlagen</German>
+            <Ukrainian>Усі фігури взято</Ukrainian>
         </Translation>
 		<Translation Key="CorrectTargetAndEndState">
             <English>Correct target and end state</English>
             <German>Endziel mit richtigen State erreicht</German>
+            <Ukrainian>Ціль і кінцевий стан правильні</Ukrainian>
         </Translation>
         <Translation Key="ErrorSameRuleTwice">
             <English>The exact same rule cannot be added twice!</English>
             <German>Die exakt selbe Regel kann nicht zweimal hinzugefügt werden!</German>
+            <Ukrainian>Це правило вже додано!</Ukrainian>
         </Translation>
         <Translation Key="ErrorSimilarRule">
             <English>The state machine could not decide which rule to use after adding this new one (same surrounding and start state)!</English>
             <German>Der Zustandsautomat könnte keine Entscheidung mehr treffen, da zwei Regeln dieselbe Startbedingung (Startzustand und Umfeld) hätten.</German>
+            <Ukrainian>Автомат не зможе вибрати правило. Уже є правило для такого оточення й початкового стану.</Ukrainian>
         </Translation>
         <Translation Key="ErrorSameState">
             <English>The exact same state cannot be added twice!</English>
             <German>Die exakt selbe Zustand kann nicht zweimal hinzugefügt werden!</German>
+            <Ukrainian>Цей стан уже додано!</Ukrainian>
         </Translation>
         <Translation Key="ErrorNoRuleToDelete">
             <English>No rule can be deleted!</English>
             <German>Es kann keine Regel gelöscht werden!</German>
+            <Ukrainian>Немає правил для видалення!</Ukrainian>
         </Translation>
          <Translation Key="ErrorNoStateEntered">
             <English>No state name is entered!</English>
             <German>Ein State ohne Name kann nicht hinzugefügt werden!</German>
+            <Ukrainian>Введи назву стану!</Ukrainian>
         </Translation>
         <Translation Key="ErrorNoFigureToMove">
-            <English>No figure to move are left</English>
+            <English>No pieces left to move</English>
             <German>Keine bewegbare Figur ist übrig!</German>
+            <Ukrainian>Не залишилося фігур для ходу.</Ukrainian>
         </Translation>
         <Translation Key="ColorBlack">
             <English>black</English>
             <German>schwarz</German>
+            <Ukrainian>чорний</Ukrainian>
         </Translation>
         <Translation Key="ColorWhite">
             <English>white</English>
             <German>weiß</German>
+            <Ukrainian>білий</Ukrainian>
         </Translation>
         <Translation Key="ErrorPawnToQueen">
-            <English>The opponents pawn has reached the last row!</English>
+            <English>The opponent’s pawn has reached the last row!</English>
             <German>Ein gegnerischer Bauer hat die Grundlinie erreicht!</German>
+            <Ukrainian>Пішак суперника досяг останньої горизонталі!</Ukrainian>
         </Translation>
         <Translation Key="Rule">
             <English>Rule</English>
             <German>Regel</German>
+            <Ukrainian>Правило</Ukrainian>
         </Translation>
         <Translation Key="IsExecuted">
             <English>is executed</English>
             <German>wird ausgeführt</German>
+            <Ukrainian>виконується</Ukrainian>
         </Translation>
         <Translation Key="DeleteRuleset">
-            <English></English>
-            <German></German>
+            <English>Delete rule set</English>
+            <German>Regelsatz löschen</German>
+            <Ukrainian>Видалити набір правил</Ukrainian>
         </Translation>
     </Translations>
 </LanguageManager>

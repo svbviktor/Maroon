@@ -5,416 +5,497 @@
 		<Translation Key="generalCtrl">
 			<English>General Controls</English>
 			<German>Allgemeine Einstellungen</German>
+			<Ukrainian>Загальне керування</Ukrainian>
 		</Translation>
 		
 		<!-- Add LS -->
 		<Translation Key="Add Light Source">
 			<English>Add Light Source</English>
 			<German>Lichtquelle Hinzufügen</German>
+			<Ukrainian>Додати джерело світла</Ukrainian>
 		</Translation>
 		
 		<Translation Key="Laser Pointer">
 			<English>Laser Pointer</English>
 			<German>Laser Pointer</German>
+			<Ukrainian>Лазерна указка</Ukrainian>
 		</Translation>
 
 		<Translation Key="Parallel Source">
 			<English>Parallel Source</English>
 			<German>Parallelquelle</German>
+			<Ukrainian>Паралельне джерело</Ukrainian>
 		</Translation>
 
 		<Translation Key="Point Source">
 			<English>Point Source</English>
 			<German>Punktquelle</German>
+			<Ukrainian>Точкове джерело</Ukrainian>
 		</Translation>
 
 		<!-- Add OC -->
 		<Translation Key="Add Optical Component">
 			<English>Add Optical Component</English>
 			<German>Optisches Element Hinzufügen</German>
+			<Ukrainian>Додати оптичний елемент</Ukrainian>
 		</Translation>
 
 		<Translation Key="Lens">
 			<English>Lens</English>
 			<German>Linse</German>
+			<Ukrainian>Лінза</Ukrainian>
 		</Translation>
 
 		<Translation Key="Mirror">
 			<English>Mirror</English>
 			<German>Spiegel</German>
+			<Ukrainian>Дзеркало</Ukrainian>
 		</Translation>
 
 		<Translation Key="Eye">
 			<English>Eye</English>
 			<German>Auge</German>
+			<Ukrainian>Око</Ukrainian>
 		</Translation>
 
 		<Translation Key="Aperture">
 			<English>Aperture</English>
 			<German>Blende</German>
+			<Ukrainian>Апертура</Ukrainian>
 		</Translation>
 
 		<!-- Other general controls -->
 		<Translation Key="rmC">
 			<English>Remove from Table</English>
 			<German>Vom Tisch Entfernen</German>
+			<Ukrainian>Прибрати зі столу</Ukrainian>
 		</Translation>
 		
 
 		<Translation Key="rmT">
 			<English>Clear Table</English>
 			<German>Tisch Leeren</German>
+			<Ukrainian>Очистити стіл</Ukrainian>
 		</Translation>
 
 		<Translation Key="topView">
 			<English>Top View</English>
 			<German>Ansicht von Oben</German>
+			<Ukrainian>Вид зверху</Ukrainian>
 		</Translation>
 
 		<Translation Key="resetView">
 			<English>Reset View</English>
 			<German>Ansicht Zurücksetzen</German>
+			<Ukrainian>Скинути вид</Ukrainian>
 		</Translation>
 
 		<Translation Key="rayThickness">
 			<English>Ray Thickness [mm]</English>
 			<German>Strahlstärke [mm]</German>
+			<Ukrainian>Товщина променя [мм]</Ukrainian>
 		</Translation>
 
 		<Translation Key="moveSens">
 			<English>Move Sensitivity</English>
 			<German>Bewegungs Empfindlichkeit</German>
+			<Ukrainian>Чутливість руху</Ukrainian>
 		</Translation>
 		
 		<!-- Presets -->
 		<Translation Key="Table Presets">
 			<English>Table Presets</English>
 			<German>Tisch Voreinstellungen</German>
+			<Ukrainian>Пре-сети столу</Ukrainian>
 		</Translation>
 
 		<Translation Key="Lens and Mirror">
 			<English>Lens and Mirror</English>
 			<German>Linse und Spiegel</German>
+			<Ukrainian>Лінза та дзеркало</Ukrainian>
 		</Translation>
 
 		<Translation Key="Focal Length">
 			<English>Focal Length</English>
 			<German>Brennweite</German>
+			<Ukrainian>Фокусна відстань</Ukrainian>
 		</Translation>
 
 		<Translation Key="Standard Eye">
 			<English>Standard Eye</English>
 			<German>Standard Auge</German>
+			<Ukrainian>Стандартне око</Ukrainian>
 		</Translation>
 
 		<Translation Key="Nearsighted Eye">
 			<English>Nearsighted Eye</English>
 			<German>Kurzsichtiges Auge</German>
+			<Ukrainian>Короткозоре око</Ukrainian>
 		</Translation>
 
 		<Translation Key="Farsighted Eye">
 			<English>Farsighted Eye</English>
 			<German>Weitsichtiges Auge</German>
+			<Ukrainian>Далекозоре око</Ukrainian>
 		</Translation>
 
 		<Translation Key="Underwater Vision">
 			<English>Underwater Vision</English>
 			<German>Unterwasser-Sicht</German>
+			<Ukrainian>Підводний зір</Ukrainian>
 		</Translation>
 
 		<Translation Key="Magnifying Glass">
 			<English>Magnifying Glass</English>
 			<German>Lupe</German>
+			<Ukrainian>Збільшувальне скло</Ukrainian>
 		</Translation>
 
 		<Translation Key="Keplerian Telescope">
 			<English>Keplerian Telescope</English>
 			<German>Kepler'sches Teleskop</German>
+			<Ukrainian>Телескоп Кеплера</Ukrainian>
 		</Translation>
 
 		<Translation Key="Galilean Telescope">
 			<English>Galilean Telescope</English>
 			<German>Galileisches Teleskop</German>
+			<Ukrainian>Телескоп Галілея</Ukrainian>
 		</Translation>
 
 		<Translation Key="Newtonian Telescope">
 			<English>Newtonian Telescope</English>
 			<German>Newton'sches Teleskop</German>
+			<Ukrainian>Телескоп Ньютона</Ukrainian>
 		</Translation>
 
 		<Translation Key="Microscope">
 			<English>Microscope</English>
 			<German>Mikroskop</German>
+			<Ukrainian>Мікроскоп</Ukrainian>
 		</Translation>
 
 		<Translation Key="Light Emitting Diode">
 			<English>Light Emitting Diode</English>
 			<German>Lichtemittierende Diode</German>
+			<Ukrainian>Світлодіод</Ukrainian>
 		</Translation>
 
 		<Translation Key="Optical Fiber">
 			<English>Optical Fiber</English>
 			<German>Lichtwellenleiter</German>
+			<Ukrainian>Оптоволокно</Ukrainian>
 		</Translation>
 
 		<!-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ Light Source ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ -->
 		<Translation Key="lpCtrl">
 			<English>Laser Pointer</English>
 			<German>Laser Pointer</German>
+			<Ukrainian>Лазерна указка</Ukrainian>
 		</Translation>
 
 		<Translation Key="parallelCtrl">
 			<English>Parallel Source</English>
 			<German>Parallelquelle</German>
+			<Ukrainian>Паралельне джерело</Ukrainian>
 		</Translation>
 
 		<Translation Key="pointCtrl">
 			<English>Point Source</English>
 			<German>Punkt Quelle</German>
+			<Ukrainian>Точкове джерело</Ukrainian>
 		</Translation>
 
 		<Translation Key="intensity">
 			<English>Intensity</English>
 			<German>Intensität</German>
+			<Ukrainian>Інтенсивність</Ukrainian>
 		</Translation>
 
 		<Translation Key="nrRays">
 			<English>Number of Rays</English>
 			<German>Anzahl der Strahlen</German>
+			<Ukrainian>Кількість променів</Ukrainian>
 		</Translation>
 
 		<Translation Key="distanceRays">
 			<English>Distance between Rays</English>
 			<German>Abstand zwischen den Strahlen</German>
+			<Ukrainian>Відстань між променями</Ukrainian>
 		</Translation>
 
 		<Translation Key="distributionRays">
 			<English>Ray Distribution Angle</English>
 			<German>Strahlenverteilungswinkel</German>
+			<Ukrainian>Кут розподілу променів</Ukrainian>
 		</Translation>
 		
 		<Translation Key="wlText">
 			<English>Wavelength(s) [nm]</English>
 			<German>Wellenlänge(n) [nm]</German>
+			<Ukrainian>Довжина(и) хвилі [нм]</Ukrainian>
 		</Translation>
 		
 		<Translation Key="Wavelength Selection">
 			<English>Wavelength Selection</English>
 			<German>Wellenlängen Auswahl</German>
+			<Ukrainian>Вибір довжини хвилі</Ukrainian>
 		</Translation>
 
 		<Translation Key="Red">
 			<English>Red</English>
 			<German>Rot</German>
+			<Ukrainian>Червоний</Ukrainian>
 		</Translation>
 
 		<Translation Key="Green">
 			<English>Green</English>
 			<German>Grün</German>
+			<Ukrainian>Зелений</Ukrainian>
 		</Translation>
 
 		<Translation Key="Blue">
 			<English>Blue</English>
 			<German>Blau</German>
+			<Ukrainian>Синій</Ukrainian>
 		</Translation>
 
 		<Translation Key="Violet">
 			<English>Violet</English>
 			<German>Violett</German>
+			<Ukrainian>Фіолетовий</Ukrainian>
 		</Translation>
 
 		<Translation Key="Red, Green, Blue">
 			<English>Red, Green, Blue</English>
 			<German>Rot, Grün, Blau</German>
+			<Ukrainian>Червоний, зелений, синій</Ukrainian>
 		</Translation>
 
 		<Translation Key="Rainbow">
 			<English>Rainbow</English>
 			<German>Regenbogen</German>
+			<Ukrainian>Веселка</Ukrainian>
 		</Translation>
 
 		<Translation Key="HeNe Laser">
 			<English>HeNe Laser</English>
 			<German>HeNe Laser</German>
+			<Ukrainian>HeNe-лазер</Ukrainian>
 		</Translation>
 
 		<Translation Key="Ruby Laser">
 			<English>Ruby Laser</English>
 			<German>Rubin Laser</German>
+			<Ukrainian>Рубіновий лазер</Ukrainian>
 		</Translation>
 
 		<Translation Key="Mercury Lamp">
 			<English>Mercury Lamp</English>
 			<German>Quecksilber Lampe</German>
+			<Ukrainian>Ртутна лампа</Ukrainian>
 		</Translation>
 
 		<Translation Key="Sodium Lamp">
 			<English>Sodium Lamp</English>
 			<German>Natrium Lampe</German>
+			<Ukrainian>Натрієва лампа</Ukrainian>
 		</Translation>
 
 		<!-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ Lens ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ -->
 		<Translation Key="lens_ctrl">
 			<English>Lens</English>
 			<German>Linse</German>
+			<Ukrainian>Лінза</Ukrainian>
 		</Translation>
 
 		<Translation Key="lens_r1">
 			<English>Radius Left (R1)</English>
 			<German>Radius Links (R1)</German>
+			<Ukrainian>Радіус лівий (R1)</Ukrainian>
 		</Translation>
 
 		<Translation Key="lens_r2">
 			<English>Radius Right (R2)</English>
 			<German>Radius Rechts (R2)</German>
+			<Ukrainian>Радіус правий (R2)</Ukrainian>
 		</Translation>
 
 		<Translation Key="lens_rc">
 			<English>Radius of the Cylindrial Surface (Rc)</English>
 			<German>Radius der Zylindrischen Oberfläche (Rc)</German>
+			<Ukrainian>Радіус циліндричної поверхні (Rc)</Ukrainian>
 		</Translation>
 
 		<Translation Key="lens_d1">
 			<English>Thickness Left (d1)</English>
 			<German>Stärke Links (d1)</German>
+			<Ukrainian>Товщина ліва (d1)</Ukrainian>
 		</Translation>
 
 		<Translation Key="lens_d2">
 			<English>Thickness Right (d2)</English>
 			<German>Stärke Rechts (d2)</German>
+			<Ukrainian>Товщина права (d2)</Ukrainian>
 		</Translation>
 
 		<Translation Key="lens_A">
 			<English>Refractive Index (A)</English>
 			<German>Brechungsindex (A)</German>
+			<Ukrainian>Показник заломлення (A)</Ukrainian>
 		</Translation>
 
 		<Translation Key="lens_B">
 			<English>Abbe Number (B)</English>
 			<German>Abbe Nummer (B)</German>
+			<Ukrainian>Число Аббе (B)</Ukrainian>
 		</Translation>
 
 		<Translation Key="lens_type">
 			<English>Lens Type</English>
 			<German>Linsen Typ</German>
+			<Ukrainian>Тип лінзи</Ukrainian>
 		</Translation>
 		
 		<Translation Key="Custom">
 			<English>Custom</English>
 			<German>Benutzerdefiniert</German>
+			<Ukrainian>Власний</Ukrainian>
 		</Translation>
 
 		<Translation Key="Biconvex">
 			<English>Biconvex</English>
 			<German>Bikonvex</German>
+			<Ukrainian>Двоопукла</Ukrainian>
 		</Translation>
 
 		<Translation Key="Planoconvex">
 			<English>Planoconvex</English>
 			<German>Plankonvex</German>
+			<Ukrainian>Плоскоопукла</Ukrainian>
 		</Translation>
 
 		<Translation Key="Positive Meniscus">
 			<English>Positive Meniscus</English>
 			<German>Positiver Meniskus</German>
+			<Ukrainian>Позитивний меніск</Ukrainian>
 		</Translation>
 
 		<Translation Key="Negative Meniscus">
 			<English>Negative Meniscus</English>
 			<German>Negativer Meniskus</German>
+			<Ukrainian>Негативний меніск</Ukrainian>
 		</Translation>
 
 		<Translation Key="Planoconcave">
 			<English>Planoconcave</English>
 			<German>Plankonkav</German>
+			<Ukrainian>Плосковвігнута</Ukrainian>
 		</Translation>
 
 		<Translation Key="Biconcave">
 			<English>Biconcave</English>
 			<German>Bikonkav</German>
+			<Ukrainian>Двоввігнута</Ukrainian>
 		</Translation>
 
 		<Translation Key="Ball">
 			<English>Ball</English>
 			<German>Kugel</German>
+			<Ukrainian>Куля</Ukrainian>
 		</Translation>
 		
 		<Translation Key="lens_cauchy">
 			<English>Cauchy Model</English>
 			<German>Cauchy Modell</German>
+			<Ukrainian>Модель Коші</Ukrainian>
 		</Translation>
 
 		<Translation Key="Dense Flint Glass SF10">
 			<English>Dense Flint Glass SF10</English>
 			<German>Dichtes Feuersteinglas SF10</German>
+			<Ukrainian>Тяжке флінтове скло SF10</Ukrainian>
 		</Translation>
 		
 		<Translation Key="Fused Silica">
 			<English>Fused Silica</English>
 			<German>Quarzglas</German>
+			<Ukrainian>Плавлений кварц</Ukrainian>
 		</Translation>
 		
 		<Translation Key="Borosilicate Glass BK7">
 			<English>Borosilicate Glass BK7</English>
 			<German>Borosilikatglas BK7</German>
+			<Ukrainian>Боросилікатне скло BK7</Ukrainian>
 		</Translation>
 		
 		<Translation Key="Hard Crown Glass K5">
 			<English>Hard Crown Glass K5</English>
 			<German>Hartes Kronglas K5</German>
+			<Ukrainian>Тверде кронове скло K5</Ukrainian>
 		</Translation>
 		
 		<Translation Key="Barium Crown Glass BaK4 ">
 			<English>Barium Crown Glass BaK4</English>
 			<German>Barium-Kronglas BaK4</German>
+			<Ukrainian>Барієве кронове скло BaK4</Ukrainian>
 		</Translation>
 		
 		<Translation Key="Barium Flint Glass BaF10">
 			<English>Barium Flint Glass BaF10</English>
 			<German>Barium-Flintglas BaF10</German>
+			<Ukrainian>Барієве флінтове скло BaF10</Ukrainian>
 		</Translation>
 
 		<!-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ Mirror ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ -->
 		<Translation Key="mirror_ctrl">
 			<English>Spherical Mirror</English>
 			<German>Sphärischer Spiegel</German>
+			<Ukrainian>Сферичне дзеркало</Ukrainian>
 		</Translation>
 
 		<Translation Key="mirror_r">
 			<English>Radius (R)</English>
 			<German>Radius (R)</German>
+			<Ukrainian>Радіус (R)</Ukrainian>
 		</Translation>
 
 		<Translation Key="mirror_Rc">
 			<English>Extend Distance (Rc)</English>
 			<German>Ausweitungs Distanz (Rc)</German>
+			<Ukrainian>Відстань продовження (Rc)</Ukrainian>
 		</Translation>
 
 		<!-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ Eye ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ -->
 		<Translation Key="eye_ctrl">
 			<English>Eye</English>
 			<German>Auge</German>
+			<Ukrainian>Око</Ukrainian>
 		</Translation>
 
 		<Translation Key="eye_f">
 			<English>Focal Length (f)</English>
 			<German>Brennweite (f)</German>
+			<Ukrainian>Фокусна відстань (f)</Ukrainian>
 		</Translation>
 
 		<!-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ Aperture ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ -->
 		<Translation Key="aperture_ctrl">
 			<English>Aperture</English>
 			<German>Blende</German>
+			<Ukrainian>Апертура</Ukrainian>
 		</Translation>
 
 		<Translation Key="aperture_rin">
 			<English>Inner Radius (Rin)</English>
 			<German>Innerer Radius (Rin)</German>
+			<Ukrainian>Внутрішній радіус (Rin)</Ukrainian>
 		</Translation>
 
 		<Translation Key="aperture_rout">
 			<English>Outer Radius (Rout)</English>
 			<German>Äußerer Radius (Rout)</German>
+			<Ukrainian>Зовнішній радіус (Rout)</Ukrainian>
 		</Translation>
 
 	</Translations>

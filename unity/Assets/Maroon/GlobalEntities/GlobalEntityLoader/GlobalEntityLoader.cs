@@ -24,6 +24,10 @@ namespace Maroon.GlobalEntities
 
         // Prefabs
         [SerializeField] private List<GameObject> _globalEntities  = new List<GameObject>();
+#if UNITY_EDITOR || UNITY_WEBGL
+        // The receiver assembly is only available in the editor and WebGL builds.
+        [SerializeField] private GameObject _webGlReceiver;
+#endif
 
 
 
@@ -55,6 +59,9 @@ namespace Maroon.GlobalEntities
 
             // ---------------------------------------------------------------------------------------------------------
             // Create instances
+#if UNITY_EDITOR || UNITY_WEBGL
+            if (_webGlReceiver) _globalEntities.Add(_webGlReceiver);
+#endif
             foreach (var globalEntityPrefab in _globalEntities)
             {
                 var globalEntity = globalEntityPrefab.GetComponent<GlobalEntity>();

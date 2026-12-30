@@ -537,6 +537,7 @@ GameObject:
   - component: {fileID: 7382229168267454354}
   - component: {fileID: 478387495817545826}
   - component: {fileID: 7388298609439051876}
+  - component: {fileID: 78564900000201}
   m_Layer: 0
   m_Name: Content
   m_TagString: Untagged
@@ -696,6 +697,20 @@ MonoBehaviour:
   m_hasFontAssetChanged: 0
   m_baseMaterial: {fileID: 0}
   m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
+--- !u!114 &78564900000201
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8421201098098795885}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e40813caf04046245adca9d9f261bd42, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  key: Menu Credits Body
+  suffix: 
 --- !u!1001 &434283335395837689
 PrefabInstance:
   m_ObjectHideFlags: 0

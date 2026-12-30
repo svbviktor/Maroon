@@ -12,6 +12,7 @@ GameObject:
   - component: {fileID: 6428964382335253124}
   - component: {fileID: 2986484220946286285}
   - component: {fileID: 8603478538032845566}
+  - component: {fileID: 78564900000601}
   m_Layer: 0
   m_Name: RawImage
   m_TagString: Untagged
@@ -19,6 +20,19 @@ GameObject:
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
+--- !u!114 &78564900000601
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2420711017749542076}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e11a894c812e4f00a9eca7f702ba6c8c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  player: {fileID: 2871893457073331865}
 --- !u!224 &6528876037822984987
 RectTransform:
   m_ObjectHideFlags: 0

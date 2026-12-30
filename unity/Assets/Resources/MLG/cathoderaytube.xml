@@ -1,195 +1,241 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <LanguageManager>
 	<Translations>
-		<Translation Key="Voltage">
+		<Translation Key="CRT_PowerSupplies">
 			<English>Power Supplies</English>
 			<German>Netzteile</German>
+			<Ukrainian>Джерела живлення</Ukrainian>
 		</Translation>
 		<Translation Key="AccelerationVoltage">
 			<English>Power (in V): Anode</English>
 			<German>Strom (in V): Anode</German>
+			<Ukrainian>Потужність (у В): анод</Ukrainian>
 		</Translation>
 		<Translation Key="VerticalVoltage">
 			<English>Power (in V): Vert. Deflection Plates</English>
 			<German>Strom (in V): Vert. Ablenkungs Platten</German>
+			<Ukrainian>Потужність (у В): верт. відхиляючі пластини</Ukrainian>
 		</Translation>
 		<Translation Key="HorizontalVoltage">
 			<English>Power (in V): Horiz. Deflection Plates</English>
 			<German>Strom (in V): Horiz. Ablenkungs Platten</German>
+			<Ukrainian>Потужність (у В): гориз. відхиляючі пластини</Ukrainian>
 		</Translation>
 		
 		<Translation Key="Control">
 			<English>Control</English>
 			<German>Steuerung</German>
+			<Ukrainian>Керування</Ukrainian>
 		</Translation>
 		<Translation Key="DeflectionPlateDistance">
 			<English>Deflection Plate Distance</English>
 			<German>Ablenkungs Platten Distanz</German>
+			<Ukrainian>Відстань між відхиляючими пластинами</Ukrainian>
 		</Translation>
 		<Translation Key="Vertical + Horizontal">
 			<English>Vertical + Horizontal</English>
 			<German>Vertikal + Horizontal</German>
+			<Ukrainian>Вертикально + горизонтально</Ukrainian>
 		</Translation>
 		<Translation Key="Vertical">
 			<English>Vertical</English>
 			<German>Vertikal</German>
+			<Ukrainian>Вертикально</Ukrainian>
 		</Translation>
 		<Translation Key="Horizontal">
 			<English>Horizontal</English>
 			<German>Horizontal</German>
+			<Ukrainian>Горизонтально</Ukrainian>
 		</Translation>
 		<Translation Key="Vertical - Horizontal">
 			<English>Vertical - Horizontal</English>
 			<German>Vertikal - Horizontal</German>
+			<Ukrainian>Вертикально - горизонтально</Ukrainian>
 		</Translation>
 		<Translation Key="Horizontal - Vertical">
 			<English>Horizontal - Vertical</English>
 			<German>Horizontal - Vertikal</German>
+			<Ukrainian>Горизонтально - вертикально</Ukrainian>
 		</Translation>
 		<Translation Key="DeflectionPlateOrder">
 			<English>Deflectio Plate Order</English>
 			<German>Ablenkungs Platten Reihenfolge</German>
+			<Ukrainian>Порядок відхиляючих пластин</Ukrainian>
 		</Translation>
 		<Translation Key="ClearScreen">
 			<English>Clear Screen</English>
 			<German>Lösche Pixel</German>
+			<Ukrainian>Очистити екран</Ukrainian>
 		</Translation>
 		
 		<Translation Key="Camera">
 			<English>Camera</English>
 			<German>Kamera</German>
+			<Ukrainian>Камера</Ukrainian>
 		</Translation>
 		<Translation Key="ShowCRTTube">
 			<English>Show CRT Tube</English>
 			<German>Zeige Röhre</German>
+			<Ukrainian>Показати трубку</Ukrainian>
 		</Translation>
 		<Translation Key="ShowFurniture">
 			<English>Show Furniture</English>
 			<German>Zeige Möbel</German>
+			<Ukrainian>Показати меблі</Ukrainian>
 		</Translation>
 		<Translation Key="ShowPartInfo">
 			<English>Show Part Info</English>
 			<German>Zeige Bauteil Info</German>
+			<Ukrainian>Показати інформацію про деталі</Ukrainian>
 		</Translation>
 		<Translation Key="ShowScreen">
 			<English>Show Screen</English>
 			<German>Zeige Bildschirm</German>
+			<Ukrainian>Показати екран</Ukrainian>
 		</Translation>
 		<Translation Key="ShowMain">
 			<English>Show Main</English>
 			<German>Zeige Hauptkamera</German>
+			<Ukrainian>Показати головну</Ukrainian>
 		</Translation>
 		<Translation Key="Show2DView">
 			<English>Show 2D View</English>
 			<German>Zeige 2D Ansicht</German>
+			<Ukrainian>Показати 2D-вид</Ukrainian>
 		</Translation>
 		<Translation Key="ResetCamera">
 			<English>Reset Camera</English>
 			<German>Kamera zurücksetzen</German>
+			<Ukrainian>Скинути камеру</Ukrainian>
 		</Translation>
 
 		<Translation Key="Information">
 			<English>Information</English>
 			<German>Information</German>
+			<Ukrainian>Інформація</Ukrainian>
 		</Translation>
 		<Translation Key="ForceValues">
 			<English>Force Informations</English>
 			<German>Kraft Informationen</German>
+			<Ukrainian>Інформація про сили</Ukrainian>
 		</Translation>
 		<Translation Key="ElectricFieldValues">
 			<English>Electric Field Informations</English>
 			<German>Elektrisches Feld Informationen</German>
+			<Ukrainian>Інформація про електричне поле</Ukrainian>
 		</Translation>
 		<Translation Key="FxValue">
 			<English>Fx</English>
 			<German>Fx</German>
+			<Ukrainian>Fx</Ukrainian>
 		</Translation>
 		<Translation Key="FyValue">
 			<English>Fy</English>
 			<German>Fy</German>
+			<Ukrainian>Fy</Ukrainian>
 		</Translation>
 		<Translation Key="FzValue">
 			<English>Fz</English>
 			<German>Fz</German>
+			<Ukrainian>Fz</Ukrainian>
 		</Translation>
 		<Translation Key="ExValue">
 			<English>Ex</English>
 			<German>Ex</German>
+			<Ukrainian>Ex</Ukrainian>
 		</Translation>
 		<Translation Key="EyValue">
 			<English>Ey</English>
 			<German>Ey</German>
+			<Ukrainian>Ey</Ukrainian>
 		</Translation>
 		<Translation Key="EzValue">
 			<English>Ez</English>
 			<German>Ez</German>
+			<Ukrainian>Ez</Ukrainian>
 		</Translation>
 		<Translation Key="ShowFormulas">
 			<English>Show Formulas</English>
 			<German>Zeige Formeln</German>
+			<Ukrainian>Показати формули</Ukrainian>
 		</Translation>
 
 		<Translation Key="Formulas">
 			<English>Formulas</English>
 			<German>Formeln</German>
+			<Ukrainian>Формули</Ukrainian>
 		</Translation>
 		<Translation Key="ElectricField">
 			<English>Electric Field</English>
 			<German>Elektrisches Feld</German>
+			<Ukrainian>Електричне поле</Ukrainian>
 		</Translation>
 		<Translation Key="Force">
 			<English>Force</English>
 			<German>Kraft</German>
+			<Ukrainian>Сила</Ukrainian>
 		</Translation>
 		<Translation Key="ShowInformation">
 			<English>Show Information</English>
 			<German>Zeige Information</German>
+			<Ukrainian>Показати інформацію</Ukrainian>
 		</Translation>
 
 		<Translation Key="Plot">
 			<English>Plot</English>
 			<German>Plot</German>
+			<Ukrainian>Графік</Ukrainian>
 		</Translation>
 		<Translation Key="XAxis">
 			<English>x-Axis</English>
 			<German>x-Achse</German>
+			<Ukrainian>вісь x</Ukrainian>
 		</Translation>
 		<Translation Key="YAxis">
 			<English>y-Axis</English>
 			<German>y-Achse</German>
+			<Ukrainian>вісь y</Ukrainian>
 		</Translation>
 		<Translation Key="Submit">
 			<English>Submit</English>
 			<German>Anzeigen</German>
+			<Ukrainian>Показати</Ukrainian>
 		</Translation>
 
 		<Translation Key="CathodeCylinder">
 			<English>Cathode</English>
 			<German>Kathode</German>
+			<Ukrainian>Катод</Ukrainian>
 		</Translation>
 		<Translation Key="Anode">
 			<English>Anode</English>
 			<German>Anode</German>
+			<Ukrainian>Анод</Ukrainian>
 		</Translation>
 		<Translation Key="VerticalDeflectionPlate1">
 			<English>Vertical Deflection Plates</English>
 			<German>Vertikale Ablenkungs Platten</German>
+			<Ukrainian>Вертикальні відхиляючі пластини</Ukrainian>
 		</Translation>
 		<Translation Key="VerticalDeflectionPlate2">
 			<English>Vertical Deflection Plates</English>
 			<German>Vertikale Ablenkungs Platten</German>
+			<Ukrainian>Вертикальні відхиляючі пластини</Ukrainian>
 		</Translation>
 		<Translation Key="HorizontalDeflectionPlate1">
 			<English>Horizontal Deflection Plates</English>
 			<German>Horizontale Ablenkungs Platten</German>
+			<Ukrainian>Горизонтальні відхиляючі пластини</Ukrainian>
 		</Translation>
 		<Translation Key="HorizontalDeflectionPlate2">
 			<English>Horizontal Deflection Plates</English>
 			<German>Horizontale Ablenkungs Platten</German>
+			<Ukrainian>Горизонтальні відхиляючі пластини</Ukrainian>
 		</Translation>
 		<Translation Key="Screen">
 			<English>Screen</English>
 			<German>Bildschirm</German>
+			<Ukrainian>Екран</Ukrainian>
 		</Translation>
 		
 	</Translations>

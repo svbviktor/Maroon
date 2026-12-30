@@ -2366,7 +2366,7 @@ PrefabInstance:
     - target: {fileID: 2353017652562495998, guid: 8dec41cb1bd0f0a4e8beabcdd339d90f,
         type: 3}
       propertyPath: m_Options.m_Options.Array.data[0].m_Text
-      value: Verical - Horizontal
+      value: Vertical - Horizontal
       objectReference: {fileID: 0}
     - target: {fileID: 2353017652562495998, guid: 8dec41cb1bd0f0a4e8beabcdd339d90f,
         type: 3}
@@ -5820,7 +5820,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e40813caf04046245adca9d9f261bd42, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  key: Voltage
+  key: CRT_PowerSupplies
   suffix: 
 --- !u!1 &938599302
 GameObject:

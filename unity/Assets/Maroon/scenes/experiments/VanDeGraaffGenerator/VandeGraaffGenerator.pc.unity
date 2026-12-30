@@ -1070,7 +1070,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e40813caf04046245adca9d9f261bd42, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  key: Visualization
+  key: FieldVisualization
   suffix: 
 --- !u!224 &752895154 stripped
 RectTransform:

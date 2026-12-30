@@ -38,7 +38,7 @@ public class SortingController : MonoBehaviour, IResetObject
         
         SimulationController.Instance.onStartRunning.AddListener(SortingStarted);
         
-        DisplayMessageByKey("EnterSortingExperiment");
+        DisplayMessageByKey("SortingWelcome");
         SetBattleOrder();
     }
 
@@ -67,9 +67,7 @@ public class SortingController : MonoBehaviour, IResetObject
         if (_dialogueManager == null)
             return;
         
-        var message = LanguageManager.Instance.GetString(key);
-
-        _dialogueManager.ShowMessage(message);
+        _dialogueManager.ShowLocalizedMessage(key);
     }
 
     #region DetailMode

@@ -48,6 +48,26 @@ namespace Maroon.Experiments.CoulombsLaw
             }
         }
             
+        private GEAR.Localization.LanguageManager language;
+
+        private void Start()
+        {
+            language = GEAR.Localization.LanguageManager.Instance;
+            if (!language) return;
+            language.OnLanguageChanged.AddListener(Translate);
+            Translate(language.CurrentLanguage);
+        }
+
+        private void Translate(SystemLanguage current)
+        {
+            if (nameLabel) nameLabel.text = language.GetString(valueName, current);
+        }
+
+        private void OnDestroy()
+        {
+            if (language) language.OnLanguageChanged.RemoveListener(Translate);
+        }
+
         private void Awake()
         {
             slider.minValue = minValue;

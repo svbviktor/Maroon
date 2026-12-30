@@ -5,61 +5,229 @@
         <Translation Key="variant_1">
             <English>Variant 1</English>
             <German>Variante 1</German>
+            <Ukrainian>Варіант 1</Ukrainian>
         </Translation>
         
         <Translation Key="variant_2">
             <English>Variant 2</English>
             <German>Variante 2</German>
+            <Ukrainian>Варіант 2</Ukrainian>
         </Translation>
         
         <Translation Key="variant_3">
             <English>Variant 3</English>
             <German>Variante 3</German>
+            <Ukrainian>Варіант 3</Ukrainian>
         </Translation>
 
         <Translation Key="interactive_mode">
             <English>Interactive Mode</English>
             <German>Interaktiver Modus</German>
+            <Ukrainian>Інтерактивний режим</Ukrainian>
         </Translation>
         
         <Translation Key="step_wise_mode">
             <English>Step Wise Mode</English>
             <German>Schrittweiser Modus</German>
+            <Ukrainian>Покроковий режим</Ukrainian>
         </Translation>
         
         <Translation Key="variant_active">
             <English>active</English>
             <German>aktiv</German>
+            <Ukrainian>активний</Ukrainian>
         </Translation>
 
         <Translation Key="variant_inactive">
             <English>inactive</English>
             <German>inaktiv</German>
+            <Ukrainian>неактивний</Ukrainian>
         </Translation>
         
         <Translation Key="temperature">
             <English>Temperature</English>
             <German>Temperatur</German>
+            <Ukrainian>Температура</Ukrainian>
         </Translation>
         
         <Translation Key="partial_pressure">
             <English>Partial Pressure</English>
             <German>Partial Druck</German>
+            <Ukrainian>Парціальний тиск</Ukrainian>
         </Translation>
         
         <Translation Key="add_O2">
             <English>Add O2</English>
             <German>O2 hinzufügen</German>
+            <Ukrainian>Додати O2</Ukrainian>
         </Translation>
         
         <Translation Key="add_C0">
             <English>Add CO</English>
             <German>CO hinzufügen</German>
+            <Ukrainian>Додати CO</Ukrainian>
+        </Translation>
+        
+        <Translation Key="add_CO">
+            <English>Add CO</English>
+            <German>CO hinzufügen</German>
+            <Ukrainian>Додати CO</Ukrainian>
         </Translation>
         
         <Translation Key="next_step">
             <English>Next Step</English>
             <German>Nächster Schritt</German>
+            <Ukrainian>Наступний крок</Ukrainian>
+        </Translation>
+
+        <Translation Key="catalyst_enabled">
+            <English>enabled</English>
+            <German>aktiviert</German>
+            <Ukrainian>увімкнено</Ukrainian>
+        </Translation>
+
+        <Translation Key="catalyst_disabled">
+            <English>disabled</English>
+            <German>deaktiviert</German>
+            <Ukrainian>вимкнено</Ukrainian>
+        </Translation>
+
+        <Translation Key="Init">
+            <English>Init</English>
+            <German>Initialisierung</German>
+            <Ukrainian>Ініціалізація</Ukrainian>
+        </Translation>
+
+        <Translation Key="CODesorb">
+            <English>CO Desorption</English>
+            <German>CO-Desorption</German>
+            <Ukrainian>Десорбція CO</Ukrainian>
+        </Translation>
+
+        <Translation Key="O2Desorb">
+            <English>O2 Desorption</English>
+            <German>O2-Desorption</German>
+            <Ukrainian>Десорбція O2</Ukrainian>
+        </Translation>
+
+        <Translation Key="COAdsorb">
+            <English>CO Adsorption</English>
+            <German>CO-Adsorption</German>
+            <Ukrainian>Адсорбція CO</Ukrainian>
+        </Translation>
+
+        <Translation Key="O2Adsorb_O2Dissociate">
+            <English>O2 Adsorption / O2 Dissociation</English>
+            <German>O2-Adsorption / O2-Dissoziation</German>
+            <Ukrainian>Адсорбція O2 / Дисоціація O2</Ukrainian>
+        </Translation>
+
+        <Translation Key="OFillSurface">
+            <English>O Fill Surface</English>
+            <German>O füllt Oberfläche</German>
+            <Ukrainian>O заповнює поверхню</Ukrainian>
+        </Translation>
+
+        <Translation Key="OReactCO_CO2Desorb">
+            <English>O + CO React / CO2 Desorption</English>
+            <German>O + CO reagieren / CO2-Desorption</German>
+            <Ukrainian>Реакція O + CO / Десорбція CO2</Ukrainian>
+        </Translation>
+
+        <Translation Key="simulation_parameters">
+            <English>Simulation Parameters</English>
+            <German>Simulationsparameter</German>
+            <Ukrainian>Параметри симуляції</Ukrainian>
+        </Translation>
+
+        <Translation Key="interaction">
+            <English>Interaction</English>
+            <German>Interaktion</German>
+            <Ukrainian>Взаємодія</Ukrainian>
+        </Translation>
+
+        <Translation Key="options">
+            <English>Options</English>
+            <German>Optionen</German>
+            <Ukrainian>Опції</Ukrainian>
+        </Translation>
+
+        <Translation Key="turn_over_frequency">
+            <English>Turn over Frequency</English>
+            <German>Wechselfrequenz</German>
+            <Ukrainian>Частота оборотів</Ukrainian>
+        </Translation>
+
+        <Translation Key="variation">
+            <English>Variation</English>
+            <German>Variation</German>
+            <Ukrainian>Варіація</Ukrainian>
+        </Translation>
+
+        <Translation Key="enable_step_wise_simulation">
+            <English>Enable Step Wise Simulation</English>
+            <German>Schrittweise Simulation aktivieren</German>
+            <Ukrainian>Увімкнути покрокову симуляцію</Ukrainian>
+        </Translation>
+
+        <Translation Key="enable_interactive_simulation">
+            <English>Enable Interactive Simulation</English>
+            <German>Interaktive Simulation aktivieren</German>
+            <Ukrainian>Увімкнути інтерактивну симуляцію</Ukrainian>
+        </Translation>
+
+        <Translation Key="temperature_celsius">
+            <English>Temperature (°C)</English>
+            <German>Temperatur (°C)</German>
+            <Ukrainian>Температура (°C)</Ukrainian>
+        </Translation>
+
+        <Translation Key="Simulation Parameters">
+            <English>Simulation Parameters</English>
+            <German>Simulationsparameter</German>
+            <Ukrainian>Параметри симуляції</Ukrainian>
+        </Translation>
+
+        <Translation Key="Interaction">
+            <English>Interaction</English>
+            <German>Interaktion</German>
+            <Ukrainian>Взаємодія</Ukrainian>
+        </Translation>
+
+        <Translation Key="Options">
+            <English>Options</English>
+            <German>Optionen</German>
+            <Ukrainian>Опції</Ukrainian>
+        </Translation>
+
+        <Translation Key="Turn over Frequency">
+            <English>Turn over Frequency</English>
+            <German>Wechselfrequenz</German>
+            <Ukrainian>Частота оборотів</Ukrainian>
+        </Translation>
+
+        <Translation Key="Variation">
+            <English>Variation</English>
+            <German>Variation</German>
+            <Ukrainian>Варіація</Ukrainian>
+        </Translation>
+
+        <Translation Key="Enable Step Wise Simulation">
+            <English>Enable Step Wise Simulation</English>
+            <German>Schrittweise Simulation aktivieren</German>
+            <Ukrainian>Увімкнути покрокову симуляцію</Ukrainian>
+        </Translation>
+
+        <Translation Key="Enable Interactive Simulation">
+            <English>Enable Interactive Simulation</English>
+            <German>Interaktive Simulation aktivieren</German>
+            <Ukrainian>Увімкнути інтерактивну симуляцію</Ukrainian>
+        </Translation>
+
+        <Translation Key="Temperature (°C)">
+            <English>Temperature (°C)</English>
+            <German>Temperatur (°C)</German>
+            <Ukrainian>Температура (°C)</Ukrainian>
         </Translation>
 
     </Translations>

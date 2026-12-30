@@ -4,76 +4,91 @@
         <Translation Key="ChangeWaveColor">
             <English>Change W-Color</English>
             <German>W-Farbe ändern</German>
+            <Ukrainian>Змінити колір хвилі</Ukrainian>
         </Translation>
         
         <Translation Key="WaveAmplitude">
             <English>Wave Amplitude</English>
             <German>Wellenamplitude</German>
+            <Ukrainian>Амплітуда хвилі</Ukrainian>
         </Translation>
         
         <Translation Key="WaveLength">
             <English>Wave Length</English>
             <German>Wellenlänge</German>
+            <Ukrainian>Довжина хвилі</Ukrainian>
         </Translation>
         
         <Translation Key="WaveFrequency">
             <English>Wave Frequency</English>
             <German>Wellenfrequenz</German>
+            <Ukrainian>Частота хвилі</Ukrainian>
         </Translation>
         
         <Translation Key="PropagationMode">
             <English>Propagation Mode</English>
             <German>Ausbreitungsmodus</German>
+            <Ukrainian>Режим поширення</Ukrainian>
         </Translation>
         
         <Translation Key="Rectilinear">
             <English>Rectilinear</English>
             <German>Geradlinig</German>
+            <Ukrainian>Прямолінійне</Ukrainian>
         </Translation> 
         
         <Translation Key="Circular">
             <English>Circular</English>
             <German>Kreisförmig</German>
+            <Ukrainian>Кругове</Ukrainian>
         </Translation>
       
         <Translation Key="WavePeakColor">
             <English>Wave Peak Color</English>
             <German>Wellenberg-Farbe</German>
+            <Ukrainian>Колір гребеня хвилі</Ukrainian>
         </Translation>
         
         <Translation Key="WaveTroughColor">
             <English>Wave Trough Color</English>
             <German>Wellental-Farbe</German>
+            <Ukrainian>Колір западини хвилі</Ukrainian>
         </Translation>
         
         <Translation Key="Parameters">
             <English>Parameters</English>
             <German>Parameter</German>
+            <Ukrainian>Параметри</Ukrainian>
         </Translation>
         
         <Translation Key="WaveVisualization">
             <English>Wave Visualization</English>
             <German>Wellenvisualisierung</German>
+            <Ukrainian>Візуалізація хвилі</Ukrainian>
         </Translation>
     
       <Translation Key="Phase">
             <English>Phase[rad]</English>
             <German>Phase[rad]</German>
+            <Ukrainian>Фаза [рад]</Ukrainian>
         </Translation>
 
       <Translation Key="PointSource">
         <English>Point Source</English>
         <German>Wellenquelle</German>
+          <Ukrainian>Точкове джерело</Ukrainian>
       </Translation>
 
-      <Translation Key="Button_Add">
+      <Translation Key="PointWave_AddSource">
         <English>Add Source</English>
         <German>Erstelle Quelle</German>
+          <Ukrainian>Додати джерело</Ukrainian>
       </Translation>
 
-      <Translation Key="Button_Delete">
+      <Translation Key="PointWave_DeleteSource">
         <English>Delete Source</English>
         <German>Entferne Quelle</German>
+          <Ukrainian>Видалити джерело</Ukrainian>
       </Translation>
     
     </Translations>

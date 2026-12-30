@@ -5,44 +5,176 @@
         <Translation Key="Physics">
             <English>Physics</English>
             <German>Physik</German>
+            <Ukrainian>Фізика</Ukrainian>
         </Translation>
 		<Translation Key="Chemistry">
 			<English>Chemistry</English>
 			<German>Chemie</German>
+			<Ukrainian>Хімія</Ukrainian>
 		</Translation>
 		<Translation Key="Physics VR">
 			<English>Physics VR</English>
 			<German>Physik VR</German>
+			<Ukrainian>Фізика VR</Ukrainian>
 		</Translation>
 		<Translation Key="Chemistry VR">
 			<English>Chemistry VR</English>
 			<German>Chemie VR</German>
+			<Ukrainian>Хімія VR</Ukrainian>
 		</Translation>
 		<Translation Key="Computer Science">
 			<English>Computer Science</English>
 			<German>Informatik</German>
+			<Ukrainian>Інформатика</Ukrainian>
 		</Translation>
 		<Translation Key="Internal">
 			<English>Internal</English>
 			<German>Intern</German>
+			<Ukrainian>Внутрішні</Ukrainian>
 		</Translation>
 		<Translation Key="Internal VR">
 			<English>Internal VR</English>
 			<German>Intern VR</German>
+			<Ukrainian>Внутрішні VR</Ukrainian>
 		</Translation>
 
 		<!-- Go to Lab -->
 		<Translation Key="Go to Physics Lab">
 			<English>Go to Physics Lab</English>
 			<German>Physiklabor</German>
+			<Ukrainian>Перейти до лабораторії фізики</Ukrainian>
 		</Translation>
 		<Translation Key="Go to Chemistry Lab">
 			<English>Go to Chemistry Lab</English>
 			<German>Chemielabor</German>
+			<Ukrainian>Перейти до лабораторії хімії</Ukrainian>
 		</Translation>
 		<Translation Key="Go to Computer Science Lab">
 			<English>Go to Computer Science Lab</English>
 			<German>Informatiklabor</German>
+			<Ukrainian>Перейти до лабораторії інформатики</Ukrainian>
 		</Translation>
+
+		<!-- Experiment Scene Names -->
+		<Translation Key="CoulombsLaw">
+			<English>Coulomb's Law</English>
+			<German>Coulombsches Gesetz</German>
+			<Ukrainian>Закон Кулона</Ukrainian>
+		</Translation>
+		<Translation Key="FallingCoil">
+			<English>Falling Coil</English>
+			<German>Fallende Spule</German>
+			<Ukrainian>Падаюча котушка</Ukrainian>
+		</Translation>
+		<Translation Key="FaradaysLaw">
+			<English>Faraday's Law</English>
+			<German>Faradaysches Gesetz</German>
+			<Ukrainian>Закон Фарадея</Ukrainian>
+		</Translation>
+		<Translation Key="HuygensPrinciple">
+			<English>Huygens' Principle</English>
+			<German>Huygenssches Prinzip</German>
+			<Ukrainian>Принцип Гюйгенса</Ukrainian>
+		</Translation>
+		<Translation Key="PointWaveExperiment">
+			<English>Point Wave</English>
+			<German>Punktwellen</German>
+			<Ukrainian>Точкові хвилі</Ukrainian>
+		</Translation>
+		<Translation Key="Pendulum">
+			<English>Pendulum</English>
+			<German>Pendel</German>
+			<Ukrainian>Маятник</Ukrainian>
+		</Translation>
+		<Translation Key="VandeGraaffBalloon">
+			<English>Van de Graaff Balloon</English>
+			<German>Van-de-Graaff Ballon</German>
+			<Ukrainian>Кулька Ван де Граафа</Ukrainian>
+		</Translation>
+		<Translation Key="VandeGraaffGenerator">
+			<English>Van de Graaff Generator</English>
+			<German>Van-de-Graaff Generator</German>
+			<Ukrainian>Генератор Ван де Граафа</Ukrainian>
+		</Translation>
+		<Translation Key="Optics">
+			<English>Optics</English>
+			<German>Optik</German>
+			<Ukrainian>Оптика</Ukrainian>
+		</Translation>
+		<Translation Key="3DMotionSimulation">
+			<English>3D Motion Simulation</English>
+			<German>3D-Bewegungssimulation</German>
+			<Ukrainian>3D симуляція руху</Ukrainian>
+		</Translation>
+		<Translation Key="CathodeRayTube">
+			<English>Cathode Ray Tube</English>
+			<German>Kathodenstrahlröhre</German>
+			<Ukrainian>Електронно-променева трубка</Ukrainian>
+		</Translation>
+		<Translation Key="Whiteboard">
+			<English>Whiteboard</English>
+			<German>Whiteboard</German>
+			<Ukrainian>Дошка</Ukrainian>
+		</Translation>
+		<Translation Key="FallingBallViscosimeter">
+			<English>Falling Ball Viscometer</English>
+			<German>Kugelfallviskosimeter</German>
+			<Ukrainian>Віскозиметр з кулькою</Ukrainian>
+		</Translation>
+		<Translation Key="PlanetarySystem">
+			<English>Planetary System</English>
+			<German>Planetensystem</German>
+			<Ukrainian>Планетарна система</Ukrainian>
+		</Translation>
+		<Translation Key="TitrationExperiment">
+			<English>Titration</English>
+			<German>Titration</German>
+			<Ukrainian>Титрування</Ukrainian>
+		</Translation>
+		<Translation Key="Catalyst">
+			<English>Catalyst</English>
+			<German>Katalysator</German>
+			<Ukrainian>Каталізатор</Ukrainian>
+		</Translation>
+		<Translation Key="Sorting">
+			<English>Sorting Algorithms</English>
+			<German>Sortieralgorithmen</German>
+			<Ukrainian>Алгоритми сортування</Ukrainian>
+		</Translation>
+		<Translation Key="StateMachine">
+			<English>State Machine</English>
+			<German>Zustandsmaschine</German>
+			<Ukrainian>Кінцевий автомат</Ukrainian>
+		</Translation>
+		<Translation Key="PathFinding">
+			<English>Pathfinding</English>
+			<German>Wegfindung</German>
+			<Ukrainian>Пошук шляху</Ukrainian>
+		</Translation>
+		<Translation Key="MinimumSpanningTree">
+			<English>Minimum Spanning Tree</English>
+			<German>Minimaler Spannbaum</German>
+			<Ukrainian>Мінімальне кістякове дерево</Ukrainian>
+		</Translation>
+		<Translation Key="PerlinNoise">
+			<English>Perlin Noise</English>
+			<German>Perlin-Rauschen</German>
+			<Ukrainian>Шум Перліна</Ukrainian>
+		</Translation>
+		<Translation Key="Laboratory">
+			<English>Laboratory</English>
+			<German>Labor</German>
+			<Ukrainian>Лабораторія</Ukrainian>
+		</Translation>
+	    <Translation Key="Physics VR Lab">
+	        <English>Physics VR Lab</English>
+	        <German>VR-Physiklabor</German>
+	        <Ukrainian>VR-лабораторія фізики</Ukrainian>
+	    </Translation>
+	    <Translation Key="Chemistry VR Lab">
+	        <English>Chemistry VR Lab</English>
+	        <German>VR-Chemielabor</German>
+	        <Ukrainian>VR-лабораторія хімії</Ukrainian>
+	    </Translation>
 	</Translations>
 </LanguageManager>

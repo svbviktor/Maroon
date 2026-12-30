@@ -5,207 +5,246 @@
         <Translation Key="Introduction1">
             <English>Hey there! My name is Helpi and I'm here to guide you through this laboratory. Note that you can always skip my hints by left-clicking with your mouse.</English>
             <German>Hallo. Mein Name ist Helpi und ich bin hier, um dich in diesem Labor zu unterstützen. Du kannst meine Tips jederzeit mit einem Linksklick überspringen.</German>
+            <Ukrainian>Привіт! Мене звати Хелпі, і я допомагатиму тобі орієнтуватися в цій лабораторії. Пам'ятай, що ти завжди можеш пропустити мої підказки, клацнувши лівою кнопкою миші.</Ukrainian>
         </Translation>
         
             <Translation Key="Introduction2">
             <English>ESCAPE opens the menu. Talk to me if you want to know more about what you can do here or find it out by yourself.</English>
             <German>Mit ESCAPE gelangst du ins Menü. Sprich mich an, wenn du erfahren willst, was du hier tun kannst oder versuche es selbst herauszufinden.</German>
+            <Ukrainian>Клавіша ESC відкриває меню. Поговори зі мною, якщо хочеш дізнатися більше про те, що тут можна робити, або розберися сам.</Ukrainian>
         </Translation>
         
         <Translation Key="HeadsetIntro">
             <English>Take the headset if you want to listen to music.</English>
             <German>Nimm das Headset, wenn du etwas Musik hören möchtest.</German>
+            <Ukrainian>Візьми гарнітуру, якщо хочеш послухати музику.</Ukrainian>
         </Translation>
         
         <Translation Key="HeadsetTaken">
             <English>I hope you like this song.</English>
             <German>Ich hoffe, dieses Lied gefällt dir.</German>
+            <Ukrainian>Сподіваюся, ця пісня тобі подобається.</Ukrainian>
         </Translation>
         
         <Translation Key="HeadsetOff">
             <English>Silence can be great too.</English>
             <German>Stille kann auch ganz schön sein.</German>
+            <Ukrainian>Тиша теж може бути чудовою.</Ukrainian>
         </Translation>
         
         <Translation Key="HeadsetAway">
             <English>Don't you like my self-created music?</English>
             <German>Magst du meine selbstkreierte Musik nicht?</German>
+            <Ukrainian>Тобі не подобається моя авторська музика?</Ukrainian>
         </Translation>
         
         <Translation Key="HelpiJump">
             <English>You won't learn anything about physics by jumping onto me.</English>
             <German>Du wirst nichts über Physik lernen, indem du auf mich springst.</German>
+            <Ukrainian>Стрибаючи на мене, ти не дізнаєшся нічого нового про фізику.</Ukrainian>
         </Translation>
         
         <Translation Key="HelpiJump2">
             <English>I only agreed to this job, because they said you wouldn't do that.</English>
             <German>Ich habe diesem Job nur zugestimmt, weil sie mir gesagt haben, du würdest das nicht machen.</German>
+            <Ukrainian>Я погодився на цю роботу лише тому, що мені пообіцяли, що ти так не робитимеш.</Ukrainian>
         </Translation>
         
         <Translation Key="HelpiFront">
             <English>There are a lot of different experiments to try out here. Try to look at one of them!</English>
             <German>Es gibt hier viele verschiedene Experimente zum Ausprobieren. Am besten siehst du dir mal eines an!</German>
+            <Ukrainian>Тут можна спробувати багато різних експериментів. Поглянь на будь-який із них!</Ukrainian>
         </Translation>
         
         <Translation Key="LeaveLab">
             <English>You can leave anytime you want... of course you can.</English>
             <German>Du kannst jederzeit gehen, wenn du möchtest... natürlich kannst du das.</German>
+            <Ukrainian>Ти можеш піти будь-коли... звісно, можеш.</Ukrainian>
         </Translation>
         
         <Translation Key="ClosedDoor">
             <English>What? The door is closed? I absolutely don't know how that could happen.</English>
             <German>Was? Die Tür ist verschlossen? Ich weiß wirklich nicht, wie das passieren konnte.</German>
+            <Ukrainian>Що? Двері зачинені? Я зовсім не розумію, як це могло статися.</Ukrainian>
         </Translation>
         
         <Translation Key="BallonJump">
             <English>You stepped onto a balloon? Someone should make an experiment about THAT.</English>
             <German>Du bist auf einen Ballon gesprungen? Jemand sollte wohl darüber ein Experiment machen.</German>
+            <Ukrainian>Ти наступив на повітряну кульку? Хтось має створити про ЦЕ експеримент.</Ukrainian>
         </Translation>
                
         <Translation Key="BallonVandeGraaffJump">
             <English>Don't you think this is a little bit TOO dangerous?</English>
             <German>Glaubst du nicht, dass das ein wenig ZU gefährlich ist?</German>
+            <Ukrainian>Тобі не здається, що це трохи ЗАБАГАТО небезпеки?</Ukrainian>
         </Translation>
         
         <Translation Key="VandeGraaffJumpImpossible">
             <English>This should definitely be impossible!</English>
             <German>Das sollte definitiv unmöglich sein!</German>
+            <Ukrainian>Це, безумовно, мало б бути неможливим!</Ukrainian>
         </Translation>
         
         <Translation Key="TeslaTrafoDangerous">
             <English>It's dangerous to go alone!</English>
             <German>Es ist gefährlich, alleine zu gehen!</German>
+            <Ukrainian>Йти самому — небезпечно!</Ukrainian>
         </Translation>
         
         <Translation Key="WorkstationOutOfOrder">
             <English>OUT OF ORDER</English>
             <German>AUSSER BETRIEB</German>
+            <Ukrainian>НЕ ПРАЦЮЄ</Ukrainian>
         </Translation>
         
         <Translation Key="Enter">
             <English>Enter</English>
             <German>Betreten</German>
+            <Ukrainian>Увійти</Ukrainian>
         </Translation>
         
         <Translation Key="EnterVandegraaffExperiment">
             <English>Press ENTER key to start the Van de Graaff generator experiment</English>
             <German>Drücke die ENTER-Taste, um das Van-de-Graaff-Generator-Experiment zu starten.</German>
+            <Ukrainian>Натисни клавішу ENTER, щоб запустити експеримент із генератором Ван де Граафа</Ukrainian>
         </Translation>
         
         <Translation Key="EnterVandegraaffBallonExperiment">
             <English>Press ENTER key to start the Van de Graaff balloon experiment.</English>
             <German>Drücke die ENTER-Taste, um das Van-de-Graaff-Ballon-Experiment zu starten.</German>
+            <Ukrainian>Натисни клавішу ENTER, щоб запустити експеримент із кулькою та генератором Ван де Граафа.</Ukrainian>
         </Translation>
         
         <Translation Key="EnterFallingCoilExperiment">
             <English>Press ENTER key to start the Falling Coil experiment.</English>
             <German>Drücke die ENTER-Taste, um das "Falling Coil"-Experiment zu starten.</German>
+            <Ukrainian>Натисни клавішу ENTER, щоб запустити експеримент «Падаюча котушка».</Ukrainian>
         </Translation>
         
         <Translation Key="EnterFaradaysLawExperiment">
             <English>Press ENTER key to start the Faraday's Law experiment.</English>
             <German>Drücke die ENTER-Taste, um das "Faraday's Law"-Experiment zu starten.</German>
+            <Ukrainian>Натисни клавішу ENTER, щоб запустити експеримент «Закон Фарадея».</Ukrainian>
         </Translation>
         
         <Translation Key="EnterTriboelectricExperiment">
             <English>Press ENTER key to start the Triboelectric experiment.</English>
             <German>Drücke die ENTER-Taste, um das Reibungselektrizitäts-Experiment zu starten.</German>
+            <Ukrainian>Натисни клавішу ENTER, щоб запустити експеримент із трибоелектрикою.</Ukrainian>
         </Translation>
         
         <Translation Key="EnterHuygensExperiment">
             <English>Press ENTER key to start the Huygens Principle experiment.</English>
             <German>Drücke die ENTER-Taste, um das "Huygens Principle"-Experiment zu starten.</German>
+            <Ukrainian>Натисни клавішу ENTER, щоб запустити експеримент «Принцип Гюйгенса».</Ukrainian>
         </Translation>
 
         <Translation Key="EnterPointWaveExperiment">
             <English>Press ENTER key to start the point wave experiment.</English>
             <German>Drücke die ENTER-Taste, um das Point Wave-Experiment zu starten.</German>
+            <Ukrainian>Натисни клавішу ENTER, щоб запустити експеримент із точковими хвилями.</Ukrainian>
         </Translation>
 
         <Translation Key="EnterPendulumExperiment">
             <English>Press ENTER key to start the pendulum experiment.</English>
             <German>Drücke die ENTER-Taste, um das Pendel-Experiment zu starten.</German>
+            <Ukrainian>Натисни клавішу ENTER, щоб запустити експеримент із маятником.</Ukrainian>
         </Translation>
 
         <Translation Key="EnterCoulombsLawExperiment">
             <English>Press ENTER key to start the Coulombs Law experiment.</English>
             <German>Drücke die ENTER-Taste, um das "Coulombs Law"-Experiment zu starten.</German>
+            <Ukrainian>Натисни клавішу ENTER, щоб запустити експеримент «Закон Кулона».</Ukrainian>
         </Translation>
 		
 		<Translation Key="EnterPlanetarySystemExperiment">
 			<English>Press ENTER key to start the Planetary System experiment.</English>
 			<German>Drücke die ENTER-Taste, um das Planetensystem-Experiment zu starten.</German>
+			<Ukrainian>Натисни клавішу ENTER, щоб запустити експеримент «Планетна система».</Ukrainian>
 		</Translation>
         
         <Translation Key="EnterWhiteboard">
             <English>Press ENTER key to look at the whiteboard.</English>
             <German>Drücke die ENTER-Taste, um das Whiteboard zu betrachten.</German>
+            <Ukrainian>Натисни клавішу ENTER, щоб подивитися на дошку.</Ukrainian>
         </Translation>
         
         <Translation Key="EnterWorkstation">
             <English>Press ENTER key to start the Quiz.</English>
             <German>Drücke die ENTER-Taste, um das Quiz zu starten.</German>
+            <Ukrainian>Натисни клавішу ENTER, щоб запустити вікторину.</Ukrainian>
         </Translation>
 
         <Translation Key="EnterSortingExperiment">
             <English>Press ENTER key to start the sorting algorithm experiment.</English>
             <German>Drücke die ENTER-Taste, um das Sortier-Algorithmus Experiment zu starten.</German>
+            <Ukrainian>Натисни клавішу ENTER, щоб запустити експеримент із алгоритмами сортування.</Ukrainian>
         </Translation>
 
         <Translation Key="EnterOpticsExperiment">
             <English>Press ENTER key to start the optics experiment.</English>
             <German>Drücke die ENTER-Taste, um das Optics-Experiment zu starten.</German>
+            <Ukrainian>Натисни клавішу ENTER, щоб запустити експеримент з оптики.</Ukrainian>
         </Translation>
 
         <Translation Key="Enter3DMotionExperiment">
             <English>Press ENTER key to start the 3D Motion experiment.</English>
             <German>Drücke die ENTER-Taste, um das 3D Motion-Experiment zu starten.</German>
+            <Ukrainian>Натисни клавішу ENTER, щоб запустити експеримент «3D-рух».</Ukrainian>
         </Translation>
 
         <Translation Key="EnterTitrationExperiment">
             <English>Press ENTER key to start the titration experiment.</English>
             <German>Drücke die ENTER-Taste, um das Titration-Experiment zu starten.</German>
+            <Ukrainian>Натисни клавішу ENTER, щоб запустити експеримент із титруванням.</Ukrainian>
         </Translation>
 
 		<Translation Key="EnterCathodeRayTubeExperiment">
 			<English>Press ENTER key to start the cathode ray tube experiment.</English>
 			<German>Drücke die ENTER-Taste, um das Kathodenstrahlröhren-Experiment zu starten.</German>
+			<Ukrainian>Натисни клавішу ENTER, щоб запустити експеримент із електронно-променевою трубкою.</Ukrainian>
 		</Translation>
 
 		<Translation Key="EnterStateMachineExperiment">
 			<English>Press ENTER key to start the state machine experiment.</English>
 			<German>Drücke die ENTER-Taste, um das State Machine-Experiment zu starten.</German>
+			<Ukrainian>Натисни клавішу ENTER, щоб запустити експеримент із скінченним автоматом.</Ukrainian>
 		</Translation>
 
         <Translation Key="EnterPathfindingExperiment">
             <English>Press ENTER key to start the path finding experiment.</English>
             <German>Drücke die ENTER-Taste, um das Pfadfindungs-Experiment zu starten.</German>
+            <Ukrainian>Натисни клавішу ENTER, щоб запустити експеримент із пошуком шляху.</Ukrainian>
         </Translation>
 
 		<Translation Key="EnterMinimumSpanningTreeExperiment">
 			<English>Press ENTER key to start the minimum spanning tree experiment.</English>
 			<German>Drücke die ENTER-Taste, um das Minimaler-Spannbaum-Experiment zu starten.</German>
+			<Ukrainian>Натисни клавішу ENTER, щоб запустити експеримент із мінімальним остовним деревом.</Ukrainian>
 		</Translation>
 		
-        <Translation Key="EnterCatalystExperiment">
-            <English>Press ENTER key to start the catalyst experiment.</English>
-            <German>Drücke die ENTER-Taste, um das Katalyse-Experiment zu starten.</German>
-        </Translation>
-        
-        <Translation Key="EnterFallingBallViscosimeterExperiment">
-            <English>Press ENTER key to start the falling ball viscosimeter experiment.</English>
-            <German>Drücke die ENTER-Taste, um das Kugelfallviscosimeter-Experiment zu starten.</German>
-        </Translation>
-        
-        <Translation Key="EnterPerlinNoiseExperiment">
-            <English>Press ENTER key to start the perlin noise experiment.</English>
-            <German>Drücke die ENTER-Taste, um das Perlin Noise-Experiment zu starten.</German>
-        </Translation>
-
-        <Translation Key="EnterConvexHull3DExperiment">
-            <English>Press ENTER key to start the convex hull 3d experiment.</English>
-            <German>Drücke die ENTER-Taste, um das Convex Hull 3D-Experiment zu starten.</German>
-        </Translation>
-	
-    </Translations>
+    <Translation Key="EnterCatalystExperiment">
+        <English>Press ENTER key to start the catalyst experiment.</English>
+        <German>Drücke die ENTER-Taste, um das Katalyse-Experiment zu starten.</German>
+        <Ukrainian>Натисни клавішу ENTER, щоб запустити експеримент із каталізатором.</Ukrainian>
+    </Translation>
+      
+    <Translation Key="EnterFallingBallViscosimeterExperiment">
+        <English>Press ENTER key to start the falling ball viscosimeter experiment.</English>
+        <German>Drücke die ENTER-Taste, um das Kugelfallviscosimeter-Experiment zu starten.</German>
+        <Ukrainian>Натисни клавішу ENTER, щоб запустити експеримент із віскозиметром падаючої кульки.</Ukrainian>
+    </Translation>
+      
+		<Translation Key="EnterPerlinNoiseExperiment">
+			<English>Press ENTER key to start the perlin noise experiment.</English>
+			<German>Drücke die ENTER-Taste, um das Perlin Noise-Experiment zu starten.</German>
+			<Ukrainian>Натисни клавішу ENTER, щоб запустити експеримент «Шум Перліна».</Ukrainian>
+		</Translation>
+	  <Translation Key="EnterConvexHull3DExperiment">
+      <English>Press ENTER key to start the convex hull 3d experiment.</English>
+      <German>Drücke die ENTER-Taste, um das Convex Hull 3D-Experiment zu starten.</German>
+      <Ukrainian>Натисни ENTER, щоб почати дослід з опуклою оболонкою в 3D.</Ukrainian>
+    </Translation>
+  </Translations>
 </LanguageManager>

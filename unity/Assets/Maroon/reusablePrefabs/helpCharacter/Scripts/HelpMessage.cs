@@ -31,8 +31,7 @@ namespace HelpCharacter
             if (_dialogueManager == null || (_alreadyDisplayed && !_showMultipleTimes))
                 return;
 
-            var message = LanguageManager.Instance.GetString(_messageKey);
-            _dialogueManager.ShowMessage(message);
+            _dialogueManager.ShowLocalizedMessage(_messageKey);
             _alreadyDisplayed = true;
         }
     }

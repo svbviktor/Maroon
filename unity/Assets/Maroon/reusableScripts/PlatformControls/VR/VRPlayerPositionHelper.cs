@@ -7,22 +7,30 @@ public class VRPlayerPositionHelper : MonoBehaviour
 {
 
     private VRPlayer _player = null;
-    // Start is called before the first frame update
-    void Start()
+    private void Awake()
     {
         _player = GetComponent<VRPlayer>();
         Debug.Assert(_player != null);
+    }
 
+    private void OnEnable()
+    {
         UnityEngine.SceneManagement.SceneManager.sceneLoaded += OnNewSceneLoaded;
+    }
+
+    private void OnDisable()
+    {
+        UnityEngine.SceneManagement.SceneManager.sceneLoaded -= OnNewSceneLoaded;
     }
 
     void OnNewSceneLoaded(Scene scene, LoadSceneMode mode)
     {
-        RepositionPlayer();
+        if (scene != gameObject.scene) RepositionPlayer();
     }
 
     public void RepositionPlayer()
     {
+        if (!_player || !_player.trackingOriginTransform || !_player.hmdTransform) return;
         //1. find all player objects in the scene
         var players = GameObject.FindGameObjectsWithTag("Player");
 
@@ -40,10 +48,12 @@ public class VRPlayerPositionHelper : MonoBehaviour
                 //_player.trackingOriginTransform.rotation = rotation;
                 _player.trackingOriginTransform.position = position + playerFeetOffset;
 
-                if (_player.leftHand.currentAttachedObjectInfo.HasValue)
-                    _player.leftHand.ResetAttachedTransform(_player.leftHand.currentAttachedObjectInfo.Value);
-                if (_player.rightHand.currentAttachedObjectInfo.HasValue)
-                    _player.rightHand.ResetAttachedTransform(_player.rightHand.currentAttachedObjectInfo.Value);
+                var left = _player.leftHand;
+                var right = _player.rightHand;
+                if (left && left.currentAttachedObjectInfo.HasValue)
+                    left.ResetAttachedTransform(left.currentAttachedObjectInfo.Value);
+                if (right && right.currentAttachedObjectInfo.HasValue)
+                    right.ResetAttachedTransform(right.currentAttachedObjectInfo.Value);
             }
         }
     }
