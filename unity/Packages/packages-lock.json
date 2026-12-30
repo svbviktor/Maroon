@@ -46,13 +46,12 @@
       "hash": "99b38500692613ad90ef63047a5892169ccda82d"
     },
     "com.gear.languagemanager": {
-      "version": "https://github.com/GameLabGraz/Utilities.git#package/languagemanager",
+      "version": "file:com.gear.languagemanager",
       "depth": 0,
-      "source": "git",
+      "source": "embedded",
       "dependencies": {
         "com.unity.textmeshpro": "1.4.1"
-      },
-      "hash": "2a8a0128b0c2f5283090a449242fe31377eaf1f0"
+      }
     },
     "com.gear.serializeproperty": {
       "version": "https://github.com/GameLabGraz/Utilities.git#package/serializeproperty",

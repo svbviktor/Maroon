@@ -1,0 +1,12 @@
+{
+  "name": "com.gear.languagemanager",
+  "displayName": "Language Manager",
+  "version": "1.0.2",
+  "unity": "2018.4",
+  "author": "TUG GEAR Group",
+  "description": "This package is used to localize text components in Unity.",
+  "dependencies": {
+    "com.unity.textmeshpro": "1.4.1"
+  },
+  "_fingerprint": "2a8a0128b0c2f5283090a449242fe31377eaf1f0"
+}
