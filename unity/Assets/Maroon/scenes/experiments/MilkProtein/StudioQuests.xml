@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<QuestManager>
+    <QuestList>
+        <MainQuest>
+            <TranslationKey>MilkProteinStudio</TranslationKey>
+            <DefaultText>Spectrophotometry</DefaultText>
+            <SubQuest>
+                <TranslationKey>mp_task_optics</TranslationKey>
+                <DefaultText>Explore the light path and start the experiment</DefaultText>
+                <Script>DAAD.MilkProtein.StudioProgress, Maroon.Experiments.MilkProtein.VR</Script>
+            </SubQuest>
+            <SubQuest>
+                <TranslationKey>mp_task_curve</TranslationKey>
+                <DefaultText>Measure the standards and fit the line</DefaultText>
+                <Script>DAAD.MilkProtein.StudioProgress, Maroon.Experiments.MilkProtein.VR</Script>
+            </SubQuest>
+            <SubQuest>
+                <TranslationKey>mp_task_result</TranslationKey>
+                <DefaultText>Determine the protein content of milk</DefaultText>
+                <Script>DAAD.MilkProtein.StudioProgress, Maroon.Experiments.MilkProtein.VR</Script>
+            </SubQuest>
+        </MainQuest>
+    </QuestList>
+</QuestManager>

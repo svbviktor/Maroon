@@ -1,0 +1,541 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageManager>
+    <Translations>
+        <Translation Key="mp_hint_close_lid">
+            <English>Close the sample compartment lid. Then press START.</English>
+            <German>Schließe den Deckel des Probenraums. Drücke dann START.</German>
+            <Ukrainian>Закрийте кришку кюветного відділення. Потім натисніть START.</Ukrainian>
+        </Translation>
+        <Translation Key="mp_why_close_lid">
+            <English>Room light can reach the detector through the open compartment and distort the absorbance reading.</English>
+            <German>Bei offenem Probenraum kann Umgebungslicht den Detektor erreichen und die gemessene Extinktion verfälschen.</German>
+            <Ukrainian>Крізь відкрите відділення на детектор може потрапити стороннє світло й спотворити результат вимірювання оптичної густини.</Ukrainian>
+        </Translation>
+        <Translation Key="mp_target_lid">
+            <English>Sample compartment lid</English>
+            <German>Probenraumdeckel</German>
+            <Ukrainian>Кришка кюветного відділення</Ukrainian>
+        </Translation>
+        <Translation Key="mp_task_optics">
+            <English>Explore the light path and start the experiment</English>
+            <German>Lichtweg erkunden und Versuch starten</German>
+            <Ukrainian>Дослідіть шлях світла й почніть дослід</Ukrainian>
+        </Translation>
+        <Translation Key="mp_task_curve">
+            <English>Measure the standards and fit the line</English>
+            <German>Standards messen und Gerade anpassen</German>
+            <Ukrainian>Виміряйте стандарти й побудуйте пряму</Ukrainian>
+        </Translation>
+        <Translation Key="mp_task_result">
+            <English>Determine the protein content of milk</English>
+            <German>Proteingehalt der Milch bestimmen</German>
+            <Ukrainian>Визначте вміст білка в молоці</Ukrainian>
+        </Translation>
+        <Translation Key="MilkProteinStudio">
+            <English>Spectrophotometry</English>
+            <German>Spektrophotometrie</German>
+            <Ukrainian>Спектрофотометрія</Ukrainian>
+        </Translation>
+        <Translation Key="EnterMilkProteinStudioExperiment">
+            <English>Start spectrophotometry</English>
+            <German>Spektrophotometrie starten</German>
+            <Ukrainian>Розпочати спектрофотометрію</Ukrainian>
+        </Translation>
+        <Translation Key="Description MilkProteinStudio">
+            <English>Explore how a solution absorbs light. Build a calibration curve at 540 nm and use it to find the protein concentration in milk.</English>
+            <German>Wie absorbiert eine Lösung Licht? Erstelle eine Kalibriergerade bei 540 nm und bestimme damit den Proteingehalt von Milch.</German>
+            <Ukrainian>Дослідіть, як розчин поглинає світло. Побудуйте калібрувальну пряму за довжини хвилі 540 нм і визначте вміст білка в молоці.</Ukrainian>
+        </Translation>
+        <Translation Key="Description Chemistry VR">
+            <English>Explore catalysis and spectrophotometry in the chemistry laboratory.</English>
+            <German>Entdecke Katalyse und Spektrophotometrie im Chemielabor.</German>
+            <Ukrainian>Дослідіть каталіз і спектрофотометрію в хімічній лабораторії.</Ukrainian>
+        </Translation>
+
+        <!-- ==== calibration: seating and measuring the standards ==== -->
+        <Translation Key="mp_hint_seat_standard">
+            <English>Select cuvette {0} to place it in the spectrophotometer.</English>
+            <German>Wähle die Küvette für {0}, um sie ins Spektrophotometer einzusetzen.</German>
+            <Ukrainian>Виберіть кювету «{0}», щоб установити її у спектрофотометр.</Ukrainian>
+        </Translation>
+        <Translation Key="mp_hint_measure_standard">
+            <English>Click the spectrophotometer to measure the absorbance of {0} (A540).</English>
+            <German>Klicken Sie auf das Spektrophotometer, um die Extinktion von {0} zu messen (A540).</German>
+            <Ukrainian>Клікніть по спектрофотометру, щоб виміряти оптичну густину {0} (A540).</Ukrainian>
+        </Translation>
+        <Translation Key="mp_why_measure_standards">
+            <English>Each standard gives a known concentration and its measured absorbance. Here we use five standards and a blank to fit the line.</English>
+            <German>Jeder Standard liefert eine bekannte Konzentration und die zugehörige Extinktion. Für die Gerade verwenden wir fünf Standards und eine Blindprobe.</German>
+            <Ukrainian>Для кожного стандартного розчину відомі концентрація та виміряна оптична густина. Пряму будуємо за п’ятьма стандартними розчинами й холостою пробою.</Ukrainian>
+        </Translation>
+        <Translation Key="mp_why_blank">
+            <English>The blank contains water and reagent but no protein. Its transmitted light intensity I&lt;sub&gt;0&lt;/sub&gt; is the reference for the sample.</English>
+            <German>Die Blindprobe enthält Wasser und Reagenz, aber kein Protein. Die durchgelassene Lichtintensität I&lt;sub&gt;0&lt;/sub&gt; dient als Referenz für die Probe.</German>
+            <Ukrainian>Холоста проба містить воду й реактив без білка. Інтенсивність світла I&lt;sub&gt;0&lt;/sub&gt;, що пройшло крізь неї, слугує для порівняння з пробою.</Ukrainian>
+        </Translation>
+
+        <!-- ==== calibration curve ==== -->
+        <Translation Key="mp_hint_build_trend">
+            <English>All standards are measured. Press "Build trend" to draw the calibration curve.</English>
+            <German>Alle Standards sind gemessen. Drücken Sie "Trendlinie aufbauen", um die Kalibrierkurve zu zeichnen.</German>
+            <Ukrainian>Усі стандарти виміряно. Натисніть «Побудувати тренд», щоб намалювати калібрувальну криву.</Ukrainian>
+        </Translation>
+        <Translation Key="mp_why_trend">
+            <English>The slope shows how much the absorbance changes per unit of concentration. R² describes the fit of the line to the data.</English>
+            <German>Die Steigung zeigt, wie stark sich die Extinktion pro Konzentrationseinheit ändert. R² beschreibt die Anpassung der Geraden an die Messdaten.</German>
+            <Ukrainian>Нахил прямої показує, як змінюється оптична густина зі зміною концентрації на одиницю. R² показує, наскільки добре пряма описує дані.</Ukrainian>
+        </Translation>
+        <Translation Key="mp_why_r2">
+            <English>R² describes how well the line fits the points. This exercise flags R² below 0.8 for review.</English>
+            <German>R² zeigt, wie gut die Gerade zu den Messpunkten passt. In dieser Übung prüfen wir Werte unter 0,8 erneut.</German>
+            <Ukrainian>R² показує, наскільки добре пряма описує виміряні точки. У цій вправі за R² нижче 0,8 варто перевірити вимірювання.</Ukrainian>
+        </Translation>
+
+        <!-- ==== unknown sample ==== -->
+        <Translation Key="mp_why_dilute_milk">
+            <English>Dilution brings the sample into the calibration range. Mixing 2 mL of milk with 18 mL of water gives 20 mL. Multiply the concentration read from the graph by 10.</English>
+            <German>Durch Verdünnen liegt die Probe im Kalibrierbereich. 2 ml Milch und 18 ml Wasser ergeben 20 ml. Multipliziere die abgelesene Konzentration mit 10.</German>
+            <Ukrainian>Розведення дає змогу виміряти пробу в межах калібрувального діапазону. З 2 мл молока й 18 мл води отримуємо 20 мл суміші. Концентрацію з графіка множимо на 10.</Ukrainian>
+        </Translation>
+        <Translation Key="mp_hint_pour_milk">
+            <English>Select the flask of milk to pipette 2 mL into the test tube.</English>
+            <German>Wähle den Kolben mit Milch, um 2 ml ins Reagenzglas zu pipettieren.</German>
+            <Ukrainian>Виберіть колбу з молоком, щоб перенести піпеткою 2 мл молока в пробірку.</Ukrainian>
+        </Translation>
+        <Translation Key="mp_hint_pour_water">
+            <English>Select the flask of distilled water to add 18 mL to 2 mL of milk.</English>
+            <German>Wähle den Kolben mit destilliertem Wasser, um 18 ml Wasser zu 2 ml Milch zu geben.</German>
+            <Ukrainian>Виберіть колбу з дистильованою водою, щоб додати 18 мл води до 2 мл молока.</Ukrainian>
+        </Translation>
+        <Translation Key="mp_hint_transfer_sample">
+            <English>Select the test tube to pipette 2 mL of diluted milk into the cuvette.</English>
+            <German>Wähle das Reagenzglas, um 2 ml verdünnte Milch in die Küvette zu pipettieren.</German>
+            <Ukrainian>Виберіть пробірку, щоб перенести піпеткою 2 мл розведеного молока в кювету.</Ukrainian>
+        </Translation>
+        <Translation Key="mp_hint_add_reagent">
+            <English>Select the flask of biuret reagent to add 8 mL to the cuvette.</English>
+            <German>Wähle den Kolben mit Biuret-Reagenz, um 8 ml in die Küvette zu geben.</German>
+            <Ukrainian>Виберіть колбу з біуретовим реактивом, щоб додати 8 мл реактиву в кювету.</Ukrainian>
+        </Translation>
+        <Translation Key="mp_why_reagent">
+            <English>The biuret reagent is alkaline and contains Cu&lt;sup&gt;2+&lt;/sup&gt;. In an alkaline medium the peptide bonds of the protein form a violet complex - that colour is what we measure.</English>
+            <German>Das Biuret-Reagenz ist alkalisch und enthält Cu&lt;sup&gt;2+&lt;/sup&gt;. Im alkalischen Milieu bilden die Peptidbindungen des Proteins einen violetten Komplex - genau diese Farbe wird gemessen.</German>
+            <Ukrainian>Біуретовий реактив лужний і містить Cu&lt;sup&gt;2+&lt;/sup&gt;. У лужному середовищі пептидні зв'язки білка утворюють фіолетовий комплекс — саме це забарвлення ми вимірюємо.</Ukrainian>
+        </Translation>
+        <Translation Key="mp_hint_incubate">
+            <English>Select the cuvette to start the 20-minute incubation. Time is accelerated.</English>
+            <German>Wähle die Küvette, um die 20-minütige Inkubation im Zeitraffer zu starten.</German>
+            <Ukrainian>Виберіть кювету, щоб розпочати 20-хвилинну інкубацію. Час у моделі прискорено.</Ukrainian>
+        </Translation>
+        <Translation Key="mp_why_incubation">
+            <English>The violet complex forms slowly. Measuring too early gives a too low absorbance and therefore a too low protein concentration.</English>
+            <German>Der violette Komplex bildet sich langsam. Zu frühes Messen liefert zu kleine Extinktion und damit eine zu kleine Proteinkonzentration.</German>
+            <Ukrainian>Фіолетовий комплекс утворюється повільно. Якщо виміряти зарано, оптична густина буде занижена, а разом із нею і концентрація білка.</Ukrainian>
+        </Translation>
+        <Translation Key="mp_hint_seat_sample">
+            <English>Select the sample cuvette to place it in the spectrophotometer.</English>
+            <German>Wähle die Probenküvette, um sie ins Spektrophotometer einzusetzen.</German>
+            <Ukrainian>Виберіть кювету з пробою, щоб установити її у спектрофотометр.</Ukrainian>
+        </Translation>
+        <Translation Key="mp_why_wavelength">
+            <English>At 540 nm the violet complex strongly absorbs green light, so the measurement is sensitive to changes in protein concentration.</English>
+            <German>Der violette Komplex absorbiert grünes Licht bei 540 nm stark. So lassen sich Änderungen der Proteinkonzentration gut erfassen.</German>
+            <Ukrainian>Фіолетовий комплекс добре поглинає зелене світло з довжиною хвилі 540 нм. Тому за цієї довжини хвилі легко помітити зміни концентрації білка.</Ukrainian>
+        </Translation>
+        <Translation Key="mp_hint_measure_sample">
+            <English>Click the spectrophotometer to measure the absorbance of the sample.</English>
+            <German>Klicken Sie auf das Spektrophotometer, um die Extinktion der Probe zu messen.</German>
+            <Ukrainian>Клікніть по спектрофотометру, щоб виміряти оптичну густину зразка.</Ukrainian>
+        </Translation>
+        <Translation Key="mp_hint_read_result">
+            <English>Your point is on the graph. Read the concentration on the X axis and multiply it by the dilution factor 10.</English>
+            <German>Ihr Punkt liegt auf dem Diagramm. Lesen Sie die Konzentration auf der X-Achse ab und multiplizieren Sie sie mit dem Verdünnungsfaktor 10.</German>
+            <Ukrainian>Ваша точка лежить на графіку. Зніміть концентрацію на осі X і помножте на коефіцієнт розведення 10.</Ukrainian>
+        </Translation>
+        <Translation Key="mp_why_projection">
+            <English>Drop a perpendicular from the point to the X axis: that is the concentration of the diluted sample. Multiply it by the dilution factor to get the concentration in the milk.</English>
+            <German>Lassen Sie vom Punkt eine Senkrechte auf die X-Achse fallen: das ist die Konzentration der verdünnten Probe. Multiplizieren Sie sie mit dem Verdünnungsfaktor, um die Konzentration in der Milch zu erhalten.</German>
+            <Ukrainian>Опустіть перпендикуляр від точки на вісь X — це концентрація розведеного зразка. Помножте на коефіцієнт розведення, щоб отримати концентрацію в молоці.</Ukrainian>
+        </Translation>
+        <Translation Key="mp_why_error">
+            <English>The simulation approximates 100 mL of milk as 100 g to compare with the label. The relative difference alone does not establish accuracy.</English>
+            <German>Für den Vergleich mit dem Etikett setzt das Modell 100 ml Milch näherungsweise mit 100 g gleich. Die relative Abweichung allein belegt keine Messgenauigkeit.</German>
+            <Ukrainian>Для порівняння з етикеткою в моделі вважаємо, що 100 мл молока важать приблизно 100 г. Саме відхилення від етикетки не доводить точності вимірювання.</Ukrainian>
+        </Translation>
+        <Translation Key="mp_hint_done">
+            <English>Done! Compare your result with the label and check the error.</English>
+            <German>Fertig! Vergleichen Sie Ihr Ergebnis mit dem Etikettenwert und prüfen Sie den Fehler.</German>
+            <Ukrainian>Готово! Порівняйте результат із значенням на етикетці та перевірте похибку.</Ukrainian>
+        </Translation>
+
+        <!-- ==== errors ==== -->
+        <Translation Key="mp_wrong_object">
+            <English>This is not needed now - follow the hint.</English>
+            <German>Das wird jetzt nicht gebraucht - folgen Sie dem Hinweis.</German>
+            <Ukrainian>Це зараз не потрібно — дотримуйтесь підказки.</Ukrainian>
+        </Translation>
+        <Translation Key="mp_out_of_range">
+            <English>Out of range: the sample must be diluted 10 times before it can be measured.</English>
+            <German>Außerhalb des Bereichs: die Probe muss 10-fach verdünnt werden, bevor sie gemessen werden kann.</German>
+            <Ukrainian>Поза межами калібрування: зразок треба розвести у 10 разів, перш ніж його можна виміряти.</Ukrainian>
+        </Translation>
+        <Translation Key="mp_warn_low_r2">
+            <English>R&lt;sup&gt;2&lt;/sup&gt; is too low - repeat the measurement</English>
+            <German>R&lt;sup&gt;2&lt;/sup&gt; ist zu klein - Messung wiederholen</German>
+            <Ukrainian>R&lt;sup&gt;2&lt;/sup&gt; замалий — вимірювання треба повторити</Ukrainian>
+        </Translation>
+
+        <!-- ==== panel, chart and table ==== -->
+        <Translation Key="mp_chart_title">
+            <English>Calibration curve</English>
+            <German>Kalibrierkurve</German>
+            <Ukrainian>Калібрувальна крива</Ukrainian>
+        </Translation>
+        <Translation Key="mp_axis_concentration">
+            <English>Protein concentration, g/100 ml</English>
+            <German>Proteinkonzentration, g/100 ml</German>
+            <Ukrainian>Концентрація білка, г/100 мл</Ukrainian>
+        </Translation>
+        <Translation Key="mp_axis_absorbance">
+            <English>Absorbance A540</English>
+            <German>Extinktion A540</German>
+            <Ukrainian>Оптична густина A540</Ukrainian>
+        </Translation>
+        <Translation Key="mp_table_header">
+            <English>Measurement table</English>
+            <German>Messwerttabelle</German>
+            <Ukrainian>Таблиця вимірювань</Ukrainian>
+        </Translation>
+        <Translation Key="mp_table_trend">
+            <English>Trend</English>
+            <German>Trend</German>
+            <Ukrainian>Тренд</Ukrainian>
+        </Translation>
+        <Translation Key="mp_unit_conc">
+            <English>g/100 ml</English>
+            <German>g/100 ml</German>
+            <Ukrainian>г/100 мл</Ukrainian>
+        </Translation>
+        <Translation Key="mp_unit_milk">
+            <English>g/100 g</English>
+            <German>g/100 g</German>
+            <Ukrainian>г/100 г</Ukrainian>
+        </Translation>
+        <Translation Key="mp_result_concentration">
+            <English>Concentration</English>
+            <German>Konzentration</German>
+            <Ukrainian>Концентрація</Ukrainian>
+        </Translation>
+        <Translation Key="mp_result_label">
+            <English>Label</English>
+            <German>Etikett</German>
+            <Ukrainian>Етикетка</Ukrainian>
+        </Translation>
+        <Translation Key="mp_result_error">
+            <English>Error</English>
+            <German>Fehler</German>
+            <Ukrainian>Похибка</Ukrainian>
+        </Translation>
+
+        <!-- ==== buttons ==== -->
+        <Translation Key="mp_button_build_trend">
+            <English>Build trend</English>
+            <German>Trendlinie aufbauen</German>
+            <Ukrainian>Побудувати тренд</Ukrainian>
+        </Translation>
+        <Translation Key="mp_button_read_result">
+            <English>Read result</English>
+            <German>Ergebnis ablesen</German>
+            <Ukrainian>Зчитати результат</Ukrainian>
+        </Translation>
+        <Translation Key="mp_button_measure">
+            <English>Measure</English>
+            <German>Messen</German>
+            <Ukrainian>Виміряти</Ukrainian>
+        </Translation>
+        <Translation Key="mp_button_why">
+            <English>Why?</English>
+            <German>Warum?</German>
+            <Ukrainian>Чому?</Ukrainian>
+        </Translation>
+
+        <!-- ==== panel header, phases ==== -->
+        <Translation Key="mp_panel_title">
+            <English>Protein concentration in milk</English>
+            <German>Proteinkonzentration in Milch</German>
+            <Ukrainian>Концентрація білка в молоці</Ukrainian>
+        </Translation>
+        <Translation Key="mp_phase_calibration">
+            <English>Calibration</English>
+            <German>Kalibrierung</German>
+            <Ukrainian>Калібрування</Ukrainian>
+        </Translation>
+        <Translation Key="mp_phase_curve">
+            <English>Calibration curve</English>
+            <German>Kalibrierkurve</German>
+            <Ukrainian>Калібрувальна крива</Ukrainian>
+        </Translation>
+        <Translation Key="mp_phase_sample">
+            <English>Unknown sample</English>
+            <German>Unbekannte Probe</German>
+            <Ukrainian>Невідомий зразок</Ukrainian>
+        </Translation>
+        <Translation Key="mp_phase_result">
+            <English>Result</English>
+            <German>Ergebnis</German>
+            <Ukrainian>Результат</Ukrainian>
+        </Translation>
+
+        <!-- ==== labels on the bench ==== -->
+        <Translation Key="mp_label_spectro">
+            <English>Spectrophotometer ULAB 102 UV</English>
+            <German>Spektrophotometer ULAB 102 UV</German>
+            <Ukrainian>Спектрофотометр ULAB 102 UV</Ukrainian>
+        </Translation>
+        <Translation Key="mp_label_milk">
+            <English>Milk</English>
+            <German>Milch</German>
+            <Ukrainian>Молоко</Ukrainian>
+        </Translation>
+        <Translation Key="mp_label_reagent">
+            <English>Biuret reagent</English>
+            <German>Biuret-Reagenz</German>
+            <Ukrainian>Біуретовий реактив</Ukrainian>
+        </Translation>
+        <Translation Key="mp_label_water">
+            <English>Distilled water</English>
+            <German>Destilliertes Wasser</German>
+            <Ukrainian>Дистильована вода</Ukrainian>
+        </Translation>
+        <Translation Key="mp_label_pipette">
+            <English>Pipette</English>
+            <German>Pipette</German>
+            <Ukrainian>Піпетка</Ukrainian>
+        </Translation>
+        <Translation Key="mp_label_rack">
+            <English>Cuvette rack</English>
+            <German>Küvettenständer</German>
+            <Ukrainian>Штатив для кювет</Ukrainian>
+        </Translation>
+        <Translation Key="mp_label_sample_tube">
+            <English>Dilution tube (1:10)</English>
+            <German>Reagenzglas (1:10)</German>
+            <Ukrainian>Пробірка (1:10)</Ukrainian>
+        </Translation>
+        <Translation Key="mp_label_sample_cuvette">
+            <English>Sample cuvette</English>
+            <German>Probenküvette</German>
+            <Ukrainian>Кювета з пробою</Ukrainian>
+        </Translation>
+        <Translation Key="mp_label_std1">
+            <English>Blank</English>
+            <German>Blindprobe</German>
+            <Ukrainian>Холоста проба</Ukrainian>
+        </Translation>
+        <Translation Key="mp_label_std2">
+            <English>S1 (1:10)</English>
+            <German>S1 (1:10)</German>
+            <Ukrainian>S1 (1:10)</Ukrainian>
+        </Translation>
+        <Translation Key="mp_label_std3">
+            <English>S2 (2:10)</English>
+            <German>S2 (2:10)</German>
+            <Ukrainian>S2 (2:10)</Ukrainian>
+        </Translation>
+        <Translation Key="mp_label_std4">
+            <English>S3 (3:10)</English>
+            <German>S3 (3:10)</German>
+            <Ukrainian>S3 (3:10)</Ukrainian>
+        </Translation>
+        <Translation Key="mp_label_std5">
+            <English>S4 (4:10)</English>
+            <German>S4 (4:10)</German>
+            <Ukrainian>S4 (4:10)</Ukrainian>
+        </Translation>
+        <Translation Key="mp_label_std6">
+            <English>S5 (5:10)</English>
+            <German>S5 (5:10)</German>
+            <Ukrainian>S5 (5:10)</Ukrainian>
+        </Translation>
+
+        <!-- ==== the theoretical introduction (shown before the experiment) ==== -->
+        <Translation Key="mp_theory_title">
+            <English>Protein concentration in milk</English>
+            <German>Proteingehalt der Milch bestimmen</German>
+            <Ukrainian>Визначення концентрації білка в молоці</Ukrainian>
+        </Translation>
+        <Translation Key="mp_theory_goal_header">
+            <English>Goal of the experiment</English>
+            <German>Ziel des Experiments</German>
+            <Ukrainian>Мета експерименту</Ukrainian>
+        </Translation>
+        <Translation Key="mp_theory_goal">
+            <English>Use absorbance and a calibration curve to determine the protein concentration in milk.</English>
+            <German>Bestimme die Proteinkonzentration der Milch anhand der Extinktion und der Kalibrierkurve.</German>
+            <Ukrainian>Визначте концентрацію білка в молоці за оптичною густиною та калібрувальною кривою.</Ukrainian>
+        </Translation>
+        <Translation Key="mp_theory_learn_header">
+            <English>What you will learn</English>
+            <German>Das lernst du</German>
+            <Ukrainian>Чого ви навчитеся</Ukrainian>
+        </Translation>
+        <Translation Key="mp_theory_learn">
+            <English>• use ready-made standards with known protein concentrations\n• measure the standards and build a calibration curve\n• check the quality of the calibration (R&lt;sup&gt;2&lt;/sup&gt;)\n• read the concentration of an unknown sample from the curve and estimate the error</English>
+            <German>• fertige Standards mit bekannten Proteinkonzentrationen verwenden\n• die Standards messen und die Kalibrierkurve zeichnen\n• die Güte der Kalibrierung prüfen (R&lt;sup&gt;2&lt;/sup&gt;)\n• die Konzentration einer unbekannten Probe ablesen und den Fehler abschätzen</German>
+            <Ukrainian>• використовувати готові стандарти з відомими концентраціями білка\n• виміряти стандарти і побудувати калібрувальну криву\n• оцінити якість калібрування (R&lt;sup&gt;2&lt;/sup&gt;)\n• зняти концентрацію невідомого зразка з кривої та оцінити похибку</Ukrainian>
+        </Translation>
+        <Translation Key="mp_theory_steps_header">
+            <English>Procedure</English>
+            <German>Versuchsdurchführung</German>
+            <Ukrainian>Хід експерименту</Ukrainian>
+        </Translation>
+        <Translation Key="mp_theory_steps">
+            <English>1. Measure the blank and five standards at 540 nm.\n2. Fit the calibration line and check R².\n3. Mix 2 mL of milk with 18 mL of water.\n4. Add 8 mL of reagent to 2 mL of diluted milk. After 20 min, measure the absorbance.\n5. Read the concentration from the graph and multiply by 10.</English>
+            <German>1. Miss die Blindprobe und fünf Standards bei 540 nm.\n2. Erstelle die Kalibriergerade und prüfe R².\n3. Mische 2 ml Milch mit 18 ml Wasser.\n4. Gib 8 ml Reagenz zu 2 ml verdünnter Milch. Miss nach 20 min die Extinktion.\n5. Lies die Konzentration ab und multipliziere sie mit 10.</German>
+            <Ukrainian>1. Виміряйте холосту пробу й п’ять стандартів за 540 нм.\n2. Побудуйте калібрувальну пряму й перевірте R².\n3. Змішайте 2 мл молока з 18 мл води.\n4. До 2 мл розведеного молока додайте 8 мл реактиву. Через 20 хв виміряйте оптичну густину.\n5. Знайдіть концентрацію за графіком і помножте її на 10.</Ukrainian>
+        </Translation>
+        <Translation Key="mp_theory_equipment_header">
+            <English>Equipment</English>
+            <German>Geräte und Material</German>
+            <Ukrainian>Обладнання</Ukrainian>
+        </Translation>
+        <Translation Key="mp_theory_equipment">
+            <English>• ULAB 102 UV spectrophotometer (540 nm)\n• Cuvettes with a 10 mm optical path and a rack\n• Blank and five protein standards\n• Pipette, test tube and flasks\n• Milk, distilled water and biuret reagent</English>
+            <German>• Spektrophotometer ULAB 102 UV (540 nm)\n• Küvetten mit 10 mm Schichtdicke und Küvettenständer\n• Blindprobe und fünf Proteinstandards\n• Pipette, Reagenzglas und Kolben\n• Milch, destilliertes Wasser und Biuret-Reagenz</German>
+            <Ukrainian>• Спектрофотометр ULAB 102 UV (540 нм)\n• Кювети з довжиною оптичного шляху 10 мм і штатив для них\n• Холоста проба та п’ять стандартних розчинів білка\n• Піпетка, пробірка та колби\n• Молоко, дистильована вода й біуретовий реактив</Ukrainian>
+        </Translation>
+        <Translation Key="mp_theory_start">
+            <English>Start the experiment</English>
+            <German>Experiment starten</German>
+            <Ukrainian>Почати експеримент</Ukrainian>
+        </Translation>
+        <Translation Key="mp_theory_close">
+            <English>Close</English>
+            <German>Schließen</German>
+            <Ukrainian>Закрити</Ukrainian>
+        </Translation>
+        <Translation Key="mp_theory_think_header">
+            <English>How a spectrophotometer works</English>
+            <German>Wie ein Spektrophotometer arbeitet</German>
+            <Ukrainian>Принцип роботи спектрофотометра</Ukrainian>
+        </Translation>
+        <Translation Key="mp_theory_think">
+            <English>The light source emits a range of wavelengths. The monochromator selects a narrow band around 540 nm. Light passes through the solution in the cuvette. The detector measures the transmitted light intensity.</English>
+            <German>Die Lichtquelle sendet Licht verschiedener Wellenlängen aus. Der Monochromator wählt einen schmalen Bereich um 540 nm aus. Das Licht durchquert die Lösung in der Küvette. Der Detektor misst die Intensität des durchgelassenen Lichts.</German>
+            <Ukrainian>Джерело випромінює світло різних довжин хвиль. Монохроматор виділяє вузький діапазон поблизу 540 нм. Світло проходить крізь розчин у кюветі. Детектор вимірює інтенсивність світла, що пройшло крізь розчин.</Ukrainian>
+        </Translation>
+        <Translation Key="mp_anim_source">
+            <English>Light source</English>
+            <German>Lichtquelle</German>
+            <Ukrainian>Джерело світла</Ukrainian>
+        </Translation>
+        <Translation Key="mp_anim_mono">
+            <English>Monochromator</English>
+            <German>Monochromator</German>
+            <Ukrainian>Монохроматор</Ukrainian>
+        </Translation>
+        <Translation Key="mp_anim_sample">
+            <English>Sample in cuvette</English>
+            <German>Probe in der Küvette</German>
+            <Ukrainian>Зразок у кюветі</Ukrainian>
+        </Translation>
+        <Translation Key="mp_anim_detector">
+            <English>Detector</English>
+            <German>Detektor</German>
+            <Ukrainian>Детектор</Ukrainian>
+        </Translation>
+        <Translation Key="mp_anim_caption">
+            <English>A540 = 0.000</English>
+            <German>A540 = 0,000</German>
+            <Ukrainian>A540 = 0,000</Ukrainian>
+        </Translation>
+        <Translation Key="mp_anim_caption_meaning">
+            <English>A540 is the absorbance at 540 nm. It increases as transmittance decreases.</English>
+            <German>A540 ist die Extinktion bei 540 nm. Sie steigt, wenn der Transmissionsgrad sinkt.</German>
+            <Ukrainian>A540 — оптична густина за довжини хвилі 540 нм. Вона зростає, коли коефіцієнт пропускання зменшується.</Ukrainian>
+        </Translation>
+        <Translation Key="mp_hint_read_theory">
+            <English>Read the introduction on the screen, then start the experiment.</English>
+            <German>Lesen Sie die Einführung auf dem Bildschirm und starten Sie dann das Experiment.</German>
+            <Ukrainian>Прочитайте вступ на екрані, потім почніть експеримент.</Ukrainian>
+        </Translation>
+        <Translation Key="mp_why_theory">
+            <English>Spectrophotometry relates light absorption to concentration. Here we use the biuret reaction to form a violet complex and determine the protein content of milk.</English>
+            <German>Die Spektrophotometrie verknüpft Lichtabsorption und Konzentration. Hier nutzen wir den violetten Komplex der Biuretreaktion, um den Proteingehalt der Milch zu bestimmen.</German>
+            <Ukrainian>Спектрофотометрія пов’язує поглинання світла з концентрацією. У цьому досліді за забарвленням фіолетового комплексу, що утворюється під час біуретової реакції, визначаємо вміст білка в молоці.</Ukrainian>
+        </Translation>
+
+        <!-- ==== help of Helpi and the new buttons ==== -->
+        <Translation Key="mp_assist_target">
+            <English>Click on: {0}</English>
+            <German>Klicken Sie auf: {0}</German>
+            <Ukrainian>Натисніть на: {0}</Ukrainian>
+        </Translation>
+        <Translation Key="mp_assist_offer">
+            <English>I can do this step for you - press the button in the panel.</English>
+            <German>Ich kann diesen Schritt für Sie übernehmen - drücken Sie die Schaltfläche im Panel.</German>
+            <Ukrainian>Я можу зробити цей крок за вас - натисніть кнопку на панелі.</Ukrainian>
+        </Translation>
+        <Translation Key="mp_assist_interrupted">
+            <English>The automatic run was stopped - continue manually.</English>
+            <German>Der automatische Durchlauf wurde gestoppt - machen Sie manuell weiter.</German>
+            <Ukrainian>Автоматичний прохід зупинено - продовжуйте вручну.</Ukrainian>
+        </Translation>
+        <Translation Key="mp_target_spectro">
+            <English>the spectrophotometer</English>
+            <German>das Spektrophotometer</German>
+            <Ukrainian>спектрофотометр</Ukrainian>
+        </Translation>
+        <Translation Key="mp_progress">
+            <English>{0} / {1}</English>
+            <German>{0} / {1}</German>
+            <Ukrainian>{0} / {1}</Ukrainian>
+        </Translation>
+        <Translation Key="mp_incubation_status">
+            <English>Incubation: {0} min left</English>
+            <German>Inkubation: noch {0} min</German>
+            <Ukrainian>Інкубація: залишилось {0} хв</Ukrainian>
+        </Translation>
+        <Translation Key="mp_result_reading">
+            <English>Reading from the curve</English>
+            <German>Ablesen aus der Kurve</German>
+            <Ukrainian>Зняття з кривої</Ukrainian>
+        </Translation>
+        <Translation Key="mp_phase_theory">
+            <English>Introduction</English>
+            <German>Einführung</German>
+            <Ukrainian>Вступ</Ukrainian>
+        </Translation>
+        <Translation Key="mp_hint_auto_calibration">
+            <English>The instrument measures the standards one by one and the calibration curve is built in front of you. Click anywhere to stop the automatic run.</English>
+            <German>Das Instrument misst die Standards nacheinander und die Kalibrierkurve entsteht vor Ihren Augen. Ein Klick irgendwo beendet den automatischen Durchlauf.</German>
+            <Ukrainian>Прилад вимірює стандарти один за одним, а калібрувальна крива будується просто на ваших очах. Клік будь-де зупинить автоматичний прохід.</Ukrainian>
+        </Translation>
+        <Translation Key="mp_button_theory">
+            <English>Theory</English>
+            <German>Theorie</German>
+            <Ukrainian>Теорія</Ukrainian>
+        </Translation>
+        <Translation Key="mp_button_measure_all">
+            <English>Measure all</English>
+            <German>Alle messen</German>
+            <Ukrainian>Виміряти всі</Ukrainian>
+        </Translation>
+        <Translation Key="mp_button_hologram">
+            <English>Hologram</English>
+            <German>Hologramm</German>
+            <Ukrainian>Голограма</Ukrainian>
+        </Translation>
+        <Translation Key="mp_button_do_it">
+            <English>Do it for me</English>
+            <German>Für mich erledigen</German>
+            <Ukrainian>Зробити за мене</Ukrainian>
+        </Translation>
+
+        <Translation Key="mp_table_blank">
+            <English>Blank</English>
+            <German>Leerwert</German>
+            <Ukrainian>Холоста</Ukrainian>
+        </Translation>
+    </Translations>
+</LanguageManager>

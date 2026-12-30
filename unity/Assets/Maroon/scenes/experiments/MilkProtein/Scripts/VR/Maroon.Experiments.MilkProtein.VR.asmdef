@@ -1,0 +1,9 @@
+{
+    "name": "Maroon.Experiments.MilkProtein.VR",
+    "references": [
+        "Maroon.Experiments.MilkProtein",
+        "GameLabGraz.QuestManager",
+        "SteamVR"
+    ],
+    "excludePlatforms": ["Android", "WebGL"]
+}
