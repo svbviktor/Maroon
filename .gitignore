@@ -194,3 +194,13 @@ Network Trash Folder
 Temporary Items
 .apdisk
 steamworks_sdk
+
+# Local Unity captures, diagnostics and development notes
+/unity/Captures/
+/unity/Assets/Screenshots/
+/unity/Assets/Screenshots.meta
+/unity/docs/work/
+/unity/mono_crash.*
+/unity/*.slnx
+/unity/.env
+/.env
