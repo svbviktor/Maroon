@@ -1,0 +1,134 @@
+<LanguageManager>
+  <Translations>
+    <Translation Key="AR_Title"><English>Acoustic resonance</English><German>Akustische Resonanz</German><Ukrainian>Акустичний резонанс</Ukrainian></Translation>
+    <Translation Key="AR_Reset"><English>Restart</English><German>Neustart</German><Ukrainian>Спочатку</Ukrainian></Translation>
+    <Translation Key="AR_Setup"><English>01    Build the signal chain</English><German>01    Signalkette aufbauen</German><Ukrainian>01    Складіть сигнальний ланцюг</Ukrainian></Translation>
+    <Translation Key="AR_Chain"><English>Select each component in order, from the source to the graph. Then choose a logarithmic amplitude scale.</English><German>Wähle die Bausteine von der Quelle bis zum Diagramm. Stelle dann die Amplitude logarithmisch dar.</German><Ukrainian>Оберіть складники по черзі від джерела до графіка. Потім увімкніть логарифмічну шкалу амплітуди.</Ukrainian></Translation>
+    <Translation Key="AR_Noise"><English>Noise</English><German>Rauschen</German><Ukrainian>Шум</Ukrainian></Translation>
+    <Translation Key="AR_Tube"><English>Tube</English><German>Rohr</German><Ukrainian>Труба</Ukrainian></Translation>
+    <Translation Key="AR_Mic"><English>Microphone</English><German>Mikrofon</German><Ukrainian>Мікрофон</Ukrainian></Translation>
+    <Translation Key="AR_Analyzer"><English>Spectrum</English><German>Spektrum</German><Ukrainian>Спектр</Ukrainian></Translation>
+    <Translation Key="AR_Retry"><English>Try again. What comes next in the signal path?</English><German>Noch einmal. Wie geht der Signalweg weiter?</German><Ukrainian>Спробуйте ще раз. Куди далі йде сигнал?</Ukrainian></Translation>
+    <Translation Key="AR_Intro"><English>In phyphox, the web editor connects noise to audio output and the microphone to the analyzer. A QR code transfers the setup. Here you use a virtual instrument.</English><German>Im phyphox-Webeditor geht das Rauschen zum Ausgang, das Mikrofonsignal zum Analysator. Ein QR-Code überträgt den Versuch. Hier ist das Gerät virtuell.</German><Ukrainian>У вебредакторі phyphox шум подають на аудіовихід, а сигнал мікрофона на аналізатор. QR-код переносить дослід. Тут прилад віртуальний.</Ukrainian></Translation>
+    <Translation Key="AR_Free"><English>Free experiment</English><German>Freier Versuch</German><Ukrainian>Вільний дослід</Ukrainian></Translation>
+    <Translation Key="AR_TubeHead"><English>01    Air column</English><German>01    Luftsäule</German><Ukrainian>01    Стовп повітря</Ukrainian></Translation>
+    <Translation Key="AR_Open"><English>Both ends open</English><German>Beide Enden offen</German><Ukrainian>Обидва кінці відкриті</Ukrainian></Translation>
+    <Translation Key="AR_Closed"><English>Capped</English><German>Mit Deckel</German><Ukrainian>З кришкою</Ukrainian></Translation>
+    <Translation Key="AR_Phone"><English>Phone</English><German>Telefon</German><Ukrainian>Смартфон</Ukrainian></Translation>
+    <Translation Key="AR_Speaker"><English>Speaker</English><German>Lautsprecher</German><Ukrainian>Колонка</Ukrainian></Translation>
+    <Translation Key="AR_Predict"><English>02    Predict the first two peaks (Hz)</English><German>02    Erste zwei Maxima schätzen (Hz)</German><Ukrainian>02    Прогноз двох перших піків (Гц)</Ukrainian></Translation>
+    <Translation Key="AR_Speed"><English>Sound speed</English><German>Schallgeschwindigkeit</German><Ukrainian>Швидкість звуку</Ukrainian></Translation>
+    <Translation Key="AR_Measure"><English>03    Record</English><German>03    Aufnahme</German><Ukrainian>03    Вимірювання</Ukrainian></Translation>
+    <Translation Key="AR_Dock"><English>Dock microphone</English><German>Mikrofon anlegen</German><Ukrainian>Піднести мікрофон</Ukrainian></Translation>
+    <Translation Key="AR_Undock"><English>Return phone</English><German>Telefon ablegen</German><Ukrainian>Прибрати смартфон</Ukrainian></Translation>
+    <Translation Key="AR_Start"><English>Start</English><German>Start</German><Ukrainian>Старт</Ukrainian></Translation>
+    <Translation Key="AR_Stop"><English>Stop</English><German>Stopp</German><Ukrainian>Стоп</Ukrainian></Translation>
+    <Translation Key="AR_On"><English>On</English><German>Ein</German><Ukrainian>Увімк.</Ukrainian></Translation>
+    <Translation Key="AR_Off"><English>Off</English><German>Aus</German><Ukrainian>Вимк.</Ukrainian></Translation>
+    <Translation Key="AR_Graph"><English>Model spectrum</English><German>Modellspektrum</German><Ukrainian>Модельний спектр</Ukrainian></Translation>
+    <Translation Key="AR_Approx"><English>1D approximation above</English><German>1D-Näherung über</German><Ukrainian>1D-наближення вище</Ukrainian></Translation>
+    <Translation Key="AR_Log"><English>Log amplitude (a.u.)</English><German>Log-Amplitude (rel.)</German><Ukrainian>Амплітуда (ум. од.), log</Ukrainian></Translation>
+    <Translation Key="AR_Logbook"><English>Journal</English><German>Messbuch</German><Ukrainian>Журнал</Ukrainian></Translation>
+    <Translation Key="AR_Save"><English>Save pair</English><German>Paar speichern</German><Ukrainian>Записати пару</Ukrainian></Translation>
+    <Translation Key="AR_First"><English>Mark 1</English><German>Marke 1</German><Ukrainian>Мітка 1</Ukrainian></Translation>
+    <Translation Key="AR_Second"><English>Mark 2</English><German>Marke 2</German><Ukrainian>Мітка 2</Ukrainian></Translation>
+    <Translation Key="AR_Ready"><English>Predict both frequencies. Start recording, turn on noise and dock the phone.</English><German>Beide Frequenzen schätzen. Aufnahme starten, Rauschen einschalten und Telefon anlegen.</German><Ukrainian>Введіть обидва прогнози. Почніть запис, увімкніть шум і піднесіть смартфон.</Ukrainian></Translation>
+    <Translation Key="AR_FreeHint"><English>Start recording, enable noise and dock the microphone.</English><German>Aufnahme starten, Rauschen einschalten und Mikrofon anlegen.</German><Ukrainian>Почніть запис, увімкніть шум і піднесіть мікрофон.</Ukrainian></Translation>
+    <Translation Key="AR_Live"><English>Recording. Stop to freeze this spectrum.</English><German>Aufnahme läuft. Zum Einfrieren Stopp drücken.</German><Ukrainian>Триває запис. Натисніть «Стоп», щоб зафіксувати спектр.</Ukrainian></Translation>
+    <Translation Key="AR_Locate"><English>Select a peak on the graph. Zoom and use ±1 Hz. Mark both peaks in order.</English><German>Maximum anklicken, zoomen und mit ±1 Hz einstellen. Beide Maxima der Reihe nach markieren.</German><Ukrainian>Оберіть пік, збільште масштаб і уточніть частоту з кроком 1 Гц. Позначте перші два піки по черзі.</Ukrainian></Translation>
+    <Translation Key="AR_Bad"><English>Check both local maxima. A slope or repeated point does not count.</English><German>Beide Maxima prüfen. Flanken und doppelte Werte zählen nicht.</German><Ukrainian>Перевірте максимуми. Точки на схилі й повтори не зараховуються.</Ukrainian></Translation>
+    <Translation Key="AR_Done"><English>Pair saved. Change the cap only and repeat with the same source.</English><German>Paar gespeichert. Nur den Deckel ändern und mit derselben Quelle wiederholen.</German><Ukrainian>Пару збережено. Змініть лише стан кришки й повторіть із тим самим джерелом.</Ukrainian></Translation>
+    <Translation Key="AR_Pair"><English>Matched pair ready. Open the journal to explain the change.</English><German>Vergleich möglich. Öffne das Messbuch und erkläre die Änderung.</German><Ukrainian>Серії зіставні. Відкрийте журнал і поясніть зміну.</Ukrainian></Translation>
+    <Translation Key="AR_Weak"><English>Phone response is weaker below 500 Hz. Repeat with the speaker.</English><German>Unter 500 Hz ist das Telefon schwächer. Versuche den Lautsprecher.</German><Ukrainian>Нижче 500 Гц смартфон звучить слабше. Повторіть із колонкою.</Ukrainian></Translation>
+    <Translation Key="AR_Mode"><English>Mode</English><German>Mode</German><Ukrainian>Мода</Ukrainian></Translation>
+    <Translation Key="AR_Shape"><English>Pressure p′ (green) · velocity u (gold) · dashed lines mark the tube ends</English><German>Druck p′ (grün) · Geschwindigkeit u (gelb) · gestrichelt: Rohrenden</German><Ukrainian>Тиск p′ (зелений) · швидкість u (жовтий) · штрихи позначають краї труби</Ukrainian></Translation>
+    <Translation Key="AR_Theory"><English>Theory</English><German>Theorie</German><Ukrainian>Теорія</Ukrainian></Translation>
+    <Translation Key="AR_Forecast"><English>Prediction</English><German>Prognose</German><Ukrainian>Прогноз</Ukrainian></Translation>
+    <Translation Key="AR_Read"><English>Measured</English><German>Messwert</German><Ukrainian>Виміряно</Ukrainian></Translation>
+    <Translation Key="AR_Question"><English>What forms at the cap? Which harmonic gives the second peak?</English><German>Was entsteht am Deckel? Welche Harmonische liefert das zweite Maximum?</German><Ukrainian>Що утворюється біля кришки? Яка гармоніка дає другий пік?</Ukrainian></Translation>
+    <Translation Key="AR_Right"><English>Pressure antinode · n = 3</English><German>Druckbauch · n = 3</German><Ukrainian>Пучність тиску · n = 3</Ukrainian></Translation>
+    <Translation Key="AR_Wrong"><English>Pressure node · n = 2</English><German>Druckknoten · n = 2</German><Ukrainian>Вузол тиску · n = 2</Ukrainian></Translation>
+    <Translation Key="AR_Explain"><English>Correct. At the cap air cannot move. Only odd harmonics fit. End corrections shift the ratio away from ½.</English><German>Richtig. Am Deckel ruht die Luft. Nur ungerade Harmonische passen. Die Endkorrektur verschiebt das Verhältnis gegenüber ½.</German><Ukrainian>Правильно. Біля кришки повітря нерухоме. Можливі лише непарні гармоніки. Через кінцеву поправку відношення частот відрізняється від ½.</Ukrainian></Translation>
+    <Translation Key="AR_Try"><English>Check the pressure and velocity profiles, then try again.</English><German>Druck und Geschwindigkeit prüfen und erneut versuchen.</German><Ukrainian>Перевірте профілі тиску й швидкості та спробуйте ще раз.</Ukrainian></Translation>
+    <Translation Key="AR_Match"><English>Compare with series</English><German>Vergleich mit Reihe</German><Ukrainian>Порівняння із серією</Ukrainian></Translation>
+    <Translation Key="AR_Mismatch"><English>No matching series. Keep length, temperature and source fixed.</English><German>Keine passende Reihe. Länge, Temperatur und Quelle beibehalten.</German><Ukrainian>Немає відповідної серії. Збережіть довжину, температуру й джерело.</Ukrainian></Translation>
+    <Translation Key="AR_Hz"><English>Hz</English><German>Hz</German><Ukrainian>Гц</Ukrainian></Translation>
+    <Translation Key="AR_Cm"><English>cm</English><German>cm</German><Ukrainian>см</Ukrainian></Translation>
+    <Translation Key="AR_MS"><English>m/s</English><German>m/s</German><Ukrainian>м/с</Ukrainian></Translation>
+    <Translation Key="AR_Back"><English>Back</English><German>Zurück</German><Ukrainian>Назад</Ukrainian></Translation>
+    <Translation Key="AR_SpeedHint"><English>Use c = 331 + 0.6t and effective length L + 0.3d per open end.</English><German>Nutze c = 331 + 0,6t und L plus 0,3d je offenem Ende.</German><Ukrainian>Використайте c = 331 + 0,6t та додайте до L по 0,3d на кожен відкритий кінець.</Ukrainian></Translation>
+    <Translation Key="AR_Check"><English>Check noise On and Off, then continue.</English><German>Rauschen ein- und ausschalten, dann weiter.</German><Ukrainian>Увімкніть і вимкніть шум, потім продовжте.</Ukrainian></Translation>
+    <Translation Key="AR_Next"><English>Continue</English><German>Weiter</German><Ukrainian>Далі</Ukrainian></Translation>
+    <Translation Key="AR_Limits"><English>Enter two predictions from 1 to 4000 Hz.</English><German>Zwei Werte von 1 bis 4000 Hz eingeben.</German><Ukrainian>Введіть два прогнози від 1 до 4000 Гц.</Ukrainian></Translation>
+    <Translation Key="AR_Paused"><English>Noise off. Resume or press Stop to keep the last valid frame.</English><German>Rauschen aus. Fortsetzen oder Stopp für die letzte Aufnahme.</German><Ukrainian>Шум вимкнено. Продовжте або натисніть «Стоп» для останнього запису.</Ukrainian></Translation>
+    <Translation Key="AR_Goal"><English>How does a lid change the first two resonances?</English><German>Wie verändert der Deckel die ersten beiden Resonanzen?</German><Ukrainian>Як кришка змінює перші два резонанси?</Ukrainian></Translation>
+    <Translation Key="AR_Step0"><English>Select the source that excites all frequencies.</English><German>Wähle die Quelle, die alle Frequenzen anregt.</German><Ukrainian>Оберіть джерело, що збуджує всі частоти.</Ukrainian></Translation>
+    <Translation Key="AR_Step1"><English>Where does the air column resonate?</English><German>Wo schwingt die Luftsäule?</German><Ukrainian>Де коливається стовп повітря?</Ukrainian></Translation>
+    <Translation Key="AR_Step2"><English>Select the sensor that captures the sound.</English><German>Wähle den Sensor für den Schall.</German><Ukrainian>Оберіть датчик, що реєструє звук.</Ukrainian></Translation>
+    <Translation Key="AR_Step3"><English>What shows amplitude versus frequency?</English><German>Was zeigt die Amplitude je Frequenz?</German><Ukrainian>Що показує залежність амплітуди від частоти?</Ukrainian></Translation>
+    <Translation Key="AR_Step4"><English>Choose log amplitude to see weak peaks.</English><German>Wähle die logarithmische Skala für schwache Maxima.</German><Ukrainian>Оберіть логарифмічну шкалу для слабких піків.</Ukrainian></Translation>
+    <Translation Key="AR_Step5"><English>Turn on the virtual noise source.</English><German>Virtuelles Rauschen einschalten.</German><Ukrainian>Увімкніть віртуальний шум.</Ukrainian></Translation>
+    <Translation Key="AR_Step6"><English>Source on. Switch it off for the first run.</English><German>Quelle aktiv. Vor dem Versuch ausschalten.</German><Ukrainian>Джерело працює. Вимкніть його перед дослідом.</Ukrainian></Translation>
+    <Translation Key="AR_Step7"><English>Ready. Continue with the open tube.</English><German>Weiter zum offenen Rohr.</German><Ukrainian>Прилад готовий. Перейдіть до відкритої труби.</Ukrainian></Translation>
+    <Translation Key="AR_Inspect"><English>Close view</English><German>Nahansicht</German><Ukrainian>Наблизити</Ukrainian></Translation>
+    <Translation Key="AR_ExpandBack"><English>Instrument</English><German>Messgerät</German><Ukrainian>До приладу</Ukrainian></Translation>
+    <Translation Key="AR_Attach"><English>Fit lid</English><German>Schließen</German><Ukrainian>Закрити</Ukrainian></Translation>
+    <Translation Key="AR_Remove"><English>Remove lid</English><German>Öffnen</German><Ukrainian>Відкрити</Ukrainian></Translation>
+    <Translation Key="AR_AtTube"><English>Microphone at tube</English><German>Mikrofon am Rohr</German><Ukrainian>Мікрофон біля труби</Ukrainian></Translation>
+    <Translation Key="AR_AtStand"><English>Phone on stand</English><German>Telefon am Ständer</German><Ukrainian>Смартфон на підставці</Ukrainian></Translation>
+    <Translation Key="AR_Lost"><English>Recording cancelled. Dock the phone and start again.</English><German>Aufnahme abgebrochen. Telefon anlegen und neu starten.</German><Ukrainian>Запис скасовано. Піднесіть смартфон і почніть знову.</Ukrainian></Translation>
+    <Translation Key="AR_NoData"><English>No frame. Start, enable noise and dock the phone.</English><German>Keine Daten. Starten, Rauschen einschalten, Telefon anlegen.</German><Ukrainian>Немає даних. Почніть запис, увімкніть шум і піднесіть смартфон.</Ukrainian></Translation>
+    <Translation Key="AR_Pre"><English>Enter your predictions in Hz, then press Start.</English><German>Schätzwerte in Hz eingeben, dann Start drücken.</German><Ukrainian>Введіть прогноз у Гц і натисніть «Старт».</Ukrainian></Translation>
+    <Translation Key="AR_Blank"><English>Enter both predicted frequencies.</English><German>Beide Schätzwerte eingeben.</German><Ukrainian>Заповніть обидва поля прогнозу.</Ukrainian></Translation>
+    <Translation Key="AR_Peak1"><English>First peak</English><German>Erstes Maximum</German><Ukrainian>Перший пік</Ukrainian></Translation>
+    <Translation Key="AR_Peak2"><English>Second peak</English><German>Zweites Maximum</German><Ukrainian>Другий пік</Ukrainian></Translation>
+    <Translation Key="AR_NoiseStart"><English>Turn the noise source on.</English><German>Rauschen einschalten.</German><Ukrainian>Увімкніть шум.</Ukrainian></Translation>
+    <Translation Key="AR_NoiseLive"><English>Mute source</English><German>Quelle aus</German><Ukrainian>Вимкнути шум</Ukrainian></Translation>
+    <Translation Key="AR_Signal"><English>Enable noise</English><German>Rauschen ein</German><Ukrainian>Увімкнути шум</Ukrainian></Translation>
+    <Translation Key="AR_Waiting"><English>Move the phone to the open end. Click it or use the button.</English><German>Telefon an die Öffnung legen. Telefon oder Taste anklicken.</German><Ukrainian>Піднесіть смартфон до отвору. Натисніть на нього або на кнопку.</Ukrainian></Translation>
+    <Translation Key="AR_Mark1"><English>Select the first peak from the left. Zoom ×20, refine with ±1 Hz, then mark it.</English><German>Erstes Maximum von links wählen, mit ×20 und ±1 Hz verfeinern und markieren.</German><Ukrainian>Оберіть перший пік зліва. Збільште ×20, уточніть кроком ±1 Гц і поставте мітку.</Ukrainian></Translation>
+    <Translation Key="AR_Mark2"><English>Now mark the next peak to the right.</English><German>Jetzt das nächste Maximum rechts markieren.</German><Ukrainian>Позначте наступний пік праворуч.</Ukrainian></Translation>
+    <Translation Key="AR_Review"><English>Check both readings, then save the pair.</English><German>Beide Werte prüfen und das Paar speichern.</German><Ukrainian>Перевірте обидва відліки та запишіть пару.</Ukrainian></Translation>
+    <Translation Key="AR_Edit"><English>Edit</English><German>Ändern</German><Ukrainian>Змінити</Ukrainian></Translation>
+    <Translation Key="AR_Apply"><English>Apply</English><German>Übernehmen</German><Ukrainian>Застосувати</Ukrainian></Translation>
+    <Translation Key="AR_Cancel"><English>Cancel</English><German>Abbrechen</German><Ukrainian>Скасувати</Ukrainian></Translation>
+    <Translation Key="AR_Move"><English>Move the cursor and apply the new value for peak</English><German>Cursor verschieben und Wert übernehmen für Maximum</German><Ukrainian>Перемістіть курсор і застосуйте новий відлік для піка</Ukrainian></Translation>
+    <Translation Key="AR_Order"><English>Peak 2 must be to the right of peak 1. Check both marks.</English><German>Maximum 2 muss rechts von Maximum 1 liegen. Marken prüfen.</German><Ukrainian>Пік 2 має бути праворуч від піка 1. Перевірте мітки.</Ukrainian></Translation>
+    <Translation Key="AR_Same"><English>That point is already marked. Select a different peak.</English><German>Schon markiert. Anderes Maximum wählen.</German><Ukrainian>Цю точку вже позначено. Виберіть інший пік.</Ukrainian></Translation>
+    <Translation Key="AR_Incorrect"><English>Check the neighbours at ±1 Hz and the peak number. Edit mark</English><German>Nachbarwerte bei ±1 Hz und Reihenfolge prüfen. Marke ändern</German><Ukrainian>Перевірте сусідні значення на ±1 Гц і порядок піків. Змініть мітку</Ukrainian></Translation>
+    <Translation Key="AR_Saved"><English>Saved</English><German>Gespeichert</German><Ukrainian>Збережено</Ukrainian></Translation>
+    <Translation Key="AR_Rows"><English>2 readings</English><German>2 Messwerte</German><Ukrainian>2 вимірювання</Ukrainian></Translation>
+    <Translation Key="AR_Repeat"><English>Repeat</English><German>Wiederholen</German><Ukrainian>Повторити</Ukrainian></Translation>
+    <Translation Key="AR_BookOpen"><English>Open journal</English><German>Messbuch öffnen</German><Ukrainian>Відкрити журнал</Ukrainian></Translation>
+    <Translation Key="AR_Empty"><English>No readings yet. Mark two peaks and select Save pair.</English><German>Noch keine Werte. Zwei Maxima markieren und Paar speichern.</German><Ukrainian>Поки немає вимірювань. Позначте два піки й натисніть «Записати пару».</Ukrainian></Translation>
+    <Translation Key="AR_Busy"><English>Stop to open journal.</English><German>Stopp für Messbuch.</German><Ukrainian>Для журналу зупиніть запис.</Ukrainian></Translation>
+    <Translation Key="AR_DiscardQ"><English>Discard unsaved marks?</English><German>Ungespeicherte Marken verwerfen?</German><Ukrainian>Відкинути незбережені мітки?</Ukrainian></Translation>
+    <Translation Key="AR_Keep"><English>Continue measuring</English><German>Weiter messen</German><Ukrainian>Продовжити вимірювання</Ukrainian></Translation>
+    <Translation Key="AR_Discard"><English>Discard marks</English><German>Marken verwerfen</German><Ukrainian>Відкинути мітки</Ukrainian></Translation>
+    <Translation Key="AR_Follow"><English>Fit the lid, keep the same source and repeat.</English><German>Deckel aufsetzen und mit derselben Quelle wiederholen.</German><Ukrainian>Встановіть кришку й повторіть із тим самим джерелом.</Ukrainian></Translation>
+    <Translation Key="AR_Other"><English>Repeat with the other end condition, keeping the source.</English><German>Mit gleicher Quelle und anderem Rohrabschluss wiederholen.</German><Ukrainian>Змініть стан кришки й повторіть із тим самим джерелом.</Ukrainian></Translation>
+    <Translation Key="AR_CompareNow"><English>Compare in the journal. Try the speaker for the low peak.</English><German>Im Messbuch vergleichen. Tiefen Ton mit Lautsprecher testen.</German><Ukrainian>Порівняйте в журналі. Перевірте низький пік із колонкою.</Ukrainian></Translation>
+    <Translation Key="AR_Finish"><English>Both series are ready. To finish, choose the correct conclusion in the journal.</English><German>Beide Messreihen liegen vor. Wähle zum Abschluss die richtige Erklärung im Messbuch.</German><Ukrainian>Обидві серії записано. Щоб завершити дослід, виберіть правильний висновок у журналі.</Ukrainian></Translation>
+    <Translation Key="AR_Conclude"><English>Choose a conclusion in the journal</English><German>Erklärung im Messbuch wählen</German><Ukrainian>Обрати висновок у журналі</Ukrainian></Translation>
+    <Translation Key="AR_Complete"><English>Experiment complete</English><German>Versuch abgeschlossen</German><Ukrainian>Дослід завершено</Ukrainian></Translation>
+    <Translation Key="AR_AfterFinish"><English>Both series are in the journal. Further measurements are optional. Restart clears the journal.</English><German>Beide Messreihen stehen im Messbuch. Weitere Messungen sind freiwillig. Ein Neustart leert das Messbuch.</German><Ukrainian>Обидві серії є в журналі. Додаткові вимірювання необов’язкові. Кнопка «Спочатку» очистить журнал.</Ukrainian></Translation>
+    <Translation Key="AR_Series"><English>Series</English><German>Reihe</German><Ukrainian>Серія</Ukrainian></Translation>
+    <Translation Key="AR_GuideHead"><English>Next action</English><German>Nächster Schritt</German><Ukrainian>Наступна дія</Ukrainian></Translation>
+    <Translation Key="AR_Meter"><English>m</English><German>m</German><Ukrainian>м</Ukrainian></Translation>
+    <Translation Key="AcousticResonance">
+      <English>Acoustic resonance</English>
+      <German>Akustische Resonanz</German>
+      <Ukrainian>Акустичний резонанс</Ukrainian>
+    </Translation>
+    <Translation Key="EnterAcousticResonanceExperiment">
+      <English>Press ENTER to start the acoustic resonance experiment.</English>
+      <German>Drücke ENTER, um das Experiment zur akustischen Resonanz zu starten.</German>
+      <Ukrainian>Натисни ENTER, щоб почати дослід з акустичного резонансу.</Ukrainian>
+    </Translation>
+    <Translation Key="Description AcousticResonance">
+      <English>Compare the resonance frequencies of open and closed tubes.</English>
+      <German>Vergleiche die Resonanzfrequenzen offener und geschlossener Rohre.</German>
+      <Ukrainian>Порівняйте резонансні частоти відкритої та закритої труб.</Ukrainian>
+    </Translation>
+  </Translations>
+</LanguageManager>

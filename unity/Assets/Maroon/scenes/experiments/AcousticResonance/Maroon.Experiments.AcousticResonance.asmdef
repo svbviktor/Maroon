@@ -1,0 +1,7 @@
+{
+    "name": "Maroon.Experiments.AcousticResonance",
+    "references": [
+        "Maroon.GlobalEntities.Management",
+        "GEAR.LanguageManager"
+    ]
+}
