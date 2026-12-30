@@ -150,6 +150,18 @@ MonoBehaviour:
       unitySceneName: PlanetarySystem.pc
       isVirtualRealityScene: 0
       specialSceneMaterial: {fileID: 0}
+    - unitySceneAsset: {fileID: 102900000, guid: 998c94e360ac4504eba78c2255510739,
+        type: 3}
+      unityScenePath: Maroon/scenes/experiments/Polarization/Polarization.pc
+      unitySceneName: Polarization.pc
+      isVirtualRealityScene: 0
+      specialSceneMaterial: {fileID: 0}
+    - unitySceneAsset: {fileID: 102900000, guid: 31a22de0ffa4b154eb601722a77b68c9,
+        type: 3}
+      unityScenePath: Maroon/scenes/experiments/AcousticResonance/AcousticResonance.pc
+      unitySceneName: AcousticResonance.pc
+      isVirtualRealityScene: 0
+      specialSceneMaterial: {fileID: 0}
   - name: Physics VR
     hiddenCategory: 0
     sceneTypeInThisCategory: 1
@@ -195,6 +207,12 @@ MonoBehaviour:
       unitySceneName: Whiteboard.vr
       isVirtualRealityScene: 1
       specialSceneMaterial: {fileID: 0}
+    - unitySceneAsset: {fileID: 102900000, guid: ae86fd8760fd2d846903d74f11ec2af7,
+        type: 3}
+      unityScenePath: Maroon/scenes/experiments/Polarization/Polarization.vr
+      unitySceneName: Polarization.vr
+      isVirtualRealityScene: 1
+      specialSceneMaterial: {fileID: 0}
   - name: Chemistry
     hiddenCategory: 0
     sceneTypeInThisCategory: 0
@@ -211,6 +229,12 @@ MonoBehaviour:
       unitySceneName: Catalyst.pc
       isVirtualRealityScene: 0
       specialSceneMaterial: {fileID: 0}
+    - unitySceneAsset: {fileID: 102900000, guid: af815e2810d400d40865efdef7441dbc,
+        type: 3}
+      unityScenePath: Maroon/scenes/experiments/MilkProtein/MilkProteinStudio.pc
+      unitySceneName: MilkProteinStudio.pc
+      isVirtualRealityScene: 0
+      specialSceneMaterial: {fileID: 0}
   - name: Chemistry VR
     hiddenCategory: 0
     sceneTypeInThisCategory: 1
@@ -219,6 +243,12 @@ MonoBehaviour:
         type: 3}
       unityScenePath: Maroon/scenes/experiments/Catalyst/Catalyst.vr
       unitySceneName: Catalyst.vr
+      isVirtualRealityScene: 1
+      specialSceneMaterial: {fileID: 0}
+    - unitySceneAsset: {fileID: 102900000, guid: 861eb8851dcf82940aac5348bcf13e53,
+        type: 3}
+      unityScenePath: Maroon/scenes/experiments/MilkProtein/MilkProteinStudio.vr
+      unitySceneName: MilkProteinStudio.vr
       isVirtualRealityScene: 1
       specialSceneMaterial: {fileID: 0}
   - name: Internal

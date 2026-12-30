@@ -62,6 +62,42 @@ namespace Tests.PlayModeTests.PcMenuTests
             Assert.NotNull(menuColumn, $"SubMenu GameObject '{expectedMenuColumn}' did not appear after clicking Button '{buttonLabel}'");
         }
 
+        private static readonly LabMenuPathSource[] LocalizedExperiments =
+        {
+            new LabMenuPathSource("Physics", "AcousticResonance"),
+            new LabMenuPathSource("Physics", "Polarization"),
+            new LabMenuPathSource("Chemistry", "MilkProteinStudio"),
+            new LabMenuPathSource("Computer Science", "ConvexHull3D")
+        };
+
+        [UnityTest]
+        public IEnumerator OpenLocalizedExperiment([ValueSource(nameof(LocalizedExperiments))] LabMenuPathSource source)
+        {
+            var language = LanguageManager.Instance;
+            foreach (var key in new[] { EnterLabLabel, source.Category, source.Experiment })
+            {
+                foreach (var selected in new[] { SystemLanguage.English, SystemLanguage.German, SystemLanguage.Ukrainian })
+                {
+                    language.CurrentLanguage = selected;
+                    yield return null;
+                    Assert.IsTrue(GetButtonViaTextLabel(language.GetString(key)).isActiveAndEnabled);
+                }
+                GetButtonViaTextLabel(language.GetString(key)).onClick.Invoke();
+                yield return null;
+            }
+
+            yield return null;
+            yield return null;
+            Assert.AreEqual(source.Experiment + ".pc", SceneManager.GetActiveScene().name);
+            Assert.AreEqual(SystemLanguage.Ukrainian, LanguageManager.Instance.CurrentLanguage);
+            Assert.IsNotNull(UnityEngine.EventSystems.EventSystem.current);
+            if (source.Experiment == "Polarization")
+            {
+                Assert.IsTrue(GameObject.Find("MainCamera").GetComponent<Camera>().orthographic);
+                Assert.AreEqual(1, Object.FindObjectsByType<UnityEngine.EventSystems.EventSystem>(FindObjectsSortMode.None).Length);
+            }
+        }
+
         // Manually defined menu "paths" to click through and load lab or experiment scenes
         // Auto-generated paths would require access of the necessary data from a static context outside of the test fixture
         private static readonly LabMenuPathSource[] ExperimentMenuPaths =

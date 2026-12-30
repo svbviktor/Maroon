@@ -102,6 +102,24 @@ EditorBuildSettings:
     path: Assets/Maroon/scenes/experiments/PerlinNoise/PerlinNoise.pc.unity
     guid: a0bf5d6918980084aaeaa12faa6e792f
   - enabled: 1
+    path: Assets/Maroon/scenes/experiments/MilkProtein/MilkProteinStudio.pc.unity
+    guid: af815e2810d400d40865efdef7441dbc
+  - enabled: 1
+    path: Assets/Maroon/scenes/experiments/Catalyst/Catalyst.vr.unity
+    guid: 7a5d5474222743640a816600628fe5d3
+  - enabled: 1
+    path: Assets/Maroon/scenes/experiments/MilkProtein/MilkProteinStudio.vr.unity
+    guid: 861eb8851dcf82940aac5348bcf13e53
+  - enabled: 1
+    path: Assets/Maroon/scenes/experiments/Polarization/Polarization.pc.unity
+    guid: 998c94e360ac4504eba78c2255510739
+  - enabled: 1
+    path: Assets/Maroon/scenes/experiments/Polarization/Polarization.vr.unity
+    guid: ae86fd8760fd2d846903d74f11ec2af7
+  - enabled: 1
+    path: Assets/Maroon/scenes/experiments/AcousticResonance/AcousticResonance.pc.unity
+    guid: 31a22de0ffa4b154eb601722a77b68c9
+  - enabled: 1
     path: Assets/Maroon/scenes/experiments/ConvexHull3D/ConvexHull3D.pc.unity
     guid: d118379425b3c468093b173996c617d9
   m_configObjects:
